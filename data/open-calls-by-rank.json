@@ -2,76 +2,10 @@
   "title": "Ranked conferences with a call open now",
   "note": "The subset of the catalogues you can still submit to today — CCF, CORE and QUALIS lists merged.",
   "source": "https://www.myhuiban.com/api/conferences/rankings/ccf",
-  "generated_at": "2026-11-29T14:30:09+00:00",
-  "count": 207,
+  "generated_at": "2026-11-30T17:22:15+00:00",
+  "count": 209,
   "attribution": "Conference Partner (myhuiban.com). CCF / CORE / QUALIS values are reproduced as published; cite those bodies for them. cp_index is computed by Conference Partner - cite https://www.myhuiban.com/ranking and the algorithm version on the row, and keep the score with its rank or confidence.",
   "conferences": [
-    {
-      "id": 908,
-      "short_name": "IEEE HPSR",
-      "full_name": "IEEE Conference on High Performance Switching and Routing",
-      "submission_date": "2026-11-30",
-      "notification_date": "2027-03-01",
-      "conference_date": "2027-06-15",
-      "location": "Paris, France",
-      "years": 28,
-      "ccf_rank": "",
-      "core_rank": "C",
-      "qualis_rank": "",
-      "fields": [
-        "systems"
-      ],
-      "is_extended": false,
-      "cp_index": {
-        "score": 65.72,
-        "rank": 435,
-        "percentile": 92.51,
-        "confidence": 1,
-        "factors": {
-          "recognition": 58,
-          "selectivity": 52.05,
-          "longevity": 90.68,
-          "community": 41.23,
-          "openness": 85
-        },
-        "algorithm": "1.2",
-        "method": "https://www.myhuiban.com/ranking"
-      },
-      "detail_page": "https://www.myhuiban.com/conference/908"
-    },
-    {
-      "id": 311,
-      "short_name": "SECON",
-      "full_name": "IEEE International Conference on Sensing, Communication and Networking",
-      "submission_date": "2026-11-30",
-      "notification_date": "2027-02-15",
-      "conference_date": "2027-05-05",
-      "location": "Lisbon, Portugal",
-      "years": 23,
-      "ccf_rank": "B",
-      "core_rank": "B",
-      "qualis_rank": "B1",
-      "fields": [
-        "network"
-      ],
-      "is_extended": false,
-      "cp_index": {
-        "score": 83.08,
-        "rank": 163,
-        "percentile": 97.21,
-        "confidence": 1,
-        "factors": {
-          "recognition": 82,
-          "selectivity": 82.4,
-          "longevity": 85.58,
-          "community": 80.31,
-          "openness": 85
-        },
-        "algorithm": "1.2",
-        "method": "https://www.myhuiban.com/ranking"
-      },
-      "detail_page": "https://www.myhuiban.com/conference/311"
-    },
     {
       "id": 760,
       "short_name": "AICT",
@@ -90,8 +24,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 67.54,
-        "rank": 397,
-        "percentile": 93.17,
+        "rank": 398,
+        "percentile": 93.15,
         "confidence": 0.8,
         "factors": {
           "recognition": 78,
@@ -138,6 +72,39 @@
         "method": "https://www.myhuiban.com/ranking"
       },
       "detail_page": "https://www.myhuiban.com/conference/259"
+    },
+    {
+      "id": 342,
+      "short_name": "CCGRID",
+      "full_name": "International Symposium on Cluster, Cloud and Grid Computing",
+      "submission_date": "2026-12-01",
+      "notification_date": "2027-02-01",
+      "conference_date": "2027-05-24",
+      "location": "Dallas-Fort Worth, Texas, USA",
+      "years": 27,
+      "ccf_rank": "C",
+      "core_rank": "B",
+      "qualis_rank": "A1",
+      "fields": [
+        "systems"
+      ],
+      "is_extended": true,
+      "cp_index": {
+        "score": 90.66,
+        "rank": 72,
+        "percentile": 98.78,
+        "confidence": 1,
+        "factors": {
+          "recognition": 100,
+          "selectivity": 85.38,
+          "longevity": 89.73,
+          "community": 78.92,
+          "openness": 85
+        },
+        "algorithm": "1.2",
+        "method": "https://www.myhuiban.com/ranking"
+      },
+      "detail_page": "https://www.myhuiban.com/conference/342"
     },
     {
       "id": 2409,
@@ -223,7 +190,7 @@
       ],
       "is_extended": false,
       "cp_index": {
-        "score": 91.46,
+        "score": 91.49,
         "rank": 61,
         "percentile": 98.96,
         "confidence": 1,
@@ -231,7 +198,7 @@
           "recognition": 92,
           "selectivity": 86.93,
           "longevity": 100,
-          "community": 68.74,
+          "community": 69.03,
           "openness": 100
         },
         "algorithm": "1.2",
@@ -355,8 +322,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 67.47,
-        "rank": 400,
-        "percentile": 93.12,
+        "rank": 401,
+        "percentile": 93.1,
         "confidence": 1,
         "factors": {
           "recognition": 58,
@@ -420,7 +387,7 @@
       ],
       "is_extended": false,
       "cp_index": {
-        "score": 90.04,
+        "score": 90.05,
         "rank": 77,
         "percentile": 98.69,
         "confidence": 1,
@@ -428,7 +395,7 @@
           "recognition": 100,
           "selectivity": 74.32,
           "longevity": 97.95,
-          "community": 78.36,
+          "community": 78.45,
           "openness": 85
         },
         "algorithm": "1.2",
@@ -454,8 +421,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 68.31,
-        "rank": 374,
-        "percentile": 93.57,
+        "rank": 375,
+        "percentile": 93.55,
         "confidence": 0.8,
         "factors": {
           "recognition": 72,
@@ -487,8 +454,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 56.27,
-        "rank": 812,
-        "percentile": 86.01,
+        "rank": 816,
+        "percentile": 85.94,
         "confidence": 0.8,
         "factors": {
           "recognition": 58,
@@ -621,8 +588,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 55.57,
-        "rank": 880,
-        "percentile": 84.84,
+        "rank": 885,
+        "percentile": 84.75,
         "confidence": 0.8,
         "factors": {
           "recognition": 78,
@@ -784,8 +751,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 67.43,
-        "rank": 401,
-        "percentile": 93.1,
+        "rank": 402,
+        "percentile": 93.08,
         "confidence": 0.8,
         "factors": {
           "recognition": 72,
@@ -798,6 +765,72 @@
         "method": "https://www.myhuiban.com/ranking"
       },
       "detail_page": "https://www.myhuiban.com/conference/3976"
+    },
+    {
+      "id": 2386,
+      "short_name": "ICFEC",
+      "full_name": "IEEE International Conference on Fog and Edge Computing",
+      "submission_date": "2026-12-20",
+      "notification_date": "2027-01-20",
+      "conference_date": "2027-05-24",
+      "location": "Dallas-Fort Worth, Texas, USA",
+      "years": 11,
+      "ccf_rank": "",
+      "core_rank": "C",
+      "qualis_rank": "",
+      "fields": [
+        "systems"
+      ],
+      "is_extended": false,
+      "cp_index": {
+        "score": 51.16,
+        "rank": 1523,
+        "percentile": 73.75,
+        "confidence": 0.8,
+        "factors": {
+          "recognition": 58,
+          "selectivity": null,
+          "longevity": 64.57,
+          "community": 27,
+          "openness": 35
+        },
+        "algorithm": "1.2",
+        "method": "https://www.myhuiban.com/ranking"
+      },
+      "detail_page": "https://www.myhuiban.com/conference/2386"
+    },
+    {
+      "id": 1375,
+      "short_name": "ICMLC",
+      "full_name": "International Conference on Machine Learning and Computing",
+      "submission_date": "2026-12-25",
+      "notification_date": "2027-01-25",
+      "conference_date": "2027-02-26",
+      "location": "Shenzhen, China",
+      "years": 19,
+      "ccf_rank": "",
+      "core_rank": "",
+      "qualis_rank": "B4",
+      "fields": [
+        "ai"
+      ],
+      "is_extended": true,
+      "cp_index": {
+        "score": 59.89,
+        "rank": 632,
+        "percentile": 89.12,
+        "confidence": 0.8,
+        "factors": {
+          "recognition": 54,
+          "selectivity": null,
+          "longevity": 80.67,
+          "community": 66.08,
+          "openness": 55
+        },
+        "algorithm": "1.2",
+        "method": "https://www.myhuiban.com/ranking"
+      },
+      "detail_page": "https://www.myhuiban.com/conference/1375"
     },
     {
       "id": 2362,
@@ -817,8 +850,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 57.32,
-        "rank": 736,
-        "percentile": 87.32,
+        "rank": 738,
+        "percentile": 87.29,
         "confidence": 0.8,
         "factors": {
           "recognition": 58,
@@ -848,8 +881,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 56.41,
-        "rank": 803,
-        "percentile": 86.17,
+        "rank": 807,
+        "percentile": 86.1,
         "confidence": 0.8,
         "factors": {
           "recognition": 58,
@@ -881,8 +914,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 54.99,
-        "rank": 931,
-        "percentile": 83.96,
+        "rank": 936,
+        "percentile": 83.87,
         "confidence": 0.8,
         "factors": {
           "recognition": 54,
@@ -979,7 +1012,7 @@
       ],
       "is_extended": false,
       "cp_index": {
-        "score": 97.95,
+        "score": 97.96,
         "rank": 2,
         "percentile": 99.98,
         "confidence": 1,
@@ -987,7 +1020,7 @@
           "recognition": 100,
           "selectivity": 96.07,
           "longevity": 97.24,
-          "community": 92.91,
+          "community": 92.96,
           "openness": 100
         },
         "algorithm": "1.2",
@@ -1061,6 +1094,39 @@
         "method": "https://www.myhuiban.com/ranking"
       },
       "detail_page": "https://www.myhuiban.com/conference/193"
+    },
+    {
+      "id": 1275,
+      "short_name": "DDECS",
+      "full_name": "IEEE International Symposium on Design and Diagnostics of Electronic Circuits and Systems",
+      "submission_date": "2027-01-08",
+      "notification_date": "2027-03-05",
+      "conference_date": "2027-05-03",
+      "location": "Berlin, Germany",
+      "years": 30,
+      "ccf_rank": "",
+      "core_rank": "C",
+      "qualis_rank": "B3",
+      "fields": [
+        "ee"
+      ],
+      "is_extended": false,
+      "cp_index": {
+        "score": 55.39,
+        "rank": 898,
+        "percentile": 84.53,
+        "confidence": 0.8,
+        "factors": {
+          "recognition": 60,
+          "selectivity": null,
+          "longevity": 91.59,
+          "community": 8.25,
+          "openness": 35
+        },
+        "algorithm": "1.2",
+        "method": "https://www.myhuiban.com/ranking"
+      },
+      "detail_page": "https://www.myhuiban.com/conference/1275"
     },
     {
       "id": 177,
@@ -1179,8 +1245,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 43.65,
-        "rank": 3631,
-        "percentile": 37.38,
+        "rank": 3633,
+        "percentile": 37.35,
         "confidence": 0.8,
         "factors": {
           "recognition": 54,
@@ -1309,8 +1375,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 49.93,
-        "rank": 1807,
-        "percentile": 68.85,
+        "rank": 1813,
+        "percentile": 68.74,
         "confidence": 0.8,
         "factors": {
           "recognition": 58,
@@ -1342,8 +1408,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 83.98,
-        "rank": 153,
-        "percentile": 97.38,
+        "rank": 154,
+        "percentile": 97.36,
         "confidence": 1,
         "factors": {
           "recognition": 92,
@@ -1575,8 +1641,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 54.18,
-        "rank": 1010,
-        "percentile": 82.59,
+        "rank": 1015,
+        "percentile": 82.51,
         "confidence": 0.8,
         "factors": {
           "recognition": 54,
@@ -1672,8 +1738,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 66.54,
-        "rank": 423,
-        "percentile": 92.72,
+        "rank": 424,
+        "percentile": 92.7,
         "confidence": 0.8,
         "factors": {
           "recognition": 78,
@@ -1835,8 +1901,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 46.07,
-        "rank": 2749,
-        "percentile": 52.6,
+        "rank": 2755,
+        "percentile": 52.49,
         "confidence": 0.6,
         "factors": {
           "recognition": 58,
@@ -1930,8 +1996,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 59.4,
-        "rank": 646,
-        "percentile": 88.87,
+        "rank": 647,
+        "percentile": 88.86,
         "confidence": 0.8,
         "factors": {
           "recognition": 100,
@@ -1995,7 +2061,7 @@
       ],
       "is_extended": false,
       "cp_index": {
-        "score": 90.14,
+        "score": 90.17,
         "rank": 76,
         "percentile": 98.71,
         "confidence": 1,
@@ -2003,7 +2069,7 @@
           "recognition": 100,
           "selectivity": 83.38,
           "longevity": 99.34,
-          "community": 58.43,
+          "community": 58.72,
           "openness": 85
         },
         "algorithm": "1.2",
@@ -2029,8 +2095,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 67.11,
-        "rank": 413,
-        "percentile": 92.89,
+        "rank": 414,
+        "percentile": 92.88,
         "confidence": 0.8,
         "factors": {
           "recognition": 78,
@@ -2093,8 +2159,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 53.04,
-        "rank": 1172,
-        "percentile": 79.8,
+        "rank": 1178,
+        "percentile": 79.7,
         "confidence": 0.8,
         "factors": {
           "recognition": 58,
@@ -2222,8 +2288,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 56.49,
-        "rank": 802,
-        "percentile": 86.18,
+        "rank": 806,
+        "percentile": 86.11,
         "confidence": 0.8,
         "factors": {
           "recognition": 58,
@@ -2317,8 +2383,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 67.97,
-        "rank": 383,
-        "percentile": 93.41,
+        "rank": 384,
+        "percentile": 93.39,
         "confidence": 0.8,
         "factors": {
           "recognition": 72,
@@ -2381,8 +2447,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 59.33,
-        "rank": 649,
-        "percentile": 88.82,
+        "rank": 650,
+        "percentile": 88.8,
         "confidence": 0.8,
         "factors": {
           "recognition": 66,
@@ -2445,8 +2511,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 59.63,
-        "rank": 640,
-        "percentile": 88.98,
+        "rank": 641,
+        "percentile": 88.96,
         "confidence": 0.8,
         "factors": {
           "recognition": 58,
@@ -2509,8 +2575,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 85.32,
-        "rank": 134,
-        "percentile": 97.71,
+        "rank": 135,
+        "percentile": 97.69,
         "confidence": 1,
         "factors": {
           "recognition": 88,
@@ -2606,8 +2672,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 57.3,
-        "rank": 738,
-        "percentile": 87.29,
+        "rank": 740,
+        "percentile": 87.25,
         "confidence": 0.8,
         "factors": {
           "recognition": 58,
@@ -2672,8 +2738,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 53.52,
-        "rank": 1106,
-        "percentile": 80.94,
+        "rank": 1111,
+        "percentile": 80.85,
         "confidence": 0.8,
         "factors": {
           "recognition": 66,
@@ -2774,8 +2840,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 58.92,
-        "rank": 666,
-        "percentile": 88.53,
+        "rank": 667,
+        "percentile": 88.51,
         "confidence": 0.8,
         "factors": {
           "recognition": 66,
@@ -2838,8 +2904,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 57.32,
-        "rank": 736,
-        "percentile": 87.32,
+        "rank": 738,
+        "percentile": 87.29,
         "confidence": 0.8,
         "factors": {
           "recognition": 58,
@@ -2911,7 +2977,7 @@
           "recognition": 92,
           "selectivity": null,
           "longevity": 18.67,
-          "community": 89.72,
+          "community": 89.8,
           "openness": 55
         },
         "algorithm": "1.2",
@@ -2980,6 +3046,39 @@
         "method": "https://www.myhuiban.com/ranking"
       },
       "detail_page": "https://www.myhuiban.com/conference/1002"
+    },
+    {
+      "id": 422,
+      "short_name": "CogSci",
+      "full_name": "Annual Meeting of the Cognitive Science Society",
+      "submission_date": "2027-02-01",
+      "notification_date": null,
+      "conference_date": "2027-07-28",
+      "location": "Bilbao, Spain",
+      "years": 48,
+      "ccf_rank": "B",
+      "core_rank": "B",
+      "qualis_rank": "B2",
+      "fields": [
+        "ai"
+      ],
+      "is_extended": false,
+      "cp_index": {
+        "score": 77.34,
+        "rank": 240,
+        "percentile": 95.88,
+        "confidence": 1,
+        "factors": {
+          "recognition": 82,
+          "selectivity": 67.35,
+          "longevity": 100,
+          "community": 54.21,
+          "openness": 65
+        },
+        "algorithm": "1.2",
+        "method": "https://www.myhuiban.com/ranking"
+      },
+      "detail_page": "https://www.myhuiban.com/conference/422"
     },
     {
       "id": 1174,
@@ -3063,8 +3162,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 58.74,
-        "rank": 675,
-        "percentile": 88.37,
+        "rank": 676,
+        "percentile": 88.36,
         "confidence": 0.8,
         "factors": {
           "recognition": 60,
@@ -3096,8 +3195,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 58.07,
-        "rank": 708,
-        "percentile": 87.8,
+        "rank": 709,
+        "percentile": 87.79,
         "confidence": 0.8,
         "factors": {
           "recognition": 60,
@@ -3162,8 +3261,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 67.37,
-        "rank": 405,
-        "percentile": 93.03,
+        "rank": 406,
+        "percentile": 93.01,
         "confidence": 0.8,
         "factors": {
           "recognition": 78,
@@ -3226,8 +3325,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 56.26,
-        "rank": 813,
-        "percentile": 85.99,
+        "rank": 817,
+        "percentile": 85.92,
         "confidence": 0.8,
         "factors": {
           "recognition": 58,
@@ -3341,6 +3440,39 @@
       "detail_page": "https://www.myhuiban.com/conference/470"
     },
     {
+      "id": 280,
+      "short_name": "i3D",
+      "full_name": "ACM SIGGRAPH Symposium on Interactive 3D Graphics and Games",
+      "submission_date": "2027-02-04",
+      "notification_date": "2027-03-17",
+      "conference_date": "2027-05-15",
+      "location": "to be updated",
+      "years": 31,
+      "ccf_rank": "B",
+      "core_rank": "B",
+      "qualis_rank": "A2",
+      "fields": [
+        "graphics"
+      ],
+      "is_extended": false,
+      "cp_index": {
+        "score": 86.2,
+        "rank": 127,
+        "percentile": 97.83,
+        "confidence": 1,
+        "factors": {
+          "recognition": 92,
+          "selectivity": 72.31,
+          "longevity": 97.95,
+          "community": 49.47,
+          "openness": 100
+        },
+        "algorithm": "1.2",
+        "method": "https://www.myhuiban.com/ranking"
+      },
+      "detail_page": "https://www.myhuiban.com/conference/280"
+    },
+    {
       "id": 384,
       "short_name": "CCC",
       "full_name": "IEEE Conference on Computational Complexity",
@@ -3357,15 +3489,15 @@
       ],
       "is_extended": false,
       "cp_index": {
-        "score": 82.07,
-        "rank": 176,
-        "percentile": 96.98,
+        "score": 82.13,
+        "rank": 175,
+        "percentile": 97,
         "confidence": 1,
         "factors": {
           "recognition": 88,
           "selectivity": 69.63,
           "longevity": 100,
-          "community": 45.96,
+          "community": 46.56,
           "openness": 85
         },
         "algorithm": "1.2",
@@ -3391,8 +3523,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 83.82,
-        "rank": 155,
-        "percentile": 97.34,
+        "rank": 156,
+        "percentile": 97.33,
         "confidence": 1,
         "factors": {
           "recognition": 92,
@@ -3455,8 +3587,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 55.72,
-        "rank": 865,
-        "percentile": 85.1,
+        "rank": 869,
+        "percentile": 85.03,
         "confidence": 0.8,
         "factors": {
           "recognition": 58,
@@ -3488,8 +3620,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 68.72,
-        "rank": 369,
-        "percentile": 93.65,
+        "rank": 370,
+        "percentile": 93.63,
         "confidence": 0.8,
         "factors": {
           "recognition": 78,
@@ -3552,8 +3684,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 67.01,
-        "rank": 415,
-        "percentile": 92.86,
+        "rank": 416,
+        "percentile": 92.84,
         "confidence": 1,
         "factors": {
           "recognition": 58,
@@ -3718,8 +3850,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 83.19,
-        "rank": 161,
-        "percentile": 97.24,
+        "rank": 162,
+        "percentile": 97.22,
         "confidence": 1,
         "factors": {
           "recognition": 78,
@@ -3784,8 +3916,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 51.31,
-        "rank": 1473,
-        "percentile": 74.61,
+        "rank": 1480,
+        "percentile": 74.49,
         "confidence": 0.8,
         "factors": {
           "recognition": 58,
@@ -3817,8 +3949,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 53.26,
-        "rank": 1141,
-        "percentile": 80.33,
+        "rank": 1147,
+        "percentile": 80.23,
         "confidence": 0.8,
         "factors": {
           "recognition": 58,
@@ -3848,8 +3980,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 58.36,
-        "rank": 694,
-        "percentile": 88.05,
+        "rank": 695,
+        "percentile": 88.03,
         "confidence": 0.8,
         "factors": {
           "recognition": 68,
@@ -3910,8 +4042,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 41.92,
-        "rank": 4743,
-        "percentile": 18.2,
+        "rank": 4744,
+        "percentile": 18.18,
         "confidence": 0.8,
         "factors": {
           "recognition": 54,
@@ -3975,8 +4107,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 67.96,
-        "rank": 384,
-        "percentile": 93.39,
+        "rank": 385,
+        "percentile": 93.38,
         "confidence": 0.8,
         "factors": {
           "recognition": 78,
@@ -4073,8 +4205,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 56.66,
-        "rank": 789,
-        "percentile": 86.41,
+        "rank": 793,
+        "percentile": 86.34,
         "confidence": 0.8,
         "factors": {
           "recognition": 58,
@@ -4104,8 +4236,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 55.72,
-        "rank": 865,
-        "percentile": 85.1,
+        "rank": 869,
+        "percentile": 85.03,
         "confidence": 0.8,
         "factors": {
           "recognition": 58,
@@ -4135,8 +4267,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 56.21,
-        "rank": 820,
-        "percentile": 85.87,
+        "rank": 824,
+        "percentile": 85.8,
         "confidence": 0.8,
         "factors": {
           "recognition": 58,
@@ -4199,8 +4331,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 59.09,
-        "rank": 660,
-        "percentile": 88.63,
+        "rank": 661,
+        "percentile": 88.61,
         "confidence": 0.8,
         "factors": {
           "recognition": 60,
@@ -4213,6 +4345,39 @@
         "method": "https://www.myhuiban.com/ranking"
       },
       "detail_page": "https://www.myhuiban.com/conference/238"
+    },
+    {
+      "id": 1178,
+      "short_name": "ECSCW",
+      "full_name": "EUSSET Conferences on Computer-Supported Cooperative Work",
+      "submission_date": "2027-02-24",
+      "notification_date": "2027-04-16",
+      "conference_date": "2027-07-05",
+      "location": "Limassol, Cyprus",
+      "years": 25,
+      "ccf_rank": "B",
+      "core_rank": "B",
+      "qualis_rank": "B1",
+      "fields": [
+        "hci"
+      ],
+      "is_extended": false,
+      "cp_index": {
+        "score": 69.4,
+        "rank": 360,
+        "percentile": 93.81,
+        "confidence": 0.8,
+        "factors": {
+          "recognition": 82,
+          "selectivity": null,
+          "longevity": 87.73,
+          "community": 49.05,
+          "openness": 55
+        },
+        "algorithm": "1.2",
+        "method": "https://www.myhuiban.com/ranking"
+      },
+      "detail_page": "https://www.myhuiban.com/conference/1178"
     },
     {
       "id": 165,
@@ -4230,8 +4395,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 84.18,
-        "rank": 151,
-        "percentile": 97.41,
+        "rank": 152,
+        "percentile": 97.4,
         "confidence": 1,
         "factors": {
           "recognition": 92,
@@ -4294,8 +4459,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 85,
-        "rank": 139,
-        "percentile": 97.62,
+        "rank": 140,
+        "percentile": 97.6,
         "confidence": 1,
         "factors": {
           "recognition": 92,
@@ -4325,8 +4490,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 58.21,
-        "rank": 703,
-        "percentile": 87.89,
+        "rank": 704,
+        "percentile": 87.87,
         "confidence": 0.8,
         "factors": {
           "recognition": 58,
@@ -4358,8 +4523,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 68.4,
-        "rank": 373,
-        "percentile": 93.58,
+        "rank": 374,
+        "percentile": 93.57,
         "confidence": 1,
         "factors": {
           "recognition": 68,
@@ -4457,8 +4622,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 53.64,
-        "rank": 1076,
-        "percentile": 81.46,
+        "rank": 1081,
+        "percentile": 81.37,
         "confidence": 0.8,
         "factors": {
           "recognition": 58,
@@ -4523,8 +4688,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 52.84,
-        "rank": 1198,
-        "percentile": 79.35,
+        "rank": 1204,
+        "percentile": 79.25,
         "confidence": 0.8,
         "factors": {
           "recognition": 72,
@@ -4556,8 +4721,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 85.75,
-        "rank": 130,
-        "percentile": 97.77,
+        "rank": 131,
+        "percentile": 97.76,
         "confidence": 1,
         "factors": {
           "recognition": 88,
@@ -4588,7 +4753,7 @@
       ],
       "is_extended": false,
       "cp_index": {
-        "score": 78.61,
+        "score": 78.64,
         "rank": 228,
         "percentile": 96.08,
         "confidence": 1,
@@ -4596,7 +4761,7 @@
           "recognition": 72,
           "selectivity": 73.9,
           "longevity": 94.15,
-          "community": 70.54,
+          "community": 70.84,
           "openness": 85
         },
         "algorithm": "1.2",
@@ -4620,8 +4785,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 51.99,
-        "rank": 1358,
-        "percentile": 76.59,
+        "rank": 1365,
+        "percentile": 76.47,
         "confidence": 0.8,
         "factors": {
           "recognition": 58,
@@ -4686,8 +4851,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 69.08,
-        "rank": 368,
-        "percentile": 93.67,
+        "rank": 369,
+        "percentile": 93.65,
         "confidence": 0.8,
         "factors": {
           "recognition": 78,
@@ -4750,8 +4915,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 83.49,
-        "rank": 158,
-        "percentile": 97.29,
+        "rank": 159,
+        "percentile": 97.27,
         "confidence": 0.8,
         "factors": {
           "recognition": 100,
@@ -4864,39 +5029,6 @@
       "detail_page": "https://www.myhuiban.com/conference/2640"
     },
     {
-      "id": 1521,
-      "short_name": "CompSysTech",
-      "full_name": "International Conference on Computer Systems and Technologies",
-      "submission_date": "2027-03-08",
-      "notification_date": "2027-05-20",
-      "conference_date": "2027-06-25",
-      "location": "Ruse, Bulgaria",
-      "years": 28,
-      "ccf_rank": "",
-      "core_rank": "",
-      "qualis_rank": "B3",
-      "fields": [
-        "systems"
-      ],
-      "is_extended": false,
-      "cp_index": {
-        "score": 56.18,
-        "rank": 821,
-        "percentile": 85.85,
-        "confidence": 0.8,
-        "factors": {
-          "recognition": 60,
-          "selectivity": null,
-          "longevity": 90.68,
-          "community": 10.41,
-          "openness": 40
-        },
-        "algorithm": "1.2",
-        "method": "https://www.myhuiban.com/ranking"
-      },
-      "detail_page": "https://www.myhuiban.com/conference/1521"
-    },
-    {
       "id": 168,
       "short_name": "ASE",
       "full_name": "IEEE/ACM International Conference on Automated Software Engineering",
@@ -4945,8 +5077,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 50.07,
-        "rank": 1765,
-        "percentile": 69.57,
+        "rank": 1772,
+        "percentile": 69.45,
         "confidence": 0.8,
         "factors": {
           "recognition": 58,
@@ -5040,8 +5172,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 52.32,
-        "rank": 1298,
-        "percentile": 77.63,
+        "rank": 1304,
+        "percentile": 77.52,
         "confidence": 0.8,
         "factors": {
           "recognition": 58,
@@ -5106,8 +5238,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 57.13,
-        "rank": 753,
-        "percentile": 87.03,
+        "rank": 755,
+        "percentile": 86.99,
         "confidence": 0.8,
         "factors": {
           "recognition": 58,
@@ -5155,39 +5287,6 @@
       "detail_page": "https://www.myhuiban.com/conference/154"
     },
     {
-      "id": 875,
-      "short_name": "CDC",
-      "full_name": "Annual Conference on Decision and Control",
-      "submission_date": "2027-03-17",
-      "notification_date": "2027-07-15",
-      "conference_date": "2027-12-14",
-      "location": "Lisbon, Portugal",
-      "years": 66,
-      "ccf_rank": "",
-      "core_rank": "",
-      "qualis_rank": "B1",
-      "fields": [
-        "robotics"
-      ],
-      "is_extended": false,
-      "cp_index": {
-        "score": 73.08,
-        "rank": 296,
-        "percentile": 94.91,
-        "confidence": 1,
-        "factors": {
-          "recognition": 78,
-          "selectivity": 47.54,
-          "longevity": 100,
-          "community": 35.25,
-          "openness": 85
-        },
-        "algorithm": "1.2",
-        "method": "https://www.myhuiban.com/ranking"
-      },
-      "detail_page": "https://www.myhuiban.com/conference/875"
-    },
-    {
       "id": 1179,
       "short_name": "ICCSA",
       "full_name": "International Conference on Computational Science and Its Applications",
@@ -5205,8 +5304,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 67.52,
-        "rank": 398,
-        "percentile": 93.15,
+        "rank": 399,
+        "percentile": 93.13,
         "confidence": 0.8,
         "factors": {
           "recognition": 78,
@@ -5238,8 +5337,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 59.54,
-        "rank": 642,
-        "percentile": 88.94,
+        "rank": 643,
+        "percentile": 88.93,
         "confidence": 0.8,
         "factors": {
           "recognition": 58,
@@ -5271,8 +5370,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 56.74,
-        "rank": 786,
-        "percentile": 86.46,
+        "rank": 790,
+        "percentile": 86.39,
         "confidence": 0.8,
         "factors": {
           "recognition": 58,
@@ -5304,8 +5403,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 58.48,
-        "rank": 684,
-        "percentile": 88.22,
+        "rank": 685,
+        "percentile": 88.2,
         "confidence": 0.8,
         "factors": {
           "recognition": 58,
@@ -5369,8 +5468,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 56.22,
-        "rank": 819,
-        "percentile": 85.89,
+        "rank": 823,
+        "percentile": 85.82,
         "confidence": 0.8,
         "factors": {
           "recognition": 58,
@@ -5402,8 +5501,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 68.21,
-        "rank": 378,
-        "percentile": 93.5,
+        "rank": 379,
+        "percentile": 93.48,
         "confidence": 0.8,
         "factors": {
           "recognition": 78,
@@ -5416,39 +5515,6 @@
         "method": "https://www.myhuiban.com/ranking"
       },
       "detail_page": "https://www.myhuiban.com/conference/255"
-    },
-    {
-      "id": 1271,
-      "short_name": "IWANN",
-      "full_name": "International Work Conference on Artificial Neural Networks",
-      "submission_date": "2027-03-30",
-      "notification_date": "2027-04-30",
-      "conference_date": "2027-06-14",
-      "location": "Puerto de la Cruz, Tenerife, Spain",
-      "years": 19,
-      "ccf_rank": "",
-      "core_rank": "",
-      "qualis_rank": "B2",
-      "fields": [
-        "ai"
-      ],
-      "is_extended": false,
-      "cp_index": {
-        "score": 62.28,
-        "rank": 555,
-        "percentile": 90.44,
-        "confidence": 0.8,
-        "factors": {
-          "recognition": 68,
-          "selectivity": null,
-          "longevity": 80.67,
-          "community": 40.95,
-          "openness": 55
-        },
-        "algorithm": "1.2",
-        "method": "https://www.myhuiban.com/ranking"
-      },
-      "detail_page": "https://www.myhuiban.com/conference/1271"
     },
     {
       "id": 614,
@@ -5570,8 +5636,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 58.05,
-        "rank": 710,
-        "percentile": 87.77,
+        "rank": 711,
+        "percentile": 87.75,
         "confidence": 0.8,
         "factors": {
           "recognition": 60,
@@ -5701,8 +5767,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 67.25,
-        "rank": 408,
-        "percentile": 92.98,
+        "rank": 409,
+        "percentile": 92.96,
         "confidence": 0.8,
         "factors": {
           "recognition": 78,
@@ -5900,8 +5966,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 58.15,
-        "rank": 705,
-        "percentile": 87.86,
+        "rank": 706,
+        "percentile": 87.84,
         "confidence": 0.8,
         "factors": {
           "recognition": 58,
@@ -5996,8 +6062,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 59.81,
-        "rank": 635,
-        "percentile": 89.06,
+        "rank": 636,
+        "percentile": 89.05,
         "confidence": 0.8,
         "factors": {
           "recognition": 72,
@@ -6093,8 +6159,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 53.49,
-        "rank": 1109,
-        "percentile": 80.89,
+        "rank": 1114,
+        "percentile": 80.8,
         "confidence": 0.8,
         "factors": {
           "recognition": 58,
@@ -6128,8 +6194,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 56.81,
-        "rank": 780,
-        "percentile": 86.56,
+        "rank": 783,
+        "percentile": 86.51,
         "confidence": 0.8,
         "factors": {
           "recognition": 58,
@@ -6161,8 +6227,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 57.9,
-        "rank": 716,
-        "percentile": 87.67,
+        "rank": 717,
+        "percentile": 87.65,
         "confidence": 0.8,
         "factors": {
           "recognition": 58,
@@ -6194,8 +6260,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 56.61,
-        "rank": 794,
-        "percentile": 86.32,
+        "rank": 798,
+        "percentile": 86.25,
         "confidence": 0.8,
         "factors": {
           "recognition": 58,
@@ -6228,8 +6294,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 56.03,
-        "rank": 835,
-        "percentile": 85.61,
+        "rank": 839,
+        "percentile": 85.54,
         "confidence": 0.8,
         "factors": {
           "recognition": 58,
@@ -6261,8 +6327,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 59.48,
-        "rank": 643,
-        "percentile": 88.93,
+        "rank": 644,
+        "percentile": 88.91,
         "confidence": 0.8,
         "factors": {
           "recognition": 60,
@@ -6327,8 +6393,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 55.72,
-        "rank": 865,
-        "percentile": 85.1,
+        "rank": 869,
+        "percentile": 85.03,
         "confidence": 0.8,
         "factors": {
           "recognition": 58,
@@ -6391,8 +6457,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 59.11,
-        "rank": 658,
-        "percentile": 88.67,
+        "rank": 659,
+        "percentile": 88.65,
         "confidence": 0.8,
         "factors": {
           "recognition": 58,
@@ -6422,8 +6488,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 59.22,
-        "rank": 653,
-        "percentile": 88.75,
+        "rank": 654,
+        "percentile": 88.74,
         "confidence": 0.8,
         "factors": {
           "recognition": 58,
@@ -6488,8 +6554,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 43.49,
-        "rank": 3757,
-        "percentile": 35.21,
+        "rank": 3756,
+        "percentile": 35.23,
         "confidence": 0.8,
         "factors": {
           "recognition": 58,
@@ -6554,8 +6620,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 56.65,
-        "rank": 791,
-        "percentile": 86.37,
+        "rank": 795,
+        "percentile": 86.3,
         "confidence": 0.8,
         "factors": {
           "recognition": 58,
@@ -6568,39 +6634,6 @@
         "method": "https://www.myhuiban.com/ranking"
       },
       "detail_page": "https://www.myhuiban.com/conference/1612"
-    },
-    {
-      "id": 1242,
-      "short_name": "AIA'",
-      "full_name": "International Conference on Artificial Intelligence and Application",
-      "submission_date": "2027-05-26",
-      "notification_date": null,
-      "conference_date": "2027-06-11",
-      "location": "Kuala Lumpur, Malaysia",
-      "years": 9,
-      "ccf_rank": "",
-      "core_rank": "",
-      "qualis_rank": "B4",
-      "fields": [
-        "ai"
-      ],
-      "is_extended": false,
-      "cp_index": {
-        "score": 53.92,
-        "rank": 1038,
-        "percentile": 82.11,
-        "confidence": 0.8,
-        "factors": {
-          "recognition": 54,
-          "selectivity": null,
-          "longevity": 62,
-          "community": 43.67,
-          "openness": 55
-        },
-        "algorithm": "1.2",
-        "method": "https://www.myhuiban.com/ranking"
-      },
-      "detail_page": "https://www.myhuiban.com/conference/1242"
     },
     {
       "id": 224,
@@ -6720,8 +6753,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 45.66,
-        "rank": 2865,
-        "percentile": 50.6,
+        "rank": 2871,
+        "percentile": 50.49,
         "confidence": 0.8,
         "factors": {
           "recognition": 58,
@@ -6765,6 +6798,39 @@
         "method": "https://www.myhuiban.com/ranking"
       },
       "detail_page": "https://www.myhuiban.com/conference/1042"
+    },
+    {
+      "id": 1452,
+      "short_name": "INISTA",
+      "full_name": "International Conference on Innovations in Intelligent Systems and Applications",
+      "submission_date": "2027-06-25",
+      "notification_date": "2027-07-15",
+      "conference_date": "2027-08-23",
+      "location": "Venice, Italy",
+      "years": 21,
+      "ccf_rank": "",
+      "core_rank": "C",
+      "qualis_rank": "",
+      "fields": [
+        "ai"
+      ],
+      "is_extended": false,
+      "cp_index": {
+        "score": 56.91,
+        "rank": 773,
+        "percentile": 86.68,
+        "confidence": 0.8,
+        "factors": {
+          "recognition": 58,
+          "selectivity": null,
+          "longevity": 83.24,
+          "community": 17.09,
+          "openness": 55
+        },
+        "algorithm": "1.2",
+        "method": "https://www.myhuiban.com/ranking"
+      },
+      "detail_page": "https://www.myhuiban.com/conference/1452"
     }
   ]
 }

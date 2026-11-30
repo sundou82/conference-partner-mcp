@@ -2,7 +2,7 @@
   "title": "Top journals by impact factor",
   "note": "The 300 highest reported impact factors. Figures are as published by the journal and may lag the latest JCR.",
   "source": "https://www.myhuiban.com/api/journals/rankings/highest_if",
-  "generated_at": "2026-11-23T16:25:22+00:00",
+  "generated_at": "2026-11-30T17:22:15+00:00",
   "count": 299,
   "attribution": "Conference Partner (myhuiban.com). CCF / CORE / QUALIS values are reproduced as published; cite those bodies for them. cp_index is computed by Conference Partner - cite https://www.myhuiban.com/ranking and the algorithm version on the row, and keep the score with its rank or confidence.",
   "journals": [
@@ -545,6 +545,19 @@
         "energy"
       ],
       "detail_page": "https://www.myhuiban.com/journal/1130"
+    },
+    {
+      "id": 1260,
+      "short_name": "TCE",
+      "full_name": "IEEE Transactions on Consumer Electronics",
+      "impact_factor": "9.9",
+      "publisher": "IEEE",
+      "issn": "0098-3063",
+      "ccf_rank": "",
+      "fields": [
+        "ee"
+      ],
+      "detail_page": "https://www.myhuiban.com/journal/1260"
     },
     {
       "id": 1053,
@@ -1249,19 +1262,6 @@
       "detail_page": "https://www.myhuiban.com/journal/208"
     },
     {
-      "id": 1134,
-      "short_name": "TIE",
-      "full_name": "IEEE Transactions on Industrial Electronics",
-      "impact_factor": "7.5",
-      "publisher": "IEEE",
-      "issn": "0278-0046",
-      "ccf_rank": "",
-      "fields": [
-        "ee"
-      ],
-      "detail_page": "https://www.myhuiban.com/journal/1134"
-    },
-    {
       "id": 481,
       "short_name": "",
       "full_name": "Fuzzy Optimization and Decision Making",
@@ -1301,19 +1301,6 @@
       "detail_page": "https://www.myhuiban.com/journal/1191"
     },
     {
-      "id": 732,
-      "short_name": "",
-      "full_name": "IEEE/ASME Transactions on Mechatronics",
-      "impact_factor": "7.3",
-      "publisher": "IEEE",
-      "issn": "1083-4435",
-      "ccf_rank": "",
-      "fields": [
-        "robotics"
-      ],
-      "detail_page": "https://www.myhuiban.com/journal/732"
-    },
-    {
       "id": 1147,
       "short_name": "",
       "full_name": "IEEE Control Systems Magazine",
@@ -1327,15 +1314,17 @@
       "detail_page": "https://www.myhuiban.com/journal/1147"
     },
     {
-      "id": 821,
+      "id": 732,
       "short_name": "",
-      "full_name": "Ecological Informatics",
+      "full_name": "IEEE/ASME Transactions on Mechatronics",
       "impact_factor": "7.3",
-      "publisher": "Elsevier",
-      "issn": "1574-9541",
+      "publisher": "IEEE",
+      "issn": "1083-4435",
       "ccf_rank": "",
-      "fields": [],
-      "detail_page": "https://www.myhuiban.com/journal/821"
+      "fields": [
+        "robotics"
+      ],
+      "detail_page": "https://www.myhuiban.com/journal/732"
     },
     {
       "id": 349,
@@ -1347,6 +1336,17 @@
       "ccf_rank": "",
       "fields": [],
       "detail_page": "https://www.myhuiban.com/journal/349"
+    },
+    {
+      "id": 821,
+      "short_name": "",
+      "full_name": "Ecological Informatics",
+      "impact_factor": "7.3",
+      "publisher": "Elsevier",
+      "issn": "1574-9541",
+      "ccf_rank": "",
+      "fields": [],
+      "detail_page": "https://www.myhuiban.com/journal/821"
     },
     {
       "id": 1129,
@@ -1401,6 +1401,19 @@
       "detail_page": "https://www.myhuiban.com/journal/197"
     },
     {
+      "id": 1042,
+      "short_name": "TCCN",
+      "full_name": "IEEE Transactions on Cognitive Communications and Networking",
+      "impact_factor": "7.0",
+      "publisher": "IEEE",
+      "issn": "2372-2045",
+      "ccf_rank": "",
+      "fields": [
+        "network"
+      ],
+      "detail_page": "https://www.myhuiban.com/journal/1042"
+    },
+    {
       "id": 726,
       "short_name": "JAIS",
       "full_name": "Journal of the Association of Information Systems",
@@ -1427,17 +1440,15 @@
       "detail_page": "https://www.myhuiban.com/journal/725"
     },
     {
-      "id": 1042,
-      "short_name": "TCCN",
-      "full_name": "IEEE Transactions on Cognitive Communications and Networking",
-      "impact_factor": "7.0",
-      "publisher": "IEEE",
-      "issn": "2372-2045",
-      "ccf_rank": "",
-      "fields": [
-        "network"
-      ],
-      "detail_page": "https://www.myhuiban.com/journal/1042"
+      "id": 113,
+      "short_name": "IPM",
+      "full_name": "Information Processing & Management",
+      "impact_factor": "6.9",
+      "publisher": "Elsevier",
+      "issn": "0306-4573",
+      "ccf_rank": "B",
+      "fields": [],
+      "detail_page": "https://www.myhuiban.com/journal/113"
     },
     {
       "id": 727,
@@ -1451,15 +1462,15 @@
       "detail_page": "https://www.myhuiban.com/journal/727"
     },
     {
-      "id": 113,
-      "short_name": "IPM",
-      "full_name": "Information Processing & Management",
+      "id": 1192,
+      "short_name": "",
+      "full_name": "Surface and Coatings Technology",
       "impact_factor": "6.9",
       "publisher": "Elsevier",
-      "issn": "0306-4573",
-      "ccf_rank": "B",
+      "issn": "0257-8972",
+      "ccf_rank": "",
       "fields": [],
-      "detail_page": "https://www.myhuiban.com/journal/113"
+      "detail_page": "https://www.myhuiban.com/journal/1192"
     },
     {
       "id": 810,
@@ -1473,17 +1484,6 @@
         "management"
       ],
       "detail_page": "https://www.myhuiban.com/journal/810"
-    },
-    {
-      "id": 1192,
-      "short_name": "",
-      "full_name": "Surface and Coatings Technology",
-      "impact_factor": "6.9",
-      "publisher": "Elsevier",
-      "issn": "0257-8972",
-      "ccf_rank": "",
-      "fields": [],
-      "detail_page": "https://www.myhuiban.com/journal/1192"
     },
     {
       "id": 1190,
@@ -1508,6 +1508,19 @@
       "detail_page": "https://www.myhuiban.com/journal/753"
     },
     {
+      "id": 1187,
+      "short_name": "TQC",
+      "full_name": "ACM Transactions on Quantum Computing",
+      "impact_factor": "6.8",
+      "publisher": "ACM",
+      "issn": "2643-6817",
+      "ccf_rank": "C",
+      "fields": [
+        "systems"
+      ],
+      "detail_page": "https://www.myhuiban.com/journal/1187"
+    },
+    {
       "id": 713,
       "short_name": "",
       "full_name": "Internet and Higher Education",
@@ -1522,17 +1535,17 @@
       "detail_page": "https://www.myhuiban.com/journal/713"
     },
     {
-      "id": 1187,
-      "short_name": "TQC",
-      "full_name": "ACM Transactions on Quantum Computing",
-      "impact_factor": "6.8",
-      "publisher": "ACM",
-      "issn": "2643-6817",
-      "ccf_rank": "C",
+      "id": 1044,
+      "short_name": "TGCN",
+      "full_name": "IEEE Transactions on Green Communications and Networking",
+      "impact_factor": "6.7",
+      "publisher": "IEEE",
+      "issn": "2473-2400",
+      "ccf_rank": "",
       "fields": [
-        "systems"
+        "network"
       ],
-      "detail_page": "https://www.myhuiban.com/journal/1187"
+      "detail_page": "https://www.myhuiban.com/journal/1044"
     },
     {
       "id": 1231,
@@ -1559,17 +1572,15 @@
       "detail_page": "https://www.myhuiban.com/journal/662"
     },
     {
-      "id": 1044,
-      "short_name": "TGCN",
-      "full_name": "IEEE Transactions on Green Communications and Networking",
-      "impact_factor": "6.7",
-      "publisher": "IEEE",
-      "issn": "2473-2400",
+      "id": 787,
+      "short_name": "",
+      "full_name": "Computer Assisted Language Learning",
+      "impact_factor": "6.6",
+      "publisher": "Taylor & Francis",
+      "issn": "0958-8221",
       "ccf_rank": "",
-      "fields": [
-        "network"
-      ],
-      "detail_page": "https://www.myhuiban.com/journal/1044"
+      "fields": [],
+      "detail_page": "https://www.myhuiban.com/journal/787"
     },
     {
       "id": 139,
@@ -1585,17 +1596,6 @@
       "detail_page": "https://www.myhuiban.com/journal/139"
     },
     {
-      "id": 787,
-      "short_name": "",
-      "full_name": "Computer Assisted Language Learning",
-      "impact_factor": "6.6",
-      "publisher": "Taylor & Francis",
-      "issn": "0958-8221",
-      "ccf_rank": "",
-      "fields": [],
-      "detail_page": "https://www.myhuiban.com/journal/787"
-    },
-    {
       "id": 589,
       "short_name": "TIST",
       "full_name": "ACM Transactions on Intelligent Systems and Technology",
@@ -1607,17 +1607,6 @@
         "ai"
       ],
       "detail_page": "https://www.myhuiban.com/journal/589"
-    },
-    {
-      "id": 745,
-      "short_name": "",
-      "full_name": "Computers & Industrial Engineering",
-      "impact_factor": "6.5",
-      "publisher": "Elsevier",
-      "issn": "0360-8352",
-      "ccf_rank": "",
-      "fields": [],
-      "detail_page": "https://www.myhuiban.com/journal/745"
     },
     {
       "id": 1225,
@@ -1633,41 +1622,15 @@
       "detail_page": "https://www.myhuiban.com/journal/1225"
     },
     {
-      "id": 684,
+      "id": 745,
       "short_name": "",
-      "full_name": "Vehicular Communications",
+      "full_name": "Computers & Industrial Engineering",
       "impact_factor": "6.5",
       "publisher": "Elsevier",
-      "issn": "2214-2096",
-      "ccf_rank": "",
-      "fields": [
-        "network"
-      ],
-      "detail_page": "https://www.myhuiban.com/journal/684"
-    },
-    {
-      "id": 682,
-      "short_name": "",
-      "full_name": "ISA Transactions",
-      "impact_factor": "6.5",
-      "publisher": "Elsevier",
-      "issn": "0019-0578",
+      "issn": "0360-8352",
       "ccf_rank": "",
       "fields": [],
-      "detail_page": "https://www.myhuiban.com/journal/682"
-    },
-    {
-      "id": 141,
-      "short_name": "TVCG",
-      "full_name": "IEEE Transactions on Visualization and Computer Graphics",
-      "impact_factor": "6.5",
-      "publisher": "IEEE",
-      "issn": "1077-2626",
-      "ccf_rank": "A",
-      "fields": [
-        "graphics"
-      ],
-      "detail_page": "https://www.myhuiban.com/journal/141"
+      "detail_page": "https://www.myhuiban.com/journal/745"
     },
     {
       "id": 234,
@@ -1683,6 +1646,19 @@
       "detail_page": "https://www.myhuiban.com/journal/234"
     },
     {
+      "id": 141,
+      "short_name": "TVCG",
+      "full_name": "IEEE Transactions on Visualization and Computer Graphics",
+      "impact_factor": "6.5",
+      "publisher": "IEEE",
+      "issn": "1077-2626",
+      "ccf_rank": "A",
+      "fields": [
+        "graphics"
+      ],
+      "detail_page": "https://www.myhuiban.com/journal/141"
+    },
+    {
       "id": 1052,
       "short_name": "",
       "full_name": "IEEE Transactions on Emerging Topics in Computational Intelligence",
@@ -1694,6 +1670,30 @@
         "ai"
       ],
       "detail_page": "https://www.myhuiban.com/journal/1052"
+    },
+    {
+      "id": 682,
+      "short_name": "",
+      "full_name": "ISA Transactions",
+      "impact_factor": "6.5",
+      "publisher": "Elsevier",
+      "issn": "0019-0578",
+      "ccf_rank": "",
+      "fields": [],
+      "detail_page": "https://www.myhuiban.com/journal/682"
+    },
+    {
+      "id": 684,
+      "short_name": "",
+      "full_name": "Vehicular Communications",
+      "impact_factor": "6.5",
+      "publisher": "Elsevier",
+      "issn": "2214-2096",
+      "ccf_rank": "",
+      "fields": [
+        "network"
+      ],
+      "detail_page": "https://www.myhuiban.com/journal/684"
     },
     {
       "id": 768,
@@ -1709,19 +1709,6 @@
       "detail_page": "https://www.myhuiban.com/journal/768"
     },
     {
-      "id": 702,
-      "short_name": "TASAE",
-      "full_name": "IEEE Transactions on Automation Science and Engineering",
-      "impact_factor": "6.4",
-      "publisher": "IEEE",
-      "issn": "1545-5955",
-      "ccf_rank": "B",
-      "fields": [
-        "robotics"
-      ],
-      "detail_page": "https://www.myhuiban.com/journal/702"
-    },
-    {
       "id": 838,
       "short_name": "",
       "full_name": "Information Technology for Development",
@@ -1731,19 +1718,6 @@
       "ccf_rank": "",
       "fields": [],
       "detail_page": "https://www.myhuiban.com/journal/838"
-    },
-    {
-      "id": 822,
-      "short_name": "",
-      "full_name": "Telecommunications Policy",
-      "impact_factor": "6.4",
-      "publisher": "Elsevier",
-      "issn": "0308-5961",
-      "ccf_rank": "",
-      "fields": [
-        "network"
-      ],
-      "detail_page": "https://www.myhuiban.com/journal/822"
     },
     {
       "id": 428,
@@ -1772,30 +1746,41 @@
       "detail_page": "https://www.myhuiban.com/journal/223"
     },
     {
-      "id": 730,
+      "id": 822,
       "short_name": "",
-      "full_name": "Information Systems Journal",
-      "impact_factor": "6.3",
-      "publisher": "Wiley",
-      "issn": "1350-1917",
+      "full_name": "Telecommunications Policy",
+      "impact_factor": "6.4",
+      "publisher": "Elsevier",
+      "issn": "0308-5961",
       "ccf_rank": "",
       "fields": [
-        "web"
+        "network"
       ],
-      "detail_page": "https://www.myhuiban.com/journal/730"
+      "detail_page": "https://www.myhuiban.com/journal/822"
     },
     {
-      "id": 361,
-      "short_name": "",
-      "full_name": "Computers in Biology and Medicine",
-      "impact_factor": "6.3",
-      "publisher": "Elsevier",
-      "issn": "0010-4825",
-      "ccf_rank": "",
+      "id": 702,
+      "short_name": "TASAE",
+      "full_name": "IEEE Transactions on Automation Science and Engineering",
+      "impact_factor": "6.4",
+      "publisher": "IEEE",
+      "issn": "1545-5955",
+      "ccf_rank": "B",
       "fields": [
-        "bio"
+        "robotics"
       ],
-      "detail_page": "https://www.myhuiban.com/journal/361"
+      "detail_page": "https://www.myhuiban.com/journal/702"
+    },
+    {
+      "id": 342,
+      "short_name": "",
+      "full_name": "IEEE Network",
+      "impact_factor": "6.3",
+      "publisher": "IEEE",
+      "issn": "0890-8044",
+      "ccf_rank": "",
+      "fields": [],
+      "detail_page": "https://www.myhuiban.com/journal/342"
     },
     {
       "id": 1245,
@@ -1809,15 +1794,17 @@
       "detail_page": "https://www.myhuiban.com/journal/1245"
     },
     {
-      "id": 342,
+      "id": 730,
       "short_name": "",
-      "full_name": "IEEE Network",
+      "full_name": "Information Systems Journal",
       "impact_factor": "6.3",
-      "publisher": "IEEE",
-      "issn": "0890-8044",
+      "publisher": "Wiley",
+      "issn": "1350-1917",
       "ccf_rank": "",
-      "fields": [],
-      "detail_page": "https://www.myhuiban.com/journal/342"
+      "fields": [
+        "web"
+      ],
+      "detail_page": "https://www.myhuiban.com/journal/730"
     },
     {
       "id": 1067,
@@ -1843,6 +1830,19 @@
       "ccf_rank": "",
       "fields": [],
       "detail_page": "https://www.myhuiban.com/journal/371"
+    },
+    {
+      "id": 361,
+      "short_name": "",
+      "full_name": "Computers in Biology and Medicine",
+      "impact_factor": "6.3",
+      "publisher": "Elsevier",
+      "issn": "0010-4825",
+      "ccf_rank": "",
+      "fields": [
+        "bio"
+      ],
+      "detail_page": "https://www.myhuiban.com/journal/361"
     },
     {
       "id": 77,
@@ -1895,6 +1895,17 @@
       "detail_page": "https://www.myhuiban.com/journal/1257"
     },
     {
+      "id": 780,
+      "short_name": "JCDE",
+      "full_name": "Journal of Computational Design and Engineering",
+      "impact_factor": "6.1",
+      "publisher": "Oxford",
+      "issn": "2288-4300",
+      "ccf_rank": "",
+      "fields": [],
+      "detail_page": "https://www.myhuiban.com/journal/780"
+    },
+    {
       "id": 859,
       "short_name": "",
       "full_name": "BioData Mining",
@@ -1906,17 +1917,17 @@
       "detail_page": "https://www.myhuiban.com/journal/859"
     },
     {
-      "id": 1246,
-      "short_name": "",
-      "full_name": "IEEE Transactions on Vehicular Technology",
+      "id": 1041,
+      "short_name": "OJ-COMS",
+      "full_name": "IEEE Open Journal of the Communications Society",
       "impact_factor": "6.1",
       "publisher": "IEEE",
-      "issn": "0018-9545",
+      "issn": "2644-125X",
       "ccf_rank": "",
       "fields": [
         "network"
       ],
-      "detail_page": "https://www.myhuiban.com/journal/1246"
+      "detail_page": "https://www.myhuiban.com/journal/1041"
     },
     {
       "id": 678,
@@ -1932,28 +1943,17 @@
       "detail_page": "https://www.myhuiban.com/journal/678"
     },
     {
-      "id": 780,
-      "short_name": "JCDE",
-      "full_name": "Journal of Computational Design and Engineering",
-      "impact_factor": "6.1",
-      "publisher": "Oxford",
-      "issn": "2288-4300",
-      "ccf_rank": "",
-      "fields": [],
-      "detail_page": "https://www.myhuiban.com/journal/780"
-    },
-    {
-      "id": 1041,
-      "short_name": "OJ-COMS",
-      "full_name": "IEEE Open Journal of the Communications Society",
+      "id": 1246,
+      "short_name": "",
+      "full_name": "IEEE Transactions on Vehicular Technology",
       "impact_factor": "6.1",
       "publisher": "IEEE",
-      "issn": "2644-125X",
+      "issn": "0018-9545",
       "ccf_rank": "",
       "fields": [
         "network"
       ],
-      "detail_page": "https://www.myhuiban.com/journal/1041"
+      "detail_page": "https://www.myhuiban.com/journal/1246"
     },
     {
       "id": 392,
@@ -1996,15 +1996,18 @@
       "detail_page": "https://www.myhuiban.com/journal/202"
     },
     {
-      "id": 743,
-      "short_name": "",
-      "full_name": "European Journal of Operational Research",
+      "id": 23,
+      "short_name": "TOMM",
+      "full_name": "ACM Transactions on Multimedia Computing, Communications and Applications",
       "impact_factor": "6.0",
-      "publisher": "Elsevier",
-      "issn": "0377-2217",
-      "ccf_rank": "",
-      "fields": [],
-      "detail_page": "https://www.myhuiban.com/journal/743"
+      "publisher": "ACM",
+      "issn": "1551-6857",
+      "ccf_rank": "B",
+      "fields": [
+        "network",
+        "graphics"
+      ],
+      "detail_page": "https://www.myhuiban.com/journal/23"
     },
     {
       "id": 4,
@@ -2033,31 +2036,15 @@
       "detail_page": "https://www.myhuiban.com/journal/115"
     },
     {
-      "id": 23,
-      "short_name": "TOMM",
-      "full_name": "ACM Transactions on Multimedia Computing, Communications and Applications",
+      "id": 743,
+      "short_name": "",
+      "full_name": "European Journal of Operational Research",
       "impact_factor": "6.0",
-      "publisher": "ACM",
-      "issn": "1551-6857",
-      "ccf_rank": "B",
-      "fields": [
-        "network",
-        "graphics"
-      ],
-      "detail_page": "https://www.myhuiban.com/journal/23"
-    },
-    {
-      "id": 703,
-      "short_name": "JBI",
-      "full_name": "Journal of Biomedical Informatics",
-      "impact_factor": "5.9",
       "publisher": "Elsevier",
-      "issn": "1532-0464",
-      "ccf_rank": "C",
-      "fields": [
-        "bio"
-      ],
-      "detail_page": "https://www.myhuiban.com/journal/703"
+      "issn": "0377-2217",
+      "ccf_rank": "",
+      "fields": [],
+      "detail_page": "https://www.myhuiban.com/journal/743"
     },
     {
       "id": 36,
@@ -2073,17 +2060,17 @@
       "detail_page": "https://www.myhuiban.com/journal/36"
     },
     {
-      "id": 1230,
-      "short_name": "",
-      "full_name": "Carbon Trends",
-      "impact_factor": "5.8",
+      "id": 703,
+      "short_name": "JBI",
+      "full_name": "Journal of Biomedical Informatics",
+      "impact_factor": "5.9",
       "publisher": "Elsevier",
-      "issn": "2667-0569",
-      "ccf_rank": "",
+      "issn": "1532-0464",
+      "ccf_rank": "C",
       "fields": [
-        "energy"
+        "bio"
       ],
-      "detail_page": "https://www.myhuiban.com/journal/1230"
+      "detail_page": "https://www.myhuiban.com/journal/703"
     },
     {
       "id": 322,
@@ -2112,128 +2099,17 @@
       "detail_page": "https://www.myhuiban.com/journal/729"
     },
     {
-      "id": 572,
-      "short_name": "TBD",
-      "full_name": "IEEE Transactions on Big Data",
-      "impact_factor": "5.7",
-      "publisher": "IEEE",
-      "issn": "2332-7790",
-      "ccf_rank": "C",
-      "fields": [
-        "data"
-      ],
-      "detail_page": "https://www.myhuiban.com/journal/572"
-    },
-    {
-      "id": 892,
+      "id": 1230,
       "short_name": "",
-      "full_name": "Sustainable Computing: Informatics and Systems",
-      "impact_factor": "5.7",
+      "full_name": "Carbon Trends",
+      "impact_factor": "5.8",
       "publisher": "Elsevier",
-      "issn": "2210-5379",
+      "issn": "2667-0569",
       "ccf_rank": "",
       "fields": [
         "energy"
       ],
-      "detail_page": "https://www.myhuiban.com/journal/892"
-    },
-    {
-      "id": 1138,
-      "short_name": "IEM",
-      "full_name": "IEEE Industrial Electronics Magazine",
-      "impact_factor": "5.7",
-      "publisher": "IEEE",
-      "issn": "1932-4529",
-      "ccf_rank": "",
-      "fields": [
-        "ee"
-      ],
-      "detail_page": "https://www.myhuiban.com/journal/1138"
-    },
-    {
-      "id": 348,
-      "short_name": "",
-      "full_name": "Advances in Engineering Software",
-      "impact_factor": "5.7",
-      "publisher": "Elsevier",
-      "issn": "0965-9978",
-      "ccf_rank": "",
-      "fields": [
-        "se"
-      ],
-      "detail_page": "https://www.myhuiban.com/journal/348"
-    },
-    {
-      "id": 748,
-      "short_name": "",
-      "full_name": "Journal of Cheminformatics",
-      "impact_factor": "5.7",
-      "publisher": "Chemistry Central",
-      "issn": "1758-2946",
-      "ccf_rank": "",
-      "fields": [],
-      "detail_page": "https://www.myhuiban.com/journal/748"
-    },
-    {
-      "id": 1118,
-      "short_name": "",
-      "full_name": "Materials Research Bulletin",
-      "impact_factor": "5.7",
-      "publisher": "Elsevier",
-      "issn": "0025-5408",
-      "ccf_rank": "",
-      "fields": [
-        "materials"
-      ],
-      "detail_page": "https://www.myhuiban.com/journal/1118"
-    },
-    {
-      "id": 834,
-      "short_name": "",
-      "full_name": "ReCALL",
-      "impact_factor": "5.7",
-      "publisher": "Cambridge University Press",
-      "issn": "0958-3440",
-      "ccf_rank": "",
-      "fields": [],
-      "detail_page": "https://www.myhuiban.com/journal/834"
-    },
-    {
-      "id": 1193,
-      "short_name": "",
-      "full_name": "Materials Science and Engineering: B",
-      "impact_factor": "5.7",
-      "publisher": "Elsevier",
-      "issn": "0921-5107",
-      "ccf_rank": "",
-      "fields": [
-        "materials"
-      ],
-      "detail_page": "https://www.myhuiban.com/journal/1193"
-    },
-    {
-      "id": 1104,
-      "short_name": "",
-      "full_name": "IEEE Transactions on Reliability",
-      "impact_factor": "5.7",
-      "publisher": "IEEE",
-      "issn": "0018-9529",
-      "ccf_rank": "C",
-      "fields": [],
-      "detail_page": "https://www.myhuiban.com/journal/1104"
-    },
-    {
-      "id": 414,
-      "short_name": "",
-      "full_name": "Sustainable Computing",
-      "impact_factor": "5.7",
-      "publisher": "Elsevier",
-      "issn": "2210-5379",
-      "ccf_rank": "",
-      "fields": [
-        "energy"
-      ],
-      "detail_page": "https://www.myhuiban.com/journal/414"
+      "detail_page": "https://www.myhuiban.com/journal/1230"
     },
     {
       "id": 783,
@@ -2249,28 +2125,128 @@
       "detail_page": "https://www.myhuiban.com/journal/783"
     },
     {
-      "id": 78,
-      "short_name": "TSE",
-      "full_name": "IEEE Transactions on Software Engineering",
-      "impact_factor": "5.6",
+      "id": 1138,
+      "short_name": "IEM",
+      "full_name": "IEEE Industrial Electronics Magazine",
+      "impact_factor": "5.7",
       "publisher": "IEEE",
-      "issn": "0098-5589 ",
-      "ccf_rank": "A",
+      "issn": "1932-4529",
+      "ccf_rank": "",
+      "fields": [
+        "ee"
+      ],
+      "detail_page": "https://www.myhuiban.com/journal/1138"
+    },
+    {
+      "id": 1118,
+      "short_name": "",
+      "full_name": "Materials Research Bulletin",
+      "impact_factor": "5.7",
+      "publisher": "Elsevier",
+      "issn": "0025-5408",
+      "ccf_rank": "",
+      "fields": [
+        "materials"
+      ],
+      "detail_page": "https://www.myhuiban.com/journal/1118"
+    },
+    {
+      "id": 1193,
+      "short_name": "",
+      "full_name": "Materials Science and Engineering: B",
+      "impact_factor": "5.7",
+      "publisher": "Elsevier",
+      "issn": "0921-5107",
+      "ccf_rank": "",
+      "fields": [
+        "materials"
+      ],
+      "detail_page": "https://www.myhuiban.com/journal/1193"
+    },
+    {
+      "id": 892,
+      "short_name": "",
+      "full_name": "Sustainable Computing: Informatics and Systems",
+      "impact_factor": "5.7",
+      "publisher": "Elsevier",
+      "issn": "2210-5379",
+      "ccf_rank": "",
+      "fields": [
+        "energy"
+      ],
+      "detail_page": "https://www.myhuiban.com/journal/892"
+    },
+    {
+      "id": 572,
+      "short_name": "TBD",
+      "full_name": "IEEE Transactions on Big Data",
+      "impact_factor": "5.7",
+      "publisher": "IEEE",
+      "issn": "2332-7790",
+      "ccf_rank": "C",
+      "fields": [
+        "data"
+      ],
+      "detail_page": "https://www.myhuiban.com/journal/572"
+    },
+    {
+      "id": 748,
+      "short_name": "",
+      "full_name": "Journal of Cheminformatics",
+      "impact_factor": "5.7",
+      "publisher": "Chemistry Central",
+      "issn": "1758-2946",
+      "ccf_rank": "",
+      "fields": [],
+      "detail_page": "https://www.myhuiban.com/journal/748"
+    },
+    {
+      "id": 414,
+      "short_name": "",
+      "full_name": "Sustainable Computing",
+      "impact_factor": "5.7",
+      "publisher": "Elsevier",
+      "issn": "2210-5379",
+      "ccf_rank": "",
+      "fields": [
+        "energy"
+      ],
+      "detail_page": "https://www.myhuiban.com/journal/414"
+    },
+    {
+      "id": 348,
+      "short_name": "",
+      "full_name": "Advances in Engineering Software",
+      "impact_factor": "5.7",
+      "publisher": "Elsevier",
+      "issn": "0965-9978",
+      "ccf_rank": "",
       "fields": [
         "se"
       ],
-      "detail_page": "https://www.myhuiban.com/journal/78"
+      "detail_page": "https://www.myhuiban.com/journal/348"
     },
     {
-      "id": 788,
+      "id": 834,
       "short_name": "",
-      "full_name": "Information Technology & People",
-      "impact_factor": "5.6",
-      "publisher": "Emerald",
-      "issn": "0959-3845",
+      "full_name": "ReCALL",
+      "impact_factor": "5.7",
+      "publisher": "Cambridge University Press",
+      "issn": "0958-3440",
       "ccf_rank": "",
       "fields": [],
-      "detail_page": "https://www.myhuiban.com/journal/788"
+      "detail_page": "https://www.myhuiban.com/journal/834"
+    },
+    {
+      "id": 1104,
+      "short_name": "",
+      "full_name": "IEEE Transactions on Reliability",
+      "impact_factor": "5.7",
+      "publisher": "IEEE",
+      "issn": "0018-9529",
+      "ccf_rank": "C",
+      "fields": [],
+      "detail_page": "https://www.myhuiban.com/journal/1104"
     },
     {
       "id": 1164,
@@ -2297,6 +2273,30 @@
       "detail_page": "https://www.myhuiban.com/journal/1116"
     },
     {
+      "id": 78,
+      "short_name": "TSE",
+      "full_name": "IEEE Transactions on Software Engineering",
+      "impact_factor": "5.6",
+      "publisher": "IEEE",
+      "issn": "0098-5589 ",
+      "ccf_rank": "A",
+      "fields": [
+        "se"
+      ],
+      "detail_page": "https://www.myhuiban.com/journal/78"
+    },
+    {
+      "id": 788,
+      "short_name": "",
+      "full_name": "Information Technology & People",
+      "impact_factor": "5.6",
+      "publisher": "Emerald",
+      "issn": "0959-3845",
+      "ccf_rank": "",
+      "fields": [],
+      "detail_page": "https://www.myhuiban.com/journal/788"
+    },
+    {
       "id": 347,
       "short_name": "",
       "full_name": "Applied Mathematical Modelling",
@@ -2308,15 +2308,17 @@
       "detail_page": "https://www.myhuiban.com/journal/347"
     },
     {
-      "id": 736,
-      "short_name": "JCTC",
-      "full_name": "Journal of Chemical Theory and Computation",
+      "id": 1046,
+      "short_name": "WCL",
+      "full_name": "IEEE Wireless Communications Letters",
       "impact_factor": "5.5",
-      "publisher": "American Chemical Society",
-      "issn": "1549-9618",
+      "publisher": "IEEE",
+      "issn": "2162-2337",
       "ccf_rank": "",
-      "fields": [],
-      "detail_page": "https://www.myhuiban.com/journal/736"
+      "fields": [
+        "network"
+      ],
+      "detail_page": "https://www.myhuiban.com/journal/1046"
     },
     {
       "id": 1183,
@@ -2333,17 +2335,15 @@
       "detail_page": "https://www.myhuiban.com/journal/1183"
     },
     {
-      "id": 1046,
-      "short_name": "WCL",
-      "full_name": "IEEE Wireless Communications Letters",
+      "id": 736,
+      "short_name": "JCTC",
+      "full_name": "Journal of Chemical Theory and Computation",
       "impact_factor": "5.5",
-      "publisher": "IEEE",
-      "issn": "2162-2337",
+      "publisher": "American Chemical Society",
+      "issn": "1549-9618",
       "ccf_rank": "",
-      "fields": [
-        "network"
-      ],
-      "detail_page": "https://www.myhuiban.com/journal/1046"
+      "fields": [],
+      "detail_page": "https://www.myhuiban.com/journal/736"
     },
     {
       "id": 29,
@@ -2359,17 +2359,6 @@
       "detail_page": "https://www.myhuiban.com/journal/29"
     },
     {
-      "id": 752,
-      "short_name": "",
-      "full_name": "Production Planning & Control",
-      "impact_factor": "5.4",
-      "publisher": "Taylor & Francis",
-      "issn": "0953-7287",
-      "ccf_rank": "",
-      "fields": [],
-      "detail_page": "https://www.myhuiban.com/journal/752"
-    },
-    {
       "id": 476,
       "short_name": "",
       "full_name": "Education and Information Technologies",
@@ -2383,28 +2372,6 @@
       "detail_page": "https://www.myhuiban.com/journal/476"
     },
     {
-      "id": 324,
-      "short_name": "TETC",
-      "full_name": "IEEE Transaction on Emerging Topics in Computing",
-      "impact_factor": "5.4",
-      "publisher": "IEEE",
-      "issn": "2168-6750",
-      "ccf_rank": "",
-      "fields": [],
-      "detail_page": "https://www.myhuiban.com/journal/324"
-    },
-    {
-      "id": 744,
-      "short_name": "",
-      "full_name": "Engineering Science and Technology, an International Journal",
-      "impact_factor": "5.4",
-      "publisher": "Elsevier",
-      "issn": "2215-0986",
-      "ccf_rank": "",
-      "fields": [],
-      "detail_page": "https://www.myhuiban.com/journal/744"
-    },
-    {
       "id": 1126,
       "short_name": "",
       "full_name": "IEEE Transactions on Energy Conversion",
@@ -2416,6 +2383,30 @@
         "energy"
       ],
       "detail_page": "https://www.myhuiban.com/journal/1126"
+    },
+    {
+      "id": 752,
+      "short_name": "",
+      "full_name": "Production Planning & Control",
+      "impact_factor": "5.4",
+      "publisher": "Taylor & Francis",
+      "issn": "0953-7287",
+      "ccf_rank": "",
+      "fields": [],
+      "detail_page": "https://www.myhuiban.com/journal/752"
+    },
+    {
+      "id": 41,
+      "short_name": "",
+      "full_name": "Ad Hoc Networks",
+      "impact_factor": "5.4",
+      "publisher": "Elsevier",
+      "issn": "1570-8705",
+      "ccf_rank": "C",
+      "fields": [
+        "network"
+      ],
+      "detail_page": "https://www.myhuiban.com/journal/41"
     },
     {
       "id": 43,
@@ -2444,6 +2435,39 @@
       "detail_page": "https://www.myhuiban.com/journal/836"
     },
     {
+      "id": 324,
+      "short_name": "TETC",
+      "full_name": "IEEE Transaction on Emerging Topics in Computing",
+      "impact_factor": "5.4",
+      "publisher": "IEEE",
+      "issn": "2168-6750",
+      "ccf_rank": "",
+      "fields": [],
+      "detail_page": "https://www.myhuiban.com/journal/324"
+    },
+    {
+      "id": 1079,
+      "short_name": "",
+      "full_name": "Safety Science",
+      "impact_factor": "5.4",
+      "publisher": "Elsevier",
+      "issn": "0925-7535",
+      "ccf_rank": "",
+      "fields": [],
+      "detail_page": "https://www.myhuiban.com/journal/1079"
+    },
+    {
+      "id": 744,
+      "short_name": "",
+      "full_name": "Engineering Science and Technology, an International Journal",
+      "impact_factor": "5.4",
+      "publisher": "Elsevier",
+      "issn": "2215-0986",
+      "ccf_rank": "",
+      "fields": [],
+      "detail_page": "https://www.myhuiban.com/journal/744"
+    },
+    {
       "id": 563,
       "short_name": "TETC",
       "full_name": "IEEE Transactions on Emerging Topics in Computing",
@@ -2468,39 +2492,65 @@
       "detail_page": "https://www.myhuiban.com/journal/240"
     },
     {
-      "id": 41,
-      "short_name": "",
-      "full_name": "Ad Hoc Networks",
-      "impact_factor": "5.4",
-      "publisher": "Elsevier",
-      "issn": "1570-8705",
-      "ccf_rank": "C",
-      "fields": [
-        "network"
-      ],
-      "detail_page": "https://www.myhuiban.com/journal/41"
-    },
-    {
-      "id": 1079,
-      "short_name": "",
-      "full_name": "Safety Science",
-      "impact_factor": "5.4",
-      "publisher": "Elsevier",
-      "issn": "0925-7535",
-      "ccf_rank": "",
-      "fields": [],
-      "detail_page": "https://www.myhuiban.com/journal/1079"
-    },
-    {
-      "id": 754,
-      "short_name": "JCIM",
-      "full_name": "Journal of Chemical Information and Modeling",
+      "id": 1037,
+      "short_name": "RA-L",
+      "full_name": "IEEE Robotics and Automation Letters",
       "impact_factor": "5.3",
-      "publisher": "American Chemical Society",
-      "issn": "1549-9596",
+      "publisher": "IEEE",
+      "issn": "2377-3766",
+      "ccf_rank": "",
+      "fields": [
+        "robotics"
+      ],
+      "detail_page": "https://www.myhuiban.com/journal/1037"
+    },
+    {
+      "id": 1153,
+      "short_name": "J-STARS",
+      "full_name": "IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing",
+      "impact_factor": "5.3",
+      "publisher": "IEEE",
+      "issn": "1939-1404",
+      "ccf_rank": "",
+      "fields": [
+        "ee"
+      ],
+      "detail_page": "https://www.myhuiban.com/journal/1153"
+    },
+    {
+      "id": 1157,
+      "short_name": "OJ-ITS",
+      "full_name": "IEEE Open Journal of Intelligent Transportation Systems",
+      "impact_factor": "5.3",
+      "publisher": "IEEE",
+      "issn": "2687-7813",
+      "ccf_rank": "",
+      "fields": [
+        "civil"
+      ],
+      "detail_page": "https://www.myhuiban.com/journal/1157"
+    },
+    {
+      "id": 828,
+      "short_name": "",
+      "full_name": "Interactive Learning Environments",
+      "impact_factor": "5.3",
+      "publisher": "Taylor & Francis",
+      "issn": "1049-4820",
       "ccf_rank": "",
       "fields": [],
-      "detail_page": "https://www.myhuiban.com/journal/754"
+      "detail_page": "https://www.myhuiban.com/journal/828"
+    },
+    {
+      "id": 380,
+      "short_name": "",
+      "full_name": "International Journal of Critical Infrastructure Protection",
+      "impact_factor": "5.3",
+      "publisher": "Elsevier",
+      "issn": "1874-5482",
+      "ccf_rank": "",
+      "fields": [],
+      "detail_page": "https://www.myhuiban.com/journal/380"
     },
     {
       "id": 19,
@@ -2515,6 +2565,30 @@
         "systems"
       ],
       "detail_page": "https://www.myhuiban.com/journal/19"
+    },
+    {
+      "id": 359,
+      "short_name": "",
+      "full_name": "Control Engineering Practice",
+      "impact_factor": "5.3",
+      "publisher": "Elsevier",
+      "issn": "0967-0661",
+      "ccf_rank": "",
+      "fields": [
+        "robotics"
+      ],
+      "detail_page": "https://www.myhuiban.com/journal/359"
+    },
+    {
+      "id": 754,
+      "short_name": "JCIM",
+      "full_name": "Journal of Chemical Information and Modeling",
+      "impact_factor": "5.3",
+      "publisher": "American Chemical Society",
+      "issn": "1549-9596",
+      "ccf_rank": "",
+      "fields": [],
+      "detail_page": "https://www.myhuiban.com/journal/754"
     },
     {
       "id": 750,
@@ -2552,19 +2626,6 @@
       "detail_page": "https://www.myhuiban.com/journal/746"
     },
     {
-      "id": 1037,
-      "short_name": "RA-L",
-      "full_name": "IEEE Robotics and Automation Letters",
-      "impact_factor": "5.3",
-      "publisher": "IEEE",
-      "issn": "2377-3766",
-      "ccf_rank": "",
-      "fields": [
-        "robotics"
-      ],
-      "detail_page": "https://www.myhuiban.com/journal/1037"
-    },
-    {
       "id": 177,
       "short_name": "",
       "full_name": "Computational Linguistics",
@@ -2578,56 +2639,6 @@
       "detail_page": "https://www.myhuiban.com/journal/177"
     },
     {
-      "id": 1153,
-      "short_name": "J-STARS",
-      "full_name": "IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing",
-      "impact_factor": "5.3",
-      "publisher": "IEEE",
-      "issn": "1939-1404",
-      "ccf_rank": "",
-      "fields": [
-        "ee"
-      ],
-      "detail_page": "https://www.myhuiban.com/journal/1153"
-    },
-    {
-      "id": 1157,
-      "short_name": "OJ-ITS",
-      "full_name": "IEEE Open Journal of Intelligent Transportation Systems",
-      "impact_factor": "5.3",
-      "publisher": "IEEE",
-      "issn": "2687-7813",
-      "ccf_rank": "",
-      "fields": [
-        "civil"
-      ],
-      "detail_page": "https://www.myhuiban.com/journal/1157"
-    },
-    {
-      "id": 359,
-      "short_name": "",
-      "full_name": "Control Engineering Practice",
-      "impact_factor": "5.3",
-      "publisher": "Elsevier",
-      "issn": "0967-0661",
-      "ccf_rank": "",
-      "fields": [
-        "robotics"
-      ],
-      "detail_page": "https://www.myhuiban.com/journal/359"
-    },
-    {
-      "id": 380,
-      "short_name": "",
-      "full_name": "International Journal of Critical Infrastructure Protection",
-      "impact_factor": "5.3",
-      "publisher": "Elsevier",
-      "issn": "1874-5482",
-      "ccf_rank": "",
-      "fields": [],
-      "detail_page": "https://www.myhuiban.com/journal/380"
-    },
-    {
       "id": 1259,
       "short_name": "",
       "full_name": "IEEE Consumer Electronics Magazine",
@@ -2639,17 +2650,6 @@
         "ee"
       ],
       "detail_page": "https://www.myhuiban.com/journal/1259"
-    },
-    {
-      "id": 1255,
-      "short_name": "",
-      "full_name": "ACS Omega",
-      "impact_factor": "5.2",
-      "publisher": "ACS Publications",
-      "issn": "2470-1343",
-      "ccf_rank": "",
-      "fields": [],
-      "detail_page": "https://www.myhuiban.com/journal/1255"
     },
     {
       "id": 785,
@@ -2713,95 +2713,15 @@
       "detail_page": "https://www.myhuiban.com/journal/398"
     },
     {
-      "id": 824,
+      "id": 1255,
       "short_name": "",
-      "full_name": "International Journal of Numerical Methods for Heat & Fluid Flow",
-      "impact_factor": "5.1",
-      "publisher": "Emerald",
-      "issn": "0961-5539",
+      "full_name": "ACS Omega",
+      "impact_factor": "5.2",
+      "publisher": "ACS Publications",
+      "issn": "2470-1343",
       "ccf_rank": "",
-      "fields": [
-        "math"
-      ],
-      "detail_page": "https://www.myhuiban.com/journal/824"
-    },
-    {
-      "id": 728,
-      "short_name": "",
-      "full_name": "Information Systems Research",
-      "impact_factor": "5.1",
-      "publisher": "INFORMS",
-      "issn": "1047-7047",
-      "ccf_rank": "",
-      "fields": [
-        "web"
-      ],
-      "detail_page": "https://www.myhuiban.com/journal/728"
-    },
-    {
-      "id": 129,
-      "short_name": "IJGIS",
-      "full_name": "International Journal of Geographical Information Science",
-      "impact_factor": "5.1",
-      "publisher": "Taylor & Francis",
-      "issn": "1365-8816",
-      "ccf_rank": "C",
-      "fields": [
-        "web"
-      ],
-      "detail_page": "https://www.myhuiban.com/journal/129"
-    },
-    {
-      "id": 663,
-      "short_name": "JASIST",
-      "full_name": "Journal of the Association for Information Science and Technology",
-      "impact_factor": "5.1",
-      "publisher": "Wiley",
-      "issn": "2330-1643",
-      "ccf_rank": "B",
-      "fields": [
-        "web"
-      ],
-      "detail_page": "https://www.myhuiban.com/journal/663"
-    },
-    {
-      "id": 213,
-      "short_name": "",
-      "full_name": "IEEE Intelligent Transportation Systems Magazine",
-      "impact_factor": "5.1",
-      "publisher": "IEEE",
-      "issn": "1939-1390",
-      "ccf_rank": "",
-      "fields": [
-        "civil"
-      ],
-      "detail_page": "https://www.myhuiban.com/journal/213"
-    },
-    {
-      "id": 1110,
-      "short_name": "DRM",
-      "full_name": "Diamond and Related Materials",
-      "impact_factor": "5.1",
-      "publisher": "Elsevier",
-      "issn": "0925-9635",
-      "ccf_rank": "",
-      "fields": [
-        "materials"
-      ],
-      "detail_page": "https://www.myhuiban.com/journal/1110"
-    },
-    {
-      "id": 1114,
-      "short_name": "",
-      "full_name": "Polymer",
-      "impact_factor": "5.1",
-      "publisher": "Elsevier",
-      "issn": "0032-3861",
-      "ccf_rank": "",
-      "fields": [
-        "materials"
-      ],
-      "detail_page": "https://www.myhuiban.com/journal/1114"
+      "fields": [],
+      "detail_page": "https://www.myhuiban.com/journal/1255"
     },
     {
       "id": 1143,
@@ -2817,6 +2737,97 @@
       "detail_page": "https://www.myhuiban.com/journal/1143"
     },
     {
+      "id": 1114,
+      "short_name": "",
+      "full_name": "Polymer",
+      "impact_factor": "5.1",
+      "publisher": "Elsevier",
+      "issn": "0032-3861",
+      "ccf_rank": "",
+      "fields": [
+        "materials"
+      ],
+      "detail_page": "https://www.myhuiban.com/journal/1114"
+    },
+    {
+      "id": 1110,
+      "short_name": "DRM",
+      "full_name": "Diamond and Related Materials",
+      "impact_factor": "5.1",
+      "publisher": "Elsevier",
+      "issn": "0925-9635",
+      "ccf_rank": "",
+      "fields": [
+        "materials"
+      ],
+      "detail_page": "https://www.myhuiban.com/journal/1110"
+    },
+    {
+      "id": 663,
+      "short_name": "JASIST",
+      "full_name": "Journal of the Association for Information Science and Technology",
+      "impact_factor": "5.1",
+      "publisher": "Wiley",
+      "issn": "2330-1643",
+      "ccf_rank": "B",
+      "fields": [
+        "web"
+      ],
+      "detail_page": "https://www.myhuiban.com/journal/663"
+    },
+    {
+      "id": 129,
+      "short_name": "IJGIS",
+      "full_name": "International Journal of Geographical Information Science",
+      "impact_factor": "5.1",
+      "publisher": "Taylor & Francis",
+      "issn": "1365-8816",
+      "ccf_rank": "C",
+      "fields": [
+        "web"
+      ],
+      "detail_page": "https://www.myhuiban.com/journal/129"
+    },
+    {
+      "id": 213,
+      "short_name": "",
+      "full_name": "IEEE Intelligent Transportation Systems Magazine",
+      "impact_factor": "5.1",
+      "publisher": "IEEE",
+      "issn": "1939-1390",
+      "ccf_rank": "",
+      "fields": [
+        "civil"
+      ],
+      "detail_page": "https://www.myhuiban.com/journal/213"
+    },
+    {
+      "id": 728,
+      "short_name": "",
+      "full_name": "Information Systems Research",
+      "impact_factor": "5.1",
+      "publisher": "INFORMS",
+      "issn": "1047-7047",
+      "ccf_rank": "",
+      "fields": [
+        "web"
+      ],
+      "detail_page": "https://www.myhuiban.com/journal/728"
+    },
+    {
+      "id": 824,
+      "short_name": "",
+      "full_name": "International Journal of Numerical Methods for Heat & Fluid Flow",
+      "impact_factor": "5.1",
+      "publisher": "Emerald",
+      "issn": "0961-5539",
+      "ccf_rank": "",
+      "fields": [
+        "math"
+      ],
+      "detail_page": "https://www.myhuiban.com/journal/824"
+    },
+    {
       "id": 379,
       "short_name": "IJHCS",
       "full_name": "International Journal of Human-Computer Studies",
@@ -2830,30 +2841,17 @@
       "detail_page": "https://www.myhuiban.com/journal/379"
     },
     {
-      "id": 802,
-      "short_name": "",
-      "full_name": "Journal of Research on Technology in Education",
+      "id": 315,
+      "short_name": "TCC",
+      "full_name": "IEEE Transactions on Cloud Computing",
       "impact_factor": "5.0",
-      "publisher": "Taylor & Francis",
-      "issn": "1539-1523",
-      "ccf_rank": "",
+      "publisher": "IEEE",
+      "issn": "2168-7161",
+      "ccf_rank": "B",
       "fields": [
-        "education"
+        "systems"
       ],
-      "detail_page": "https://www.myhuiban.com/journal/802"
-    },
-    {
-      "id": 717,
-      "short_name": "IJRR",
-      "full_name": "International Journal of Robotics Research",
-      "impact_factor": "5.0",
-      "publisher": "SAGE",
-      "issn": "0278-3649",
-      "ccf_rank": "",
-      "fields": [
-        "robotics"
-      ],
-      "detail_page": "https://www.myhuiban.com/journal/717"
+      "detail_page": "https://www.myhuiban.com/journal/315"
     },
     {
       "id": 1051,
@@ -2893,17 +2891,30 @@
       "detail_page": "https://www.myhuiban.com/journal/550"
     },
     {
-      "id": 315,
-      "short_name": "TCC",
-      "full_name": "IEEE Transactions on Cloud Computing",
+      "id": 802,
+      "short_name": "",
+      "full_name": "Journal of Research on Technology in Education",
       "impact_factor": "5.0",
-      "publisher": "IEEE",
-      "issn": "2168-7161",
-      "ccf_rank": "B",
+      "publisher": "Taylor & Francis",
+      "issn": "1539-1523",
+      "ccf_rank": "",
       "fields": [
-        "systems"
+        "education"
       ],
-      "detail_page": "https://www.myhuiban.com/journal/315"
+      "detail_page": "https://www.myhuiban.com/journal/802"
+    },
+    {
+      "id": 717,
+      "short_name": "IJRR",
+      "full_name": "International Journal of Robotics Research",
+      "impact_factor": "5.0",
+      "publisher": "SAGE",
+      "issn": "0278-3649",
+      "ccf_rank": "",
+      "fields": [
+        "robotics"
+      ],
+      "detail_page": "https://www.myhuiban.com/journal/717"
     },
     {
       "id": 477,
@@ -2917,28 +2928,15 @@
       "detail_page": "https://www.myhuiban.com/journal/477"
     },
     {
-      "id": 803,
-      "short_name": "",
-      "full_name": "Sensing and Bio-Sensing Research",
+      "id": 1049,
+      "short_name": "TCDS",
+      "full_name": "IEEE Transactions on Cognitive and Developmental Systems",
       "impact_factor": "4.9",
-      "publisher": "Elsevier",
-      "issn": "2214-1804",
+      "publisher": "IEEE",
+      "issn": "2379-8920",
       "ccf_rank": "",
       "fields": [],
-      "detail_page": "https://www.myhuiban.com/journal/803"
-    },
-    {
-      "id": 794,
-      "short_name": "",
-      "full_name": "International Journal of Logistics Research and Applications",
-      "impact_factor": "4.9",
-      "publisher": "Taylor & Francis",
-      "issn": "1367-5567",
-      "ccf_rank": "",
-      "fields": [
-        "management"
-      ],
-      "detail_page": "https://www.myhuiban.com/journal/794"
+      "detail_page": "https://www.myhuiban.com/journal/1049"
     },
     {
       "id": 775,
@@ -2969,48 +2967,17 @@
       "detail_page": "https://www.myhuiban.com/journal/760"
     },
     {
-      "id": 1049,
-      "short_name": "TCDS",
-      "full_name": "IEEE Transactions on Cognitive and Developmental Systems",
+      "id": 1152,
+      "short_name": "TCAS-II",
+      "full_name": "IEEE Transactions on Circuits and Systems Part II: Express Briefs",
       "impact_factor": "4.9",
       "publisher": "IEEE",
-      "issn": "2379-8920",
+      "issn": "1549-7747",
       "ccf_rank": "",
-      "fields": [],
-      "detail_page": "https://www.myhuiban.com/journal/1049"
-    },
-    {
-      "id": 1050,
-      "short_name": "TCSS",
-      "full_name": "IEEE Transactions on Computational Social Systems",
-      "impact_factor": "4.9",
-      "publisher": "IEEE",
-      "issn": "2373-7476",
-      "ccf_rank": "C",
-      "fields": [],
-      "detail_page": "https://www.myhuiban.com/journal/1050"
-    },
-    {
-      "id": 610,
-      "short_name": "TSIPN",
-      "full_name": "IEEE Transactions on Signal and Information Processing over Networks",
-      "impact_factor": "4.9",
-      "publisher": "IEEE",
-      "issn": "2373-776X",
-      "ccf_rank": "",
-      "fields": [],
-      "detail_page": "https://www.myhuiban.com/journal/610"
-    },
-    {
-      "id": 602,
-      "short_name": "TLT",
-      "full_name": "IEEE Transactions on Learning Technologies",
-      "impact_factor": "4.9",
-      "publisher": "IEEE",
-      "issn": "1939-1382",
-      "ccf_rank": "",
-      "fields": [],
-      "detail_page": "https://www.myhuiban.com/journal/602"
+      "fields": [
+        "ee"
+      ],
+      "detail_page": "https://www.myhuiban.com/journal/1152"
     },
     {
       "id": 577,
@@ -3026,43 +2993,28 @@
       "detail_page": "https://www.myhuiban.com/journal/577"
     },
     {
-      "id": 1152,
-      "short_name": "TCAS-II",
-      "full_name": "IEEE Transactions on Circuits and Systems Part II: Express Briefs",
+      "id": 794,
+      "short_name": "",
+      "full_name": "International Journal of Logistics Research and Applications",
       "impact_factor": "4.9",
-      "publisher": "IEEE",
-      "issn": "1549-7747",
+      "publisher": "Taylor & Francis",
+      "issn": "1367-5567",
       "ccf_rank": "",
       "fields": [
-        "ee"
+        "management"
       ],
-      "detail_page": "https://www.myhuiban.com/journal/1152"
+      "detail_page": "https://www.myhuiban.com/journal/794"
     },
     {
-      "id": 316,
+      "id": 803,
       "short_name": "",
-      "full_name": "Computers & Electrical Engineering",
+      "full_name": "Sensing and Bio-Sensing Research",
       "impact_factor": "4.9",
       "publisher": "Elsevier",
-      "issn": "0045-7906",
+      "issn": "2214-1804",
       "ccf_rank": "",
-      "fields": [
-        "ee"
-      ],
-      "detail_page": "https://www.myhuiban.com/journal/316"
-    },
-    {
-      "id": 1189,
-      "short_name": "",
-      "full_name": "Journal of Physics and Chemistry of Solids",
-      "impact_factor": "4.9",
-      "publisher": "Elsevier",
-      "issn": "0022-3697",
-      "ccf_rank": "",
-      "fields": [
-        "math"
-      ],
-      "detail_page": "https://www.myhuiban.com/journal/1189"
+      "fields": [],
+      "detail_page": "https://www.myhuiban.com/journal/803"
     },
     {
       "id": 1161,
@@ -3079,6 +3031,17 @@
       "detail_page": "https://www.myhuiban.com/journal/1161"
     },
     {
+      "id": 602,
+      "short_name": "TLT",
+      "full_name": "IEEE Transactions on Learning Technologies",
+      "impact_factor": "4.9",
+      "publisher": "IEEE",
+      "issn": "1939-1382",
+      "ccf_rank": "",
+      "fields": [],
+      "detail_page": "https://www.myhuiban.com/journal/602"
+    },
+    {
       "id": 366,
       "short_name": "",
       "full_name": "Computerized Medical Imaging and Graphics",
@@ -3092,6 +3055,54 @@
         "bio"
       ],
       "detail_page": "https://www.myhuiban.com/journal/366"
+    },
+    {
+      "id": 1189,
+      "short_name": "",
+      "full_name": "Journal of Physics and Chemistry of Solids",
+      "impact_factor": "4.9",
+      "publisher": "Elsevier",
+      "issn": "0022-3697",
+      "ccf_rank": "",
+      "fields": [
+        "math"
+      ],
+      "detail_page": "https://www.myhuiban.com/journal/1189"
+    },
+    {
+      "id": 316,
+      "short_name": "",
+      "full_name": "Computers & Electrical Engineering",
+      "impact_factor": "4.9",
+      "publisher": "Elsevier",
+      "issn": "0045-7906",
+      "ccf_rank": "",
+      "fields": [
+        "ee"
+      ],
+      "detail_page": "https://www.myhuiban.com/journal/316"
+    },
+    {
+      "id": 610,
+      "short_name": "TSIPN",
+      "full_name": "IEEE Transactions on Signal and Information Processing over Networks",
+      "impact_factor": "4.9",
+      "publisher": "IEEE",
+      "issn": "2373-776X",
+      "ccf_rank": "",
+      "fields": [],
+      "detail_page": "https://www.myhuiban.com/journal/610"
+    },
+    {
+      "id": 1050,
+      "short_name": "TCSS",
+      "full_name": "IEEE Transactions on Computational Social Systems",
+      "impact_factor": "4.9",
+      "publisher": "IEEE",
+      "issn": "2373-7476",
+      "ccf_rank": "C",
+      "fields": [],
+      "detail_page": "https://www.myhuiban.com/journal/1050"
     },
     {
       "id": 378,
@@ -3116,6 +3127,17 @@
         "ai"
       ],
       "detail_page": "https://www.myhuiban.com/journal/588"
+    },
+    {
+      "id": 363,
+      "short_name": "",
+      "full_name": "Computers & Structures",
+      "impact_factor": "4.8",
+      "publisher": "Elsevier",
+      "issn": "0045-7949",
+      "ccf_rank": "",
+      "fields": [],
+      "detail_page": "https://www.myhuiban.com/journal/363"
     },
     {
       "id": 620,
@@ -3157,29 +3179,90 @@
       "detail_page": "https://www.myhuiban.com/journal/105"
     },
     {
-      "id": 363,
+      "id": 762,
       "short_name": "",
-      "full_name": "Computers & Structures",
-      "impact_factor": "4.8",
+      "full_name": "Information and Organization",
+      "impact_factor": "4.7",
       "publisher": "Elsevier",
-      "issn": "0045-7949",
+      "issn": "1471-7727",
       "ccf_rank": "",
       "fields": [],
-      "detail_page": "https://www.myhuiban.com/journal/363"
+      "detail_page": "https://www.myhuiban.com/journal/762"
     },
     {
-      "id": 24,
-      "short_name": "TOSN",
-      "full_name": "ACM Transactions on Sensor Networks",
+      "id": 686,
+      "short_name": "",
+      "full_name": "Materials Chemistry and Physics",
       "impact_factor": "4.7",
-      "publisher": "ACM",
-      "issn": "1550-4859",
-      "ccf_rank": "B",
+      "publisher": "Elsevier",
+      "issn": "0254-0584",
+      "ccf_rank": "",
       "fields": [
-        "network",
-        "ee"
+        "materials",
+        "math"
       ],
-      "detail_page": "https://www.myhuiban.com/journal/24"
+      "detail_page": "https://www.myhuiban.com/journal/686"
+    },
+    {
+      "id": 403,
+      "short_name": "",
+      "full_name": "Nano Communication Networks",
+      "impact_factor": "4.7",
+      "publisher": "Elsevier",
+      "issn": "1878-7789",
+      "ccf_rank": "",
+      "fields": [
+        "network"
+      ],
+      "detail_page": "https://www.myhuiban.com/journal/403"
+    },
+    {
+      "id": 52,
+      "short_name": "CLSR",
+      "full_name": "Computer Law & Security Review",
+      "impact_factor": "4.7",
+      "publisher": "Elsevier",
+      "issn": "0267-3649",
+      "ccf_rank": "C",
+      "fields": [
+        "security"
+      ],
+      "detail_page": "https://www.myhuiban.com/journal/52"
+    },
+    {
+      "id": 1096,
+      "short_name": "",
+      "full_name": "Telematics and Informatics Reports",
+      "impact_factor": "4.7",
+      "publisher": "Elsevier",
+      "issn": "2772-5030",
+      "ccf_rank": "",
+      "fields": [],
+      "detail_page": "https://www.myhuiban.com/journal/1096"
+    },
+    {
+      "id": 133,
+      "short_name": "JGIM",
+      "full_name": "Journal of Global Information Management",
+      "impact_factor": "4.700",
+      "publisher": "IGI Global",
+      "issn": "1062-7375",
+      "ccf_rank": "",
+      "fields": [
+        "web"
+      ],
+      "detail_page": "https://www.myhuiban.com/journal/133"
+    },
+    {
+      "id": 439,
+      "short_name": "",
+      "full_name": "AI & SOCIETY",
+      "impact_factor": "4.7",
+      "publisher": "Springer",
+      "issn": "0951-5666",
+      "ccf_rank": "",
+      "fields": [],
+      "detail_page": "https://www.myhuiban.com/journal/439"
     },
     {
       "id": 26,
@@ -3206,90 +3289,18 @@
       "detail_page": "https://www.myhuiban.com/journal/307"
     },
     {
-      "id": 403,
-      "short_name": "",
-      "full_name": "Nano Communication Networks",
+      "id": 24,
+      "short_name": "TOSN",
+      "full_name": "ACM Transactions on Sensor Networks",
       "impact_factor": "4.7",
-      "publisher": "Elsevier",
-      "issn": "1878-7789",
-      "ccf_rank": "",
+      "publisher": "ACM",
+      "issn": "1550-4859",
+      "ccf_rank": "B",
       "fields": [
-        "network"
+        "network",
+        "ee"
       ],
-      "detail_page": "https://www.myhuiban.com/journal/403"
-    },
-    {
-      "id": 1096,
-      "short_name": "",
-      "full_name": "Telematics and Informatics Reports",
-      "impact_factor": "4.7",
-      "publisher": "Elsevier",
-      "issn": "2772-5030",
-      "ccf_rank": "",
-      "fields": [],
-      "detail_page": "https://www.myhuiban.com/journal/1096"
-    },
-    {
-      "id": 52,
-      "short_name": "CLSR",
-      "full_name": "Computer Law & Security Review",
-      "impact_factor": "4.7",
-      "publisher": "Elsevier",
-      "issn": "0267-3649",
-      "ccf_rank": "C",
-      "fields": [
-        "security"
-      ],
-      "detail_page": "https://www.myhuiban.com/journal/52"
-    },
-    {
-      "id": 762,
-      "short_name": "",
-      "full_name": "Information and Organization",
-      "impact_factor": "4.7",
-      "publisher": "Elsevier",
-      "issn": "1471-7727",
-      "ccf_rank": "",
-      "fields": [],
-      "detail_page": "https://www.myhuiban.com/journal/762"
-    },
-    {
-      "id": 133,
-      "short_name": "JGIM",
-      "full_name": "Journal of Global Information Management",
-      "impact_factor": "4.700",
-      "publisher": "IGI Global",
-      "issn": "1062-7375",
-      "ccf_rank": "",
-      "fields": [
-        "web"
-      ],
-      "detail_page": "https://www.myhuiban.com/journal/133"
-    },
-    {
-      "id": 686,
-      "short_name": "",
-      "full_name": "Materials Chemistry and Physics",
-      "impact_factor": "4.7",
-      "publisher": "Elsevier",
-      "issn": "0254-0584",
-      "ccf_rank": "",
-      "fields": [
-        "materials",
-        "math"
-      ],
-      "detail_page": "https://www.myhuiban.com/journal/686"
-    },
-    {
-      "id": 439,
-      "short_name": "",
-      "full_name": "AI & SOCIETY",
-      "impact_factor": "4.7",
-      "publisher": "Springer",
-      "issn": "0951-5666",
-      "ccf_rank": "",
-      "fields": [],
-      "detail_page": "https://www.myhuiban.com/journal/439"
+      "detail_page": "https://www.myhuiban.com/journal/24"
     },
     {
       "id": 319,
@@ -3301,54 +3312,6 @@
       "ccf_rank": "",
       "fields": [],
       "detail_page": "https://www.myhuiban.com/journal/319"
-    },
-    {
-      "id": 1119,
-      "short_name": "",
-      "full_name": "Synthetic Metals",
-      "impact_factor": "4.6",
-      "publisher": "Elsevier",
-      "issn": "0379-6779",
-      "ccf_rank": "",
-      "fields": [],
-      "detail_page": "https://www.myhuiban.com/journal/1119"
-    },
-    {
-      "id": 243,
-      "short_name": "JAMIA",
-      "full_name": "Journal of the American Medical Informatics Association",
-      "impact_factor": "4.6",
-      "publisher": "BMJ Journals",
-      "issn": "1527-974X",
-      "ccf_rank": "B",
-      "fields": [
-        "bio"
-      ],
-      "detail_page": "https://www.myhuiban.com/journal/243"
-    },
-    {
-      "id": 480,
-      "short_name": "FCS",
-      "full_name": "Frontiers of Computer Science",
-      "impact_factor": "4.6",
-      "publisher": "Springer",
-      "issn": "2095-2228",
-      "ccf_rank": "B",
-      "fields": [],
-      "detail_page": "https://www.myhuiban.com/journal/480"
-    },
-    {
-      "id": 1100,
-      "short_name": "DSE",
-      "full_name": "Data Science and Engineering",
-      "impact_factor": "4.6",
-      "publisher": "Springer",
-      "issn": "2364-1185",
-      "ccf_rank": "B",
-      "fields": [
-        "data"
-      ],
-      "detail_page": "https://www.myhuiban.com/journal/1100"
     },
     {
       "id": 327,
@@ -3365,15 +3328,15 @@
       "detail_page": "https://www.myhuiban.com/journal/327"
     },
     {
-      "id": 567,
-      "short_name": "JTAER",
-      "full_name": "Journal of Theoretical and Applied Electronic Commerce Research",
+      "id": 367,
+      "short_name": "",
+      "full_name": "Computer Standards & Interfaces",
       "impact_factor": "4.6",
-      "publisher": "MDPI",
-      "issn": "0718-1876",
+      "publisher": "Elsevier",
+      "issn": "0920-5489",
       "ccf_rank": "",
       "fields": [],
-      "detail_page": "https://www.myhuiban.com/journal/567"
+      "detail_page": "https://www.myhuiban.com/journal/367"
     },
     {
       "id": 166,
@@ -3389,18 +3352,26 @@
       "detail_page": "https://www.myhuiban.com/journal/166"
     },
     {
-      "id": 1199,
-      "short_name": "",
-      "full_name": "Materials Science in Semiconductor Processing",
+      "id": 480,
+      "short_name": "FCS",
+      "full_name": "Frontiers of Computer Science",
       "impact_factor": "4.6",
-      "publisher": "Elsevier",
-      "issn": "1369-8001",
+      "publisher": "Springer",
+      "issn": "2095-2228",
+      "ccf_rank": "B",
+      "fields": [],
+      "detail_page": "https://www.myhuiban.com/journal/480"
+    },
+    {
+      "id": 567,
+      "short_name": "JTAER",
+      "full_name": "Journal of Theoretical and Applied Electronic Commerce Research",
+      "impact_factor": "4.6",
+      "publisher": "MDPI",
+      "issn": "0718-1876",
       "ccf_rank": "",
-      "fields": [
-        "ee",
-        "materials"
-      ],
-      "detail_page": "https://www.myhuiban.com/journal/1199"
+      "fields": [],
+      "detail_page": "https://www.myhuiban.com/journal/567"
     },
     {
       "id": 94,
@@ -3427,28 +3398,55 @@
       "detail_page": "https://www.myhuiban.com/journal/759"
     },
     {
-      "id": 367,
-      "short_name": "",
-      "full_name": "Computer Standards & Interfaces",
+      "id": 1100,
+      "short_name": "DSE",
+      "full_name": "Data Science and Engineering",
       "impact_factor": "4.6",
-      "publisher": "Elsevier",
-      "issn": "0920-5489",
-      "ccf_rank": "",
-      "fields": [],
-      "detail_page": "https://www.myhuiban.com/journal/367"
+      "publisher": "Springer",
+      "issn": "2364-1185",
+      "ccf_rank": "B",
+      "fields": [
+        "data"
+      ],
+      "detail_page": "https://www.myhuiban.com/journal/1100"
     },
     {
-      "id": 440,
+      "id": 1119,
       "short_name": "",
-      "full_name": "Annals of Operations Research",
-      "impact_factor": "4.5",
-      "publisher": "Springer",
-      "issn": "0254-5330",
+      "full_name": "Synthetic Metals",
+      "impact_factor": "4.6",
+      "publisher": "Elsevier",
+      "issn": "0379-6779",
+      "ccf_rank": "",
+      "fields": [],
+      "detail_page": "https://www.myhuiban.com/journal/1119"
+    },
+    {
+      "id": 1199,
+      "short_name": "",
+      "full_name": "Materials Science in Semiconductor Processing",
+      "impact_factor": "4.6",
+      "publisher": "Elsevier",
+      "issn": "1369-8001",
       "ccf_rank": "",
       "fields": [
-        "theory"
+        "ee",
+        "materials"
       ],
-      "detail_page": "https://www.myhuiban.com/journal/440"
+      "detail_page": "https://www.myhuiban.com/journal/1199"
+    },
+    {
+      "id": 243,
+      "short_name": "JAMIA",
+      "full_name": "Journal of the American Medical Informatics Association",
+      "impact_factor": "4.6",
+      "publisher": "BMJ Journals",
+      "issn": "1527-974X",
+      "ccf_rank": "B",
+      "fields": [
+        "bio"
+      ],
+      "detail_page": "https://www.myhuiban.com/journal/243"
     },
     {
       "id": 1194,
@@ -3465,17 +3463,6 @@
       "detail_page": "https://www.myhuiban.com/journal/1194"
     },
     {
-      "id": 1198,
-      "short_name": "",
-      "full_name": "Array",
-      "impact_factor": "4.5",
-      "publisher": "Elsevier",
-      "issn": "2590-0056",
-      "ccf_rank": "",
-      "fields": [],
-      "detail_page": "https://www.myhuiban.com/journal/1198"
-    },
-    {
       "id": 1241,
       "short_name": "",
       "full_name": "Microporous and Mesoporous Materials",
@@ -3489,17 +3476,28 @@
       "detail_page": "https://www.myhuiban.com/journal/1241"
     },
     {
-      "id": 573,
-      "short_name": "IC",
-      "full_name": "IEEE Internet Computing Magazine",
-      "impact_factor": "4.4",
-      "publisher": "IEEE",
-      "issn": "1089-7801",
+      "id": 440,
+      "short_name": "",
+      "full_name": "Annals of Operations Research",
+      "impact_factor": "4.5",
+      "publisher": "Springer",
+      "issn": "0254-5330",
       "ccf_rank": "",
       "fields": [
-        "network"
+        "theory"
       ],
-      "detail_page": "https://www.myhuiban.com/journal/573"
+      "detail_page": "https://www.myhuiban.com/journal/440"
+    },
+    {
+      "id": 1198,
+      "short_name": "",
+      "full_name": "Array",
+      "impact_factor": "4.5",
+      "publisher": "Elsevier",
+      "issn": "2590-0056",
+      "ccf_rank": "",
+      "fields": [],
+      "detail_page": "https://www.myhuiban.com/journal/1198"
     },
     {
       "id": 1222,
@@ -3515,17 +3513,6 @@
       "detail_page": "https://www.myhuiban.com/journal/1222"
     },
     {
-      "id": 792,
-      "short_name": "",
-      "full_name": "Computers & Geosciences",
-      "impact_factor": "4.4",
-      "publisher": "Elsevier",
-      "issn": "0098-3004",
-      "ccf_rank": "",
-      "fields": [],
-      "detail_page": "https://www.myhuiban.com/journal/792"
-    },
-    {
       "id": 576,
       "short_name": "",
       "full_name": "IEEE Transactions on Human-Machine Systems",
@@ -3535,6 +3522,30 @@
       "ccf_rank": "B",
       "fields": [],
       "detail_page": "https://www.myhuiban.com/journal/576"
+    },
+    {
+      "id": 573,
+      "short_name": "IC",
+      "full_name": "IEEE Internet Computing Magazine",
+      "impact_factor": "4.4",
+      "publisher": "IEEE",
+      "issn": "1089-7801",
+      "ccf_rank": "",
+      "fields": [
+        "network"
+      ],
+      "detail_page": "https://www.myhuiban.com/journal/573"
+    },
+    {
+      "id": 792,
+      "short_name": "",
+      "full_name": "Computers & Geosciences",
+      "impact_factor": "4.4",
+      "publisher": "Elsevier",
+      "issn": "0098-3004",
+      "ccf_rank": "",
+      "fields": [],
+      "detail_page": "https://www.myhuiban.com/journal/792"
     },
     {
       "id": 212,
@@ -3550,17 +3561,6 @@
       "detail_page": "https://www.myhuiban.com/journal/212"
     },
     {
-      "id": 844,
-      "short_name": "",
-      "full_name": "IEEE Transactions on Nanobioscience",
-      "impact_factor": "4.4",
-      "publisher": "IEEE",
-      "issn": "1536-1241",
-      "ccf_rank": "",
-      "fields": [],
-      "detail_page": "https://www.myhuiban.com/journal/844"
-    },
-    {
       "id": 758,
       "short_name": "",
       "full_name": "IEEE Communications Letters",
@@ -3574,6 +3574,17 @@
       "detail_page": "https://www.myhuiban.com/journal/758"
     },
     {
+      "id": 844,
+      "short_name": "",
+      "full_name": "IEEE Transactions on Nanobioscience",
+      "impact_factor": "4.4",
+      "publisher": "IEEE",
+      "issn": "1536-1241",
+      "ccf_rank": "",
+      "fields": [],
+      "detail_page": "https://www.myhuiban.com/journal/844"
+    },
+    {
       "id": 340,
       "short_name": "ISJ",
       "full_name": "IEEE Systems Journal",
@@ -3583,19 +3594,6 @@
       "ccf_rank": "",
       "fields": [],
       "detail_page": "https://www.myhuiban.com/journal/340"
-    },
-    {
-      "id": 747,
-      "short_name": "",
-      "full_name": "Computers & Operations Research",
-      "impact_factor": "4.3",
-      "publisher": "Elsevier",
-      "issn": "0305-0548",
-      "ccf_rank": "",
-      "fields": [
-        "theory"
-      ],
-      "detail_page": "https://www.myhuiban.com/journal/747"
     },
     {
       "id": 1063,
@@ -3611,32 +3609,6 @@
       "detail_page": "https://www.myhuiban.com/journal/1063"
     },
     {
-      "id": 603,
-      "short_name": "JOCN",
-      "full_name": "Journal of Optical Communications and Networking",
-      "impact_factor": "4.3",
-      "publisher": "OSA Publishing",
-      "issn": "1943-0620",
-      "ccf_rank": "",
-      "fields": [
-        "network"
-      ],
-      "detail_page": "https://www.myhuiban.com/journal/603"
-    },
-    {
-      "id": 453,
-      "short_name": "",
-      "full_name": "Autonomous Robots",
-      "impact_factor": "4.3",
-      "publisher": "Springer",
-      "issn": "0929-5593",
-      "ccf_rank": "",
-      "fields": [
-        "robotics"
-      ],
-      "detail_page": "https://www.myhuiban.com/journal/453"
-    },
-    {
       "id": 1137,
       "short_name": "OJ-IES",
       "full_name": "IEEE Open Journal of the Industrial Electronics Society",
@@ -3648,41 +3620,6 @@
         "ee"
       ],
       "detail_page": "https://www.myhuiban.com/journal/1137"
-    },
-    {
-      "id": 42,
-      "short_name": "CC",
-      "full_name": "Computer Communications",
-      "impact_factor": "4.3",
-      "publisher": "Elsevier",
-      "issn": "0140-3664",
-      "ccf_rank": "C",
-      "fields": [
-        "network"
-      ],
-      "detail_page": "https://www.myhuiban.com/journal/42"
-    },
-    {
-      "id": 1235,
-      "short_name": "",
-      "full_name": "Vacuum",
-      "impact_factor": "4.3",
-      "publisher": "Elsevier",
-      "issn": "0042-207X",
-      "ccf_rank": "",
-      "fields": [],
-      "detail_page": "https://www.myhuiban.com/journal/1235"
-    },
-    {
-      "id": 373,
-      "short_name": "",
-      "full_name": "Egyptian Informatics Journal",
-      "impact_factor": "4.3",
-      "publisher": "Elsevier",
-      "issn": "1110-8665",
-      "ccf_rank": "",
-      "fields": [],
-      "detail_page": "https://www.myhuiban.com/journal/373"
     },
     {
       "id": 107,
@@ -3698,43 +3635,102 @@
       "detail_page": "https://www.myhuiban.com/journal/107"
     },
     {
-      "id": 1150,
+      "id": 453,
       "short_name": "",
-      "full_name": "IEEE Circuits and Systems Magazine",
-      "impact_factor": "4.2",
-      "publisher": "IEEE",
-      "issn": "1531-636X",
+      "full_name": "Autonomous Robots",
+      "impact_factor": "4.3",
+      "publisher": "Springer",
+      "issn": "0929-5593",
       "ccf_rank": "",
       "fields": [
-        "ee"
+        "robotics"
       ],
-      "detail_page": "https://www.myhuiban.com/journal/1150"
+      "detail_page": "https://www.myhuiban.com/journal/453"
     },
     {
-      "id": 357,
+      "id": 747,
       "short_name": "",
-      "full_name": "Big Data Research",
+      "full_name": "Computers & Operations Research",
+      "impact_factor": "4.3",
+      "publisher": "Elsevier",
+      "issn": "0305-0548",
+      "ccf_rank": "",
+      "fields": [
+        "theory"
+      ],
+      "detail_page": "https://www.myhuiban.com/journal/747"
+    },
+    {
+      "id": 373,
+      "short_name": "",
+      "full_name": "Egyptian Informatics Journal",
+      "impact_factor": "4.3",
+      "publisher": "Elsevier",
+      "issn": "1110-8665",
+      "ccf_rank": "",
+      "fields": [],
+      "detail_page": "https://www.myhuiban.com/journal/373"
+    },
+    {
+      "id": 42,
+      "short_name": "CC",
+      "full_name": "Computer Communications",
+      "impact_factor": "4.3",
+      "publisher": "Elsevier",
+      "issn": "0140-3664",
+      "ccf_rank": "C",
+      "fields": [
+        "network"
+      ],
+      "detail_page": "https://www.myhuiban.com/journal/42"
+    },
+    {
+      "id": 603,
+      "short_name": "JOCN",
+      "full_name": "Journal of Optical Communications and Networking",
+      "impact_factor": "4.3",
+      "publisher": "OSA Publishing",
+      "issn": "1943-0620",
+      "ccf_rank": "",
+      "fields": [
+        "network"
+      ],
+      "detail_page": "https://www.myhuiban.com/journal/603"
+    },
+    {
+      "id": 1235,
+      "short_name": "",
+      "full_name": "Vacuum",
+      "impact_factor": "4.3",
+      "publisher": "Elsevier",
+      "issn": "0042-207X",
+      "ccf_rank": "",
+      "fields": [],
+      "detail_page": "https://www.myhuiban.com/journal/1235"
+    },
+    {
+      "id": 818,
+      "short_name": "",
+      "full_name": "ICT Express",
       "impact_factor": "4.2",
       "publisher": "Elsevier",
-      "issn": "2214-5796",
+      "issn": "2405-9595",
       "ccf_rank": "",
-      "fields": [
-        "data"
-      ],
-      "detail_page": "https://www.myhuiban.com/journal/357"
+      "fields": [],
+      "detail_page": "https://www.myhuiban.com/journal/818"
     },
     {
-      "id": 820,
-      "short_name": "JSAN",
-      "full_name": "Journal of Sensor and Actuator Networks",
+      "id": 819,
+      "short_name": "",
+      "full_name": "Optical Materials",
       "impact_factor": "4.2",
-      "publisher": "MDPI",
-      "issn": "2224-2708",
+      "publisher": "Elsevier",
+      "issn": "0925-3467",
       "ccf_rank": "",
       "fields": [
-        "ee"
+        "materials"
       ],
-      "detail_page": "https://www.myhuiban.com/journal/820"
+      "detail_page": "https://www.myhuiban.com/journal/819"
     }
   ]
 }
