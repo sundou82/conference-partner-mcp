@@ -2,118 +2,10 @@
   "title": "Journals with an open special-issue call",
   "note": "Journals currently carrying a special-issue call for papers.",
   "source": "https://www.myhuiban.com/api/journals/rankings/cfp",
-  "generated_at": "2026-11-30T17:22:15+00:00",
-  "count": 71,
+  "generated_at": "2026-12-02T00:15:48+00:00",
+  "count": 68,
   "attribution": "Conference Partner (myhuiban.com). CCF / CORE / QUALIS values are reproduced as published; cite those bodies for them. cp_index is computed by Conference Partner - cite https://www.myhuiban.com/ranking and the algorithm version on the row, and keep the score with its rank or confidence.",
   "journals": [
-    {
-      "id": 654,
-      "short_name": "",
-      "full_name": "Journal of Engineering",
-      "impact_factor": "2.3",
-      "publisher": "Hindawi",
-      "issn": "2314-4904",
-      "ccf_rank": "",
-      "fields": [],
-      "detail_page": "https://www.myhuiban.com/journal/654",
-      "special_issue": {
-        "title": "Micro/nanofluidics for biomedical applications",
-        "submission_date": "2026-12-01",
-        "id": 6158,
-        "detail_page": "https://www.myhuiban.com/journal/654#issue-6158"
-      }
-    },
-    {
-      "id": 31,
-      "short_name": "",
-      "full_name": "IEEE Security & Privacy",
-      "impact_factor": "3.0",
-      "publisher": "IEEE",
-      "issn": "1540-7993",
-      "ccf_rank": "",
-      "fields": [
-        "security"
-      ],
-      "detail_page": "https://www.myhuiban.com/journal/31",
-      "special_issue": {
-        "title": "One Decade of GDPR – Contributions to Data Protection and Future Challenges",
-        "submission_date": "2026-12-01",
-        "id": 6271,
-        "detail_page": "https://www.myhuiban.com/journal/31#issue-6271"
-      }
-    },
-    {
-      "id": 1114,
-      "short_name": "",
-      "full_name": "Polymer",
-      "impact_factor": "5.1",
-      "publisher": "Elsevier",
-      "issn": "0032-3861",
-      "ccf_rank": "",
-      "fields": [
-        "materials"
-      ],
-      "detail_page": "https://www.myhuiban.com/journal/1114",
-      "special_issue": {
-        "title": "Polymer Science and Engineering across Ibero-Latin America",
-        "submission_date": "2027-02-27",
-        "id": 6377,
-        "detail_page": "https://www.myhuiban.com/journal/1114#issue-6377"
-      }
-    },
-    {
-      "id": 197,
-      "short_name": "",
-      "full_name": "Neural Networks",
-      "impact_factor": "7.2",
-      "publisher": "Elsevier",
-      "issn": "0893-6080",
-      "ccf_rank": "B",
-      "fields": [
-        "ai"
-      ],
-      "detail_page": "https://www.myhuiban.com/journal/197",
-      "special_issue": {
-        "title": "Neural Networks for Human-Centric Perception, Affect, and Experience",
-        "submission_date": "2026-12-01",
-        "id": 6400,
-        "detail_page": "https://www.myhuiban.com/journal/197#issue-6400"
-      }
-    },
-    {
-      "id": 71,
-      "short_name": "",
-      "full_name": "Acta Informatica",
-      "impact_factor": "1.2",
-      "publisher": "Springer",
-      "issn": "0001-5903",
-      "ccf_rank": "C",
-      "fields": [],
-      "detail_page": "https://www.myhuiban.com/journal/71",
-      "special_issue": {
-        "title": "16th International Workshop on Non-Classical Models of Automata and Applications (NCMA 2026)",
-        "submission_date": "2026-12-31",
-        "id": 6421,
-        "detail_page": "https://www.myhuiban.com/journal/71#issue-6421"
-      }
-    },
-    {
-      "id": 89,
-      "short_name": "",
-      "full_name": "Science of Computer Programming",
-      "impact_factor": "1.6",
-      "publisher": "Elsevier",
-      "issn": "0167-6423",
-      "ccf_rank": "B",
-      "fields": [],
-      "detail_page": "https://www.myhuiban.com/journal/89",
-      "special_issue": {
-        "title": "Selected Software Artifacts from the Papers of DisCoTec 2026 - 21st International Federated Conference on Distributed Computing Techniques",
-        "submission_date": "2026-12-15",
-        "id": 6547,
-        "detail_page": "https://www.myhuiban.com/journal/89#issue-6547"
-      }
-    },
     {
       "id": 87,
       "short_name": "",
@@ -131,6 +23,23 @@
         "submission_date": "2027-05-31",
         "id": 6491,
         "detail_page": "https://www.myhuiban.com/journal/87#issue-6491"
+      }
+    },
+    {
+      "id": 89,
+      "short_name": "",
+      "full_name": "Science of Computer Programming",
+      "impact_factor": "1.6",
+      "publisher": "Elsevier",
+      "issn": "0167-6423",
+      "ccf_rank": "B",
+      "fields": [],
+      "detail_page": "https://www.myhuiban.com/journal/89",
+      "special_issue": {
+        "title": "Selected Software Artifacts from the Papers of DisCoTec 2026 - 21st International Federated Conference on Distributed Computing Techniques",
+        "submission_date": "2026-12-15",
+        "id": 6547,
+        "detail_page": "https://www.myhuiban.com/journal/89#issue-6547"
       }
     },
     {
@@ -537,6 +446,25 @@
       }
     },
     {
+      "id": 1114,
+      "short_name": "",
+      "full_name": "Polymer",
+      "impact_factor": "5.1",
+      "publisher": "Elsevier",
+      "issn": "0032-3861",
+      "ccf_rank": "",
+      "fields": [
+        "materials"
+      ],
+      "detail_page": "https://www.myhuiban.com/journal/1114",
+      "special_issue": {
+        "title": "Polymer Science and Engineering across Ibero-Latin America",
+        "submission_date": "2027-02-27",
+        "id": 6377,
+        "detail_page": "https://www.myhuiban.com/journal/1114#issue-6377"
+      }
+    },
+    {
       "id": 1229,
       "short_name": "",
       "full_name": "Open Ceramics",
@@ -585,6 +513,23 @@
         "submission_date": "2026-12-31",
         "id": 6396,
         "detail_page": "https://www.myhuiban.com/journal/1234#issue-6396"
+      }
+    },
+    {
+      "id": 71,
+      "short_name": "",
+      "full_name": "Acta Informatica",
+      "impact_factor": "1.2",
+      "publisher": "Springer",
+      "issn": "0001-5903",
+      "ccf_rank": "C",
+      "fields": [],
+      "detail_page": "https://www.myhuiban.com/journal/71",
+      "special_issue": {
+        "title": "16th International Workshop on Non-Classical Models of Automata and Applications (NCMA 2026)",
+        "submission_date": "2026-12-31",
+        "id": 6421,
+        "detail_page": "https://www.myhuiban.com/journal/71#issue-6421"
       }
     },
     {
