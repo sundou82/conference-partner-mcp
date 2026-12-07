@@ -2,7 +2,7 @@
   "title": "CCF-ranked journals",
   "note": "Journals in the CCF catalogue, with impact factor, publisher and ISSN.",
   "source": "https://www.myhuiban.com/api/journals",
-  "generated_at": "2026-11-23T16:25:22+00:00",
+  "generated_at": "2026-12-07T17:28:53+00:00",
   "count": 291,
   "attribution": "Conference Partner (myhuiban.com). CCF / CORE / QUALIS values are reproduced as published; cite those bodies for them. cp_index is computed by Conference Partner - cite https://www.myhuiban.com/ranking and the algorithm version on the row, and keep the score with its rank or confidence.",
   "journals": [
@@ -1719,20 +1719,6 @@
       "detail_page": "https://www.myhuiban.com/journal/149"
     },
     {
-      "id": 183,
-      "short_name": "TEC",
-      "full_name": "IEEE Transactions on Evolutionary Computation",
-      "impact_factor": "12.0",
-      "publisher": "IEEE",
-      "issn": "1089-778X",
-      "ccf_rank": "B",
-      "fields": [
-        "ai"
-      ],
-      "updated_at": "2025-08-02",
-      "detail_page": "https://www.myhuiban.com/journal/183"
-    },
-    {
       "id": 13,
       "short_name": "TECS",
       "full_name": "ACM Transactions on Embedded Computing Systems",
@@ -1745,6 +1731,20 @@
       ],
       "updated_at": "2026-01-04",
       "detail_page": "https://www.myhuiban.com/journal/13"
+    },
+    {
+      "id": 183,
+      "short_name": "TEVC",
+      "full_name": "IEEE Transactions on Evolutionary Computation",
+      "impact_factor": "12.0",
+      "publisher": "IEEE",
+      "issn": "1089-778X",
+      "ccf_rank": "B",
+      "fields": [
+        "ai"
+      ],
+      "updated_at": "2025-08-02",
+      "detail_page": "https://www.myhuiban.com/journal/183"
     },
     {
       "id": 184,
