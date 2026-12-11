@@ -2,77 +2,10 @@
   "title": "Ranked conferences with a call open now",
   "note": "The subset of the catalogues you can still submit to today — CCF, CORE and QUALIS lists merged.",
   "source": "https://www.myhuiban.com/api/conferences/rankings/ccf",
-  "generated_at": "2026-12-10T21:16:32+00:00",
-  "count": 207,
+  "generated_at": "2026-12-11T22:20:12+00:00",
+  "count": 205,
   "attribution": "Conference Partner (myhuiban.com). CCF / CORE / QUALIS values are reproduced as published; cite those bodies for them. cp_index is computed by Conference Partner - cite https://www.myhuiban.com/ranking and the algorithm version on the row, and keep the score with its rank or confidence.",
   "conferences": [
-    {
-      "id": 367,
-      "short_name": "ACM ASIACCS",
-      "full_name": "ACM ASIA Conference on Computer and Communications Security",
-      "submission_date": "2026-12-11",
-      "notification_date": "2027-03-31",
-      "conference_date": "2027-07-12",
-      "location": "Macau, China",
-      "years": 22,
-      "ccf_rank": "C",
-      "core_rank": "A",
-      "qualis_rank": "B1",
-      "fields": [
-        "network",
-        "security"
-      ],
-      "is_extended": false,
-      "cp_index": {
-        "score": 89.83,
-        "rank": 84,
-        "percentile": 98.57,
-        "confidence": 1,
-        "factors": {
-          "recognition": 88,
-          "selectivity": 91.88,
-          "longevity": 84.43,
-          "community": 87.66,
-          "openness": 100
-        },
-        "algorithm": "1.2",
-        "method": "https://www.myhuiban.com/ranking"
-      },
-      "detail_page": "https://www.myhuiban.com/conference/367"
-    },
-    {
-      "id": 1408,
-      "short_name": "ISPASS",
-      "full_name": "International Symposium on Performance Analysis of Systems and Software",
-      "submission_date": "2026-12-11",
-      "notification_date": "2027-03-08",
-      "conference_date": "2027-05-09",
-      "location": "New York City, New York, USA",
-      "years": 0,
-      "ccf_rank": "C",
-      "core_rank": "B",
-      "qualis_rank": "B1",
-      "fields": [
-        "se"
-      ],
-      "is_extended": false,
-      "cp_index": {
-        "score": 55.65,
-        "rank": 878,
-        "percentile": 84.91,
-        "confidence": 0.8,
-        "factors": {
-          "recognition": 78,
-          "selectivity": null,
-          "longevity": 18.67,
-          "community": 63.67,
-          "openness": 55
-        },
-        "algorithm": "1.2",
-        "method": "https://www.myhuiban.com/ranking"
-      },
-      "detail_page": "https://www.myhuiban.com/conference/1408"
-    },
     {
       "id": 210,
       "short_name": "ARCS",
@@ -121,15 +54,15 @@
       ],
       "is_extended": false,
       "cp_index": {
-        "score": 64,
-        "rank": 489,
-        "percentile": 91.6,
+        "score": 64.07,
+        "rank": 486,
+        "percentile": 91.65,
         "confidence": 0.8,
         "factors": {
           "recognition": 68,
           "selectivity": null,
           "longevity": 83.24,
-          "community": 53.07,
+          "community": 53.76,
           "openness": 55
         },
         "algorithm": "1.2",
@@ -154,15 +87,15 @@
       ],
       "is_extended": false,
       "cp_index": {
-        "score": 63.05,
-        "rank": 522,
-        "percentile": 91.03,
+        "score": 63.15,
+        "rank": 517,
+        "percentile": 91.12,
         "confidence": 0.8,
         "factors": {
           "recognition": 66,
           "selectivity": null,
           "longevity": 79.29,
-          "community": 58.41,
+          "community": 59.41,
           "openness": 55
         },
         "algorithm": "1.2",
@@ -220,15 +153,15 @@
       ],
       "is_extended": false,
       "cp_index": {
-        "score": 67.5,
-        "rank": 402,
-        "percentile": 93.1,
+        "score": 67.56,
+        "rank": 399,
+        "percentile": 93.15,
         "confidence": 0.8,
         "factors": {
           "recognition": 72,
           "selectivity": null,
           "longevity": 100,
-          "community": 40.47,
+          "community": 41.13,
           "openness": 55
         },
         "algorithm": "1.2",
@@ -416,7 +349,7 @@
       ],
       "is_extended": false,
       "cp_index": {
-        "score": 80.45,
+        "score": 80.46,
         "rank": 206,
         "percentile": 96.47,
         "confidence": 0.8,
@@ -424,7 +357,7 @@
           "recognition": 100,
           "selectivity": null,
           "longevity": 90.68,
-          "community": 90.69,
+          "community": 90.75,
           "openness": 55
         },
         "algorithm": "1.2",
@@ -449,7 +382,7 @@
       ],
       "is_extended": false,
       "cp_index": {
-        "score": 96.86,
+        "score": 96.87,
         "rank": 10,
         "percentile": 99.85,
         "confidence": 1,
@@ -457,7 +390,7 @@
           "recognition": 100,
           "selectivity": 88.91,
           "longevity": 100,
-          "community": 90.82,
+          "community": 90.88,
           "openness": 100
         },
         "algorithm": "1.2",
@@ -482,7 +415,7 @@
       ],
       "is_extended": false,
       "cp_index": {
-        "score": 98.01,
+        "score": 98.02,
         "rank": 2,
         "percentile": 99.98,
         "confidence": 1,
@@ -490,7 +423,7 @@
           "recognition": 100,
           "selectivity": 96.07,
           "longevity": 97.24,
-          "community": 93.51,
+          "community": 93.56,
           "openness": 100
         },
         "algorithm": "1.2",
@@ -1143,7 +1076,7 @@
       ],
       "is_extended": false,
       "cp_index": {
-        "score": 72.99,
+        "score": 73.03,
         "rank": 300,
         "percentile": 94.85,
         "confidence": 0.8,
@@ -1151,7 +1084,7 @@
           "recognition": 88,
           "selectivity": null,
           "longevity": 92.47,
-          "community": 54.48,
+          "community": 54.88,
           "openness": 55
         },
         "algorithm": "1.2",
@@ -1434,7 +1367,7 @@
       ],
       "is_extended": false,
       "cp_index": {
-        "score": 88.37,
+        "score": 88.39,
         "rank": 100,
         "percentile": 98.3,
         "confidence": 1,
@@ -1442,7 +1375,7 @@
           "recognition": 100,
           "selectivity": 60.67,
           "longevity": 97.24,
-          "community": 67.88,
+          "community": 68.11,
           "openness": 100
         },
         "algorithm": "1.2",
@@ -2143,7 +2076,7 @@
       ],
       "is_extended": false,
       "cp_index": {
-        "score": 85.48,
+        "score": 85.5,
         "rank": 134,
         "percentile": 97.71,
         "confidence": 1,
@@ -2151,7 +2084,7 @@
           "recognition": 88,
           "selectivity": 74.91,
           "longevity": 100,
-          "community": 69.49,
+          "community": 69.67,
           "openness": 85
         },
         "algorithm": "1.2",
@@ -2273,7 +2206,7 @@
       ],
       "is_extended": false,
       "cp_index": {
-        "score": 93.12,
+        "score": 93.14,
         "rank": 38,
         "percentile": 99.36,
         "confidence": 1,
@@ -2281,7 +2214,7 @@
           "recognition": 100,
           "selectivity": 79.08,
           "longevity": 100,
-          "community": 73,
+          "community": 73.2,
           "openness": 100
         },
         "algorithm": "1.2",
@@ -2307,8 +2240,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 53.52,
-        "rank": 1117,
-        "percentile": 80.8,
+        "rank": 1118,
+        "percentile": 80.78,
         "confidence": 0.8,
         "factors": {
           "recognition": 66,
@@ -2340,7 +2273,7 @@
       ],
       "is_extended": false,
       "cp_index": {
-        "score": 65.85,
+        "score": 65.86,
         "rank": 434,
         "percentile": 92.55,
         "confidence": 0.8,
@@ -2348,7 +2281,7 @@
           "recognition": 66,
           "selectivity": null,
           "longevity": 83.24,
-          "community": 78.49,
+          "community": 78.61,
           "openness": 55
         },
         "algorithm": "1.2",
@@ -2408,15 +2341,15 @@
       ],
       "is_extended": false,
       "cp_index": {
-        "score": 59.06,
-        "rank": 665,
-        "percentile": 88.57,
+        "score": 59.18,
+        "rank": 661,
+        "percentile": 88.64,
         "confidence": 0.8,
         "factors": {
           "recognition": 66,
           "selectivity": null,
           "longevity": 62,
-          "community": 53.05,
+          "community": 54.33,
           "openness": 55
         },
         "algorithm": "1.2",
@@ -2538,15 +2471,15 @@
       ],
       "is_extended": false,
       "cp_index": {
-        "score": 63.24,
-        "rank": 515,
-        "percentile": 91.15,
+        "score": 63.25,
+        "rank": 514,
+        "percentile": 91.17,
         "confidence": 0.8,
         "factors": {
           "recognition": 92,
           "selectivity": null,
           "longevity": 18.67,
-          "community": 90.56,
+          "community": 90.69,
           "openness": 55
         },
         "algorithm": "1.2",
@@ -2959,7 +2892,7 @@
       ],
       "is_extended": false,
       "cp_index": {
-        "score": 97.16,
+        "score": 97.18,
         "rank": 8,
         "percentile": 99.88,
         "confidence": 1,
@@ -2967,7 +2900,7 @@
           "recognition": 100,
           "selectivity": 94.92,
           "longevity": 100,
-          "community": 81.75,
+          "community": 81.92,
           "openness": 100
         },
         "algorithm": "1.2",
@@ -3156,8 +3089,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 55.72,
-        "rank": 870,
-        "percentile": 85.05,
+        "rank": 871,
+        "percentile": 85.03,
         "confidence": 0.8,
         "factors": {
           "recognition": 58,
@@ -3518,8 +3451,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 51.31,
-        "rank": 1497,
-        "percentile": 74.26,
+        "rank": 1498,
+        "percentile": 74.24,
         "confidence": 0.8,
         "factors": {
           "recognition": 58,
@@ -3551,8 +3484,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 53.26,
-        "rank": 1155,
-        "percentile": 80.14,
+        "rank": 1156,
+        "percentile": 80.12,
         "confidence": 0.8,
         "factors": {
           "recognition": 58,
@@ -3838,8 +3771,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 55.72,
-        "rank": 870,
-        "percentile": 85.05,
+        "rank": 871,
+        "percentile": 85.03,
         "confidence": 0.8,
         "factors": {
           "recognition": 58,
@@ -3933,8 +3866,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 59.09,
-        "rank": 664,
-        "percentile": 88.59,
+        "rank": 665,
+        "percentile": 88.57,
         "confidence": 0.8,
         "factors": {
           "recognition": 60,
@@ -4126,8 +4059,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 58.21,
-        "rank": 705,
-        "percentile": 87.89,
+        "rank": 706,
+        "percentile": 87.87,
         "confidence": 0.8,
         "factors": {
           "recognition": 58,
@@ -4421,8 +4354,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 51.99,
-        "rank": 1375,
-        "percentile": 76.36,
+        "rank": 1376,
+        "percentile": 76.34,
         "confidence": 0.8,
         "factors": {
           "recognition": 58,
@@ -4841,8 +4774,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 52.32,
-        "rank": 1312,
-        "percentile": 77.44,
+        "rank": 1313,
+        "percentile": 77.42,
         "confidence": 0.8,
         "factors": {
           "recognition": 58,
@@ -5006,8 +4939,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 67.52,
-        "rank": 400,
-        "percentile": 93.13,
+        "rank": 401,
+        "percentile": 93.12,
         "confidence": 0.8,
         "factors": {
           "recognition": 78,
@@ -5405,8 +5338,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 58.15,
-        "rank": 707,
-        "percentile": 87.85,
+        "rank": 708,
+        "percentile": 87.83,
         "confidence": 0.8,
         "factors": {
           "recognition": 60,
@@ -5734,15 +5667,15 @@
       ],
       "is_extended": false,
       "cp_index": {
-        "score": 58.15,
-        "rank": 707,
-        "percentile": 87.85,
+        "score": 58.25,
+        "rank": 703,
+        "percentile": 87.92,
         "confidence": 0.8,
         "factors": {
           "recognition": 58,
           "selectivity": null,
           "longevity": 90.68,
-          "community": 14.61,
+          "community": 15.61,
           "openness": 55
         },
         "algorithm": "1.2",
@@ -6162,8 +6095,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 55.72,
-        "rank": 870,
-        "percentile": 85.05,
+        "rank": 871,
+        "percentile": 85.03,
         "confidence": 0.8,
         "factors": {
           "recognition": 58,
@@ -6226,8 +6159,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 59.11,
-        "rank": 661,
-        "percentile": 88.64,
+        "rank": 662,
+        "percentile": 88.63,
         "confidence": 0.8,
         "factors": {
           "recognition": 58,
