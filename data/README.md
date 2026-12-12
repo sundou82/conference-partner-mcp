@@ -1,6 +1,6 @@
 # Data snapshot
 
-Generated **2026-12-11T22:20:12+00:00** from the [Conference Partner API](https://www.myhuiban.com/developers). Refreshed daily by [CI](../.github/workflows/snapshot.yml).
+Generated **2026-12-12T20:59:36+00:00** from the [Conference Partner API](https://www.myhuiban.com/developers). Refreshed daily by [CI](../.github/workflows/snapshot.yml).
 
 Every file here comes from the API's **anonymous tier** — the same rows anyone can fetch without credentials. Per-venue detail (CFP full text, acceptance-rate history, edition history, ratings, the organiser's own website URL) is not included; it needs a free credential and lives behind the API. See [../docs/data.md](../docs/data.md).
 
@@ -29,18 +29,10 @@ curl "https://www.myhuiban.com/api/conferences?field=ai&submission_date_start=$(
 
 Or mirror it incrementally with `updated_since` — see [../docs/rest-api.md](../docs/rest-api.md#incremental-sync).
 
-## Deadlines in the next 90 days (593)
+## Deadlines in the next 90 days (587)
 
 | Deadline | Conference | CCF | CORE | QUALIS | Held | Location |
 |---|---|---|---|---|---|---|
-| 2026-12-11 | [ACM ASIACCS](https://www.myhuiban.com/conference/367) | C | A | B1 | 2027-07-12 | Macau, China |
-| 2026-12-11 | [ADIST](https://www.myhuiban.com/conference/5466) | - | - | - | 2027-02-26 | Harbin, China |
-| 2026-12-11 | [CIR](https://www.myhuiban.com/conference/5133) | - | - | - | 2026-12-25 | Haikou, China |
-| 2026-12-11 | [EIECC](https://www.myhuiban.com/conference/5225) | - | - | - | 2026-12-25 | Guangzhou, China |
-| 2026-12-11 | [HCC](https://www.myhuiban.com/conference/1544) | - | - | - | 2026-12-18 | Guangzhou, China |
-| 2026-12-11 | [ICMLS](https://www.myhuiban.com/conference/5735) | - | - | - | 2026-12-25 | Changsha, China |
-| 2026-12-11 *(extended)* | [ICNMS](https://www.myhuiban.com/conference/5192) | - | - | - | 2027-01-20 | Kuala Lumpur, Malaysia |
-| 2026-12-11 | [ISPASS](https://www.myhuiban.com/conference/1408) | C | B | B1 | 2027-05-09 | New York City, New York, USA |
 | 2026-12-12 | [ADCOM](https://www.myhuiban.com/conference/3519) | - | - | - | 2027-02-20 | Chennai, India |
 | 2026-12-12 *(extended)* | [AI'](https://www.myhuiban.com/conference/3462) | - | - | - | 2026-12-26 | Dubai, UAE |
 | 2026-12-12 *(extended)* | [AIMLNET](https://www.myhuiban.com/conference/4250) | - | - | - | 2026-12-26 | Dubai, UAE |
@@ -626,6 +618,8 @@ Or mirror it incrementally with `updated_since` — see [../docs/rest-api.md](..
 | 2027-03-11 | [ISCSIC](https://www.myhuiban.com/conference/2113) | - | - | - | 2027-09-17 | Wuhan, China |
 | 2027-03-11 | [LDK](https://www.myhuiban.com/conference/5701) | - | C | - | 2027-09-14 | Bielefeld, Germany |
 | 2027-03-11 | [VehicleSec](https://www.myhuiban.com/conference/5448) | - | - | - | 2027-08-09 | Denver, Colorado, USA |
+| 2027-03-12 | [ECSA](https://www.myhuiban.com/conference/806) | - | B | B3 | 2027-09-27 | Porto, Portugal |
+| 2027-03-12 | [MODELS](https://www.myhuiban.com/conference/172) | B | A | A2 | 2027-09-26 | Budapest, Hungary |
 
 ---
 
