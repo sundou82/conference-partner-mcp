@@ -2,733 +2,10 @@
   "title": "Upcoming submission deadlines",
   "note": "Every conference whose submission deadline has not passed, soonest first.",
   "source": "https://www.myhuiban.com/api/conferences",
-  "generated_at": "2026-12-12T20:59:36+00:00",
-  "count": 1000,
+  "generated_at": "2026-12-13T20:17:01+00:00",
+  "count": 989,
   "attribution": "Conference Partner (myhuiban.com). CCF / CORE / QUALIS values are reproduced as published; cite those bodies for them. cp_index is computed by Conference Partner - cite https://www.myhuiban.com/ranking and the algorithm version on the row, and keep the score with its rank or confidence.",
   "conferences": [
-    {
-      "id": 3519,
-      "short_name": "ADCOM",
-      "full_name": "International conference on Advanced Computing",
-      "submission_date": "2026-12-12",
-      "notification_date": "2027-01-23",
-      "conference_date": "2027-02-20",
-      "location": "Chennai, India",
-      "ccf_rank": "",
-      "core_rank": "",
-      "qualis_rank": "",
-      "fields": [],
-      "is_extended": false,
-      "updated_at": "2026-12-02",
-      "cp_index": {
-        "score": 51.98,
-        "rank": 1377,
-        "percentile": 76.32,
-        "confidence": 0.45,
-        "factors": {
-          "recognition": null,
-          "selectivity": null,
-          "longevity": 71.07,
-          "community": 20.13,
-          "openness": 55
-        },
-        "algorithm": "1.2",
-        "method": "https://www.myhuiban.com/ranking"
-      },
-      "detail_page": "https://www.myhuiban.com/conference/3519"
-    },
-    {
-      "id": 3462,
-      "short_name": "AI'",
-      "full_name": "International Conference on Artificial Intelligence and Applications",
-      "submission_date": "2026-12-12",
-      "notification_date": "2026-12-19",
-      "conference_date": "2026-12-26",
-      "location": "Dubai, UAE",
-      "ccf_rank": "",
-      "core_rank": "",
-      "qualis_rank": "",
-      "fields": [
-        "ai"
-      ],
-      "is_extended": true,
-      "updated_at": "2026-12-07",
-      "cp_index": {
-        "score": 53.5,
-        "rank": 1121,
-        "percentile": 80.73,
-        "confidence": 0.45,
-        "factors": {
-          "recognition": null,
-          "selectivity": null,
-          "longevity": 69.07,
-          "community": 39.37,
-          "openness": 55
-        },
-        "algorithm": "1.2",
-        "method": "https://www.myhuiban.com/ranking"
-      },
-      "detail_page": "https://www.myhuiban.com/conference/3462"
-    },
-    {
-      "id": 4250,
-      "short_name": "AIMLNET",
-      "full_name": "International Conference on AI, Machine Learning in Communications and Networks",
-      "submission_date": "2026-12-12",
-      "notification_date": "2026-12-19",
-      "conference_date": "2026-12-26",
-      "location": "Dubai, UAE",
-      "ccf_rank": "",
-      "core_rank": "",
-      "qualis_rank": "",
-      "fields": [
-        "ai",
-        "network"
-      ],
-      "is_extended": true,
-      "updated_at": "2026-12-07",
-      "cp_index": {
-        "score": 48.7,
-        "rank": 2144,
-        "percentile": 63.12,
-        "confidence": 0.45,
-        "factors": {
-          "recognition": null,
-          "selectivity": null,
-          "longevity": 52.4,
-          "community": 24.68,
-          "openness": 55
-        },
-        "algorithm": "1.2",
-        "method": "https://www.myhuiban.com/ranking"
-      },
-      "detail_page": "https://www.myhuiban.com/conference/4250"
-    },
-    {
-      "id": 3619,
-      "short_name": "ARIN",
-      "full_name": "International Conference on ArtificialIntelligence",
-      "submission_date": "2026-12-12",
-      "notification_date": "2026-12-19",
-      "conference_date": "2027-01-30",
-      "location": "Copenhagen, Denmark",
-      "ccf_rank": "",
-      "core_rank": "",
-      "qualis_rank": "",
-      "fields": [],
-      "is_extended": true,
-      "updated_at": "2026-12-08",
-      "cp_index": {
-        "score": 52.5,
-        "rank": 1281,
-        "percentile": 77.97,
-        "confidence": 0.45,
-        "factors": {
-          "recognition": null,
-          "selectivity": null,
-          "longevity": 71.07,
-          "community": 25.34,
-          "openness": 55
-        },
-        "algorithm": "1.2",
-        "method": "https://www.myhuiban.com/ranking"
-      },
-      "detail_page": "https://www.myhuiban.com/conference/3619"
-    },
-    {
-      "id": 4004,
-      "short_name": "BDAB",
-      "full_name": "International Conference on Big Data and Blockchain",
-      "submission_date": "2026-12-12",
-      "notification_date": "2027-01-23",
-      "conference_date": "2027-02-20",
-      "location": "Chennai, India",
-      "ccf_rank": "",
-      "core_rank": "",
-      "qualis_rank": "",
-      "fields": [
-        "data",
-        "security"
-      ],
-      "is_extended": false,
-      "updated_at": "2026-11-23",
-      "cp_index": {
-        "score": 48.62,
-        "rank": 2159,
-        "percentile": 62.86,
-        "confidence": 0.45,
-        "factors": {
-          "recognition": null,
-          "selectivity": null,
-          "longevity": 59.17,
-          "community": 10.41,
-          "openness": 55
-        },
-        "algorithm": "1.2",
-        "method": "https://www.myhuiban.com/ranking"
-      },
-      "detail_page": "https://www.myhuiban.com/conference/4004"
-    },
-    {
-      "id": 3515,
-      "short_name": "CCCIOT",
-      "full_name": "International Conference on Cloud Computing and IoT",
-      "submission_date": "2026-12-12",
-      "notification_date": "2027-01-23",
-      "conference_date": "2027-07-30",
-      "location": "Chennai, India",
-      "ccf_rank": "",
-      "core_rank": "",
-      "qualis_rank": "",
-      "fields": [
-        "network",
-        "systems"
-      ],
-      "is_extended": false,
-      "updated_at": "2026-12-03",
-      "cp_index": {
-        "score": 48.93,
-        "rank": 2080,
-        "percentile": 64.22,
-        "confidence": 0.45,
-        "factors": {
-          "recognition": null,
-          "selectivity": null,
-          "longevity": 59.17,
-          "community": 13.45,
-          "openness": 55
-        },
-        "algorithm": "1.2",
-        "method": "https://www.myhuiban.com/ranking"
-      },
-      "detail_page": "https://www.myhuiban.com/conference/3515"
-    },
-    {
-      "id": 3872,
-      "short_name": "CSEA'",
-      "full_name": "International Conference on Computer Science, Engineering and Applications",
-      "submission_date": "2026-12-12",
-      "notification_date": "2026-12-16",
-      "conference_date": "2026-12-19",
-      "location": "Sydney, Australia",
-      "ccf_rank": "",
-      "core_rank": "",
-      "qualis_rank": "",
-      "fields": [],
-      "is_extended": true,
-      "updated_at": "2026-12-07",
-      "cp_index": {
-        "score": 51.69,
-        "rank": 1428,
-        "percentile": 75.44,
-        "confidence": 0.45,
-        "factors": {
-          "recognition": null,
-          "selectivity": null,
-          "longevity": 69.07,
-          "community": 21.27,
-          "openness": 55
-        },
-        "algorithm": "1.2",
-        "method": "https://www.myhuiban.com/ranking"
-      },
-      "detail_page": "https://www.myhuiban.com/conference/3872"
-    },
-    {
-      "id": 3621,
-      "short_name": "CSITA",
-      "full_name": "International Conference on Computer Science, Information Technology and Applications",
-      "submission_date": "2026-12-12",
-      "notification_date": "2026-12-19",
-      "conference_date": "2027-01-30",
-      "location": "Copenhagen, Denmark",
-      "ccf_rank": "",
-      "core_rank": "",
-      "qualis_rank": "",
-      "fields": [],
-      "is_extended": true,
-      "updated_at": "2026-12-07",
-      "cp_index": {
-        "score": 52.82,
-        "rank": 1217,
-        "percentile": 79.07,
-        "confidence": 0.45,
-        "factors": {
-          "recognition": null,
-          "selectivity": null,
-          "longevity": 71.07,
-          "community": 28.59,
-          "openness": 55
-        },
-        "algorithm": "1.2",
-        "method": "https://www.myhuiban.com/ranking"
-      },
-      "detail_page": "https://www.myhuiban.com/conference/3621"
-    },
-    {
-      "id": 4486,
-      "short_name": "CSML",
-      "full_name": "International Conference on Computer Science and Machine Learning",
-      "submission_date": "2026-12-12",
-      "notification_date": "2026-12-19",
-      "conference_date": "2027-01-23",
-      "location": "Zurich, Switzerland",
-      "ccf_rank": "",
-      "core_rank": "",
-      "qualis_rank": "",
-      "fields": [
-        "ai"
-      ],
-      "is_extended": true,
-      "updated_at": "2026-12-07",
-      "cp_index": {
-        "score": 47.2,
-        "rank": 2470,
-        "percentile": 57.51,
-        "confidence": 0.45,
-        "factors": {
-          "recognition": null,
-          "selectivity": null,
-          "longevity": 48.25,
-          "community": 18,
-          "openness": 55
-        },
-        "algorithm": "1.2",
-        "method": "https://www.myhuiban.com/ranking"
-      },
-      "detail_page": "https://www.myhuiban.com/conference/4486"
-    },
-    {
-      "id": 3879,
-      "short_name": "DNLP",
-      "full_name": "International Conference on Data Mining and NLP",
-      "submission_date": "2026-12-12",
-      "notification_date": "2027-01-12",
-      "conference_date": "2027-01-23",
-      "location": "Zurich, Switzerland",
-      "ccf_rank": "",
-      "core_rank": "",
-      "qualis_rank": "",
-      "fields": [
-        "nlp",
-        "data"
-      ],
-      "is_extended": true,
-      "updated_at": "2026-12-07",
-      "cp_index": {
-        "score": 50.66,
-        "rank": 1659,
-        "percentile": 71.47,
-        "confidence": 0.45,
-        "factors": {
-          "recognition": null,
-          "selectivity": null,
-          "longevity": 59.17,
-          "community": 30.72,
-          "openness": 55
-        },
-        "algorithm": "1.2",
-        "method": "https://www.myhuiban.com/ranking"
-      },
-      "detail_page": "https://www.myhuiban.com/conference/3879"
-    },
-    {
-      "id": 5824,
-      "short_name": "ICTMIM",
-      "full_name": "International Conference on Trends in Material Science and Inventive Materials",
-      "submission_date": "2026-12-12",
-      "notification_date": "2027-01-14",
-      "conference_date": "2027-03-18",
-      "location": "Kanyakumari, India",
-      "ccf_rank": "",
-      "core_rank": "",
-      "qualis_rank": "",
-      "fields": [
-        "materials"
-      ],
-      "is_extended": false,
-      "updated_at": "2026-07-15",
-      "cp_index": {
-        "score": 44.77,
-        "rank": 3124,
-        "percentile": 46.26,
-        "confidence": 0.45,
-        "factors": {
-          "recognition": null,
-          "selectivity": null,
-          "longevity": 56,
-          "community": 8.25,
-          "openness": 35
-        },
-        "algorithm": "1.2",
-        "method": "https://www.myhuiban.com/ranking"
-      },
-      "detail_page": "https://www.myhuiban.com/conference/5824"
-    },
-    {
-      "id": 3518,
-      "short_name": "ITCSS",
-      "full_name": "International Conference onInformation Technology Convergence and Services",
-      "submission_date": "2026-12-12",
-      "notification_date": "2027-01-23",
-      "conference_date": "2027-02-20",
-      "location": "Chennai, India",
-      "ccf_rank": "",
-      "core_rank": "",
-      "qualis_rank": "",
-      "fields": [],
-      "is_extended": false,
-      "updated_at": "2026-11-16",
-      "cp_index": {
-        "score": 51.17,
-        "rank": 1535,
-        "percentile": 73.6,
-        "confidence": 0.45,
-        "factors": {
-          "recognition": null,
-          "selectivity": null,
-          "longevity": 71.07,
-          "community": 12.08,
-          "openness": 55
-        },
-        "algorithm": "1.2",
-        "method": "https://www.myhuiban.com/ranking"
-      },
-      "detail_page": "https://www.myhuiban.com/conference/3518"
-    },
-    {
-      "id": 3887,
-      "short_name": "MLIOB",
-      "full_name": "International Conference on Machine Learning, IOT and Blockchain",
-      "submission_date": "2026-12-12",
-      "notification_date": "2026-12-12",
-      "conference_date": "2027-01-23",
-      "location": "Zurich, Switzerland",
-      "ccf_rank": "",
-      "core_rank": "",
-      "qualis_rank": "",
-      "fields": [
-        "ai",
-        "network",
-        "security"
-      ],
-      "is_extended": true,
-      "updated_at": "2026-12-07",
-      "cp_index": {
-        "score": 50.48,
-        "rank": 1704,
-        "percentile": 70.69,
-        "confidence": 0.45,
-        "factors": {
-          "recognition": null,
-          "selectivity": null,
-          "longevity": 59.17,
-          "community": 28.97,
-          "openness": 55
-        },
-        "algorithm": "1.2",
-        "method": "https://www.myhuiban.com/ranking"
-      },
-      "detail_page": "https://www.myhuiban.com/conference/3887"
-    },
-    {
-      "id": 3514,
-      "short_name": "MLSC",
-      "full_name": "International Conference on Machine Learning and Soft Computing",
-      "submission_date": "2026-12-12",
-      "notification_date": "2027-01-23",
-      "conference_date": "2027-02-20",
-      "location": "Chennai, India",
-      "ccf_rank": "",
-      "core_rank": "",
-      "qualis_rank": "",
-      "fields": [
-        "ai"
-      ],
-      "is_extended": false,
-      "updated_at": "2026-11-19",
-      "cp_index": {
-        "score": 49.23,
-        "rank": 1995,
-        "percentile": 65.69,
-        "confidence": 0.45,
-        "factors": {
-          "recognition": null,
-          "selectivity": null,
-          "longevity": 59.17,
-          "community": 16.5,
-          "openness": 55
-        },
-        "algorithm": "1.2",
-        "method": "https://www.myhuiban.com/ranking"
-      },
-      "detail_page": "https://www.myhuiban.com/conference/3514"
-    },
-    {
-      "id": 4070,
-      "short_name": "MLTEC",
-      "full_name": "International Conference on Machine Learning Techniques",
-      "submission_date": "2026-12-12",
-      "notification_date": "2026-12-16",
-      "conference_date": "2026-12-19",
-      "location": "Sydney, Australia",
-      "ccf_rank": "",
-      "core_rank": "",
-      "qualis_rank": "",
-      "fields": [
-        "ai"
-      ],
-      "is_extended": true,
-      "updated_at": "2026-12-07",
-      "cp_index": {
-        "score": 50.63,
-        "rank": 1661,
-        "percentile": 71.43,
-        "confidence": 0.45,
-        "factors": {
-          "recognition": null,
-          "selectivity": null,
-          "longevity": 56,
-          "community": 36.78,
-          "openness": 55
-        },
-        "algorithm": "1.2",
-        "method": "https://www.myhuiban.com/ranking"
-      },
-      "detail_page": "https://www.myhuiban.com/conference/4070"
-    },
-    {
-      "id": 3749,
-      "short_name": "NATAP",
-      "full_name": "International Conference on Natural Language Processing and Trends",
-      "submission_date": "2026-12-12",
-      "notification_date": "2026-12-19",
-      "conference_date": "2027-01-30",
-      "location": "Copenhagen, Denmark",
-      "ccf_rank": "",
-      "core_rank": "",
-      "qualis_rank": "",
-      "fields": [
-        "nlp"
-      ],
-      "is_extended": true,
-      "updated_at": "2026-12-08",
-      "cp_index": {
-        "score": 51.18,
-        "rank": 1531,
-        "percentile": 73.67,
-        "confidence": 0.45,
-        "factors": {
-          "recognition": null,
-          "selectivity": null,
-          "longevity": 64.57,
-          "community": 25.2,
-          "openness": 55
-        },
-        "algorithm": "1.2",
-        "method": "https://www.myhuiban.com/ranking"
-      },
-      "detail_page": "https://www.myhuiban.com/conference/3749"
-    },
-    {
-      "id": 2715,
-      "short_name": "NATL",
-      "full_name": "International Conference on Natural Language Computing",
-      "submission_date": "2026-12-12",
-      "notification_date": "2026-12-16",
-      "conference_date": "2026-12-19",
-      "location": "Sydney, Australia",
-      "ccf_rank": "",
-      "core_rank": "",
-      "qualis_rank": "",
-      "fields": [
-        "nlp"
-      ],
-      "is_extended": true,
-      "updated_at": "2026-12-07",
-      "cp_index": {
-        "score": 52.25,
-        "rank": 1325,
-        "percentile": 77.22,
-        "confidence": 0.45,
-        "factors": {
-          "recognition": null,
-          "selectivity": null,
-          "longevity": 69.07,
-          "community": 26.81,
-          "openness": 55
-        },
-        "algorithm": "1.2",
-        "method": "https://www.myhuiban.com/ranking"
-      },
-      "detail_page": "https://www.myhuiban.com/conference/2715"
-    },
-    {
-      "id": 3520,
-      "short_name": "NATP",
-      "full_name": "International Conference on Natural Language Processing",
-      "submission_date": "2026-12-12",
-      "notification_date": "2027-01-23",
-      "conference_date": "2027-02-20",
-      "location": "Chennai, India",
-      "ccf_rank": "",
-      "core_rank": "",
-      "qualis_rank": "",
-      "fields": [
-        "nlp"
-      ],
-      "is_extended": false,
-      "updated_at": "2026-12-02",
-      "cp_index": {
-        "score": 53.25,
-        "rank": 1160,
-        "percentile": 80.06,
-        "confidence": 0.45,
-        "factors": {
-          "recognition": null,
-          "selectivity": null,
-          "longevity": 71.07,
-          "community": 32.88,
-          "openness": 55
-        },
-        "algorithm": "1.2",
-        "method": "https://www.myhuiban.com/ranking"
-      },
-      "detail_page": "https://www.myhuiban.com/conference/3520"
-    },
-    {
-      "id": 3770,
-      "short_name": "NET",
-      "full_name": "International Conference on Networks and Communications",
-      "submission_date": "2026-12-12",
-      "notification_date": "2027-01-12",
-      "conference_date": "2027-01-23",
-      "location": "Zurich, Switzerland",
-      "ccf_rank": "",
-      "core_rank": "",
-      "qualis_rank": "",
-      "fields": [
-        "network"
-      ],
-      "is_extended": true,
-      "updated_at": "2026-12-08",
-      "cp_index": {
-        "score": 52.33,
-        "rank": 1313,
-        "percentile": 77.42,
-        "confidence": 0.45,
-        "factors": {
-          "recognition": null,
-          "selectivity": null,
-          "longevity": 66.91,
-          "community": 32.02,
-          "openness": 55
-        },
-        "algorithm": "1.2",
-        "method": "https://www.myhuiban.com/ranking"
-      },
-      "detail_page": "https://www.myhuiban.com/conference/3770"
-    },
-    {
-      "id": 4188,
-      "short_name": "SEAPP",
-      "full_name": "International Conference on Software Engineering and Applications",
-      "submission_date": "2026-12-12",
-      "notification_date": "2026-12-16",
-      "conference_date": "2026-12-19",
-      "location": "Sydney, Australia",
-      "ccf_rank": "",
-      "core_rank": "",
-      "qualis_rank": "",
-      "fields": [
-        "se"
-      ],
-      "is_extended": true,
-      "updated_at": "2026-12-08",
-      "cp_index": {
-        "score": 52.03,
-        "rank": 1370,
-        "percentile": 76.44,
-        "confidence": 0.45,
-        "factors": {
-          "recognition": null,
-          "selectivity": null,
-          "longevity": 74.66,
-          "community": 13.45,
-          "openness": 55
-        },
-        "algorithm": "1.2",
-        "method": "https://www.myhuiban.com/ranking"
-      },
-      "detail_page": "https://www.myhuiban.com/conference/4188"
-    },
-    {
-      "id": 3806,
-      "short_name": "SIGEM",
-      "full_name": "International Conference on Signal, Image Processing and Embedded Systems",
-      "submission_date": "2026-12-12",
-      "notification_date": "2026-12-16",
-      "conference_date": "2026-12-19",
-      "location": "Sydney, Australia",
-      "ccf_rank": "",
-      "core_rank": "",
-      "qualis_rank": "",
-      "fields": [
-        "vision",
-        "systems"
-      ],
-      "is_extended": true,
-      "updated_at": "2026-12-08",
-      "cp_index": {
-        "score": 52.36,
-        "rank": 1302,
-        "percentile": 77.61,
-        "confidence": 0.45,
-        "factors": {
-          "recognition": null,
-          "selectivity": null,
-          "longevity": 69.07,
-          "community": 27.97,
-          "openness": 55
-        },
-        "algorithm": "1.2",
-        "method": "https://www.myhuiban.com/ranking"
-      },
-      "detail_page": "https://www.myhuiban.com/conference/3806"
-    },
-    {
-      "id": 2938,
-      "short_name": "SOFE",
-      "full_name": "International Conference on Software Engineering",
-      "submission_date": "2026-12-12",
-      "notification_date": "2027-01-23",
-      "conference_date": "2027-02-20",
-      "location": "Chennai, India",
-      "ccf_rank": "",
-      "core_rank": "",
-      "qualis_rank": "",
-      "fields": [
-        "se"
-      ],
-      "is_extended": false,
-      "updated_at": "2026-11-25",
-      "cp_index": {
-        "score": 51.17,
-        "rank": 1535,
-        "percentile": 73.6,
-        "confidence": 0.45,
-        "factors": {
-          "recognition": null,
-          "selectivity": null,
-          "longevity": 71.07,
-          "community": 12.08,
-          "openness": 55
-        },
-        "algorithm": "1.2",
-        "method": "https://www.myhuiban.com/ranking"
-      },
-      "detail_page": "https://www.myhuiban.com/conference/2938"
-    },
     {
       "id": 210,
       "short_name": "ARCS",
@@ -1264,8 +541,8 @@
       "updated_at": "2026-12-02",
       "cp_index": {
         "score": 52.66,
-        "rank": 1250,
-        "percentile": 78.51,
+        "rank": 1251,
+        "percentile": 78.49,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -1957,8 +1234,8 @@
       "updated_at": "2026-11-27",
       "cp_index": {
         "score": 48.21,
-        "rank": 2252,
-        "percentile": 61.26,
+        "rank": 2251,
+        "percentile": 61.28,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -2056,8 +1333,8 @@
       "updated_at": "2026-08-04",
       "cp_index": {
         "score": 43.23,
-        "rank": 3872,
-        "percentile": 33.38,
+        "rank": 3871,
+        "percentile": 33.4,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -2090,8 +1367,8 @@
       "updated_at": "2026-07-30",
       "cp_index": {
         "score": 43.68,
-        "rank": 3636,
-        "percentile": 37.45,
+        "rank": 3635,
+        "percentile": 37.46,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -2121,8 +1398,8 @@
       "updated_at": "2026-09-08",
       "cp_index": {
         "score": 43.96,
-        "rank": 3429,
-        "percentile": 41.01,
+        "rank": 3428,
+        "percentile": 41.03,
         "confidence": 0.25,
         "factors": {
           "recognition": null,
@@ -2154,8 +1431,8 @@
       "updated_at": "2026-11-12",
       "cp_index": {
         "score": 43.96,
-        "rank": 3429,
-        "percentile": 41.01,
+        "rank": 3428,
+        "percentile": 41.03,
         "confidence": 0.25,
         "factors": {
           "recognition": null,
@@ -2187,8 +1464,8 @@
       "updated_at": "2026-07-15",
       "cp_index": {
         "score": 48.19,
-        "rank": 2261,
-        "percentile": 61.11,
+        "rank": 2260,
+        "percentile": 61.13,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -2221,8 +1498,8 @@
       "updated_at": "2026-11-30",
       "cp_index": {
         "score": 42.88,
-        "rank": 3983,
-        "percentile": 31.47,
+        "rank": 3982,
+        "percentile": 31.49,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -2382,8 +1659,8 @@
       "updated_at": "2026-08-04",
       "cp_index": {
         "score": 52.63,
-        "rank": 1260,
-        "percentile": 78.33,
+        "rank": 1261,
+        "percentile": 78.32,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -2479,8 +1756,8 @@
       "updated_at": "2026-09-07",
       "cp_index": {
         "score": 47.28,
-        "rank": 2449,
-        "percentile": 57.87,
+        "rank": 2448,
+        "percentile": 57.89,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -2613,8 +1890,8 @@
       "updated_at": "2026-11-30",
       "cp_index": {
         "score": 43.79,
-        "rank": 3571,
-        "percentile": 38.56,
+        "rank": 3570,
+        "percentile": 38.58,
         "confidence": 0.25,
         "factors": {
           "recognition": null,
@@ -2713,8 +1990,8 @@
       "updated_at": "2026-09-10",
       "cp_index": {
         "score": 43.7,
-        "rank": 3635,
-        "percentile": 37.46,
+        "rank": 3634,
+        "percentile": 37.48,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -2780,8 +2057,8 @@
       "updated_at": "2026-10-15",
       "cp_index": {
         "score": 47.67,
-        "rank": 2362,
-        "percentile": 59.37,
+        "rank": 2361,
+        "percentile": 59.39,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -3995,8 +3272,8 @@
       "updated_at": "2026-12-02",
       "cp_index": {
         "score": 42.98,
-        "rank": 3963,
-        "percentile": 31.82,
+        "rank": 3962,
+        "percentile": 31.84,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -4125,8 +3402,8 @@
       "updated_at": "2026-10-20",
       "cp_index": {
         "score": 44.05,
-        "rank": 3415,
-        "percentile": 41.25,
+        "rank": 3414,
+        "percentile": 41.27,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -4322,8 +3599,8 @@
       "updated_at": "2026-08-05",
       "cp_index": {
         "score": 48.16,
-        "rank": 2263,
-        "percentile": 61.07,
+        "rank": 2262,
+        "percentile": 61.09,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -4387,7 +3664,7 @@
       "is_extended": false,
       "updated_at": "2026-10-09",
       "cp_index": {
-        "score": 96.87,
+        "score": 96.88,
         "rank": 10,
         "percentile": 99.85,
         "confidence": 1,
@@ -4395,7 +3672,7 @@
           "recognition": 100,
           "selectivity": 88.91,
           "longevity": 100,
-          "community": 90.88,
+          "community": 90.94,
           "openness": 100
         },
         "algorithm": "1.2",
@@ -4785,8 +4062,8 @@
       "updated_at": "2026-09-13",
       "cp_index": {
         "score": 47.58,
-        "rank": 2389,
-        "percentile": 58.91,
+        "rank": 2388,
+        "percentile": 58.92,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -5049,8 +4326,8 @@
       "updated_at": "2026-09-21",
       "cp_index": {
         "score": 43.4,
-        "rank": 3797,
-        "percentile": 34.68,
+        "rank": 3796,
+        "percentile": 34.69,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -5544,8 +4821,8 @@
       "updated_at": "2026-10-20",
       "cp_index": {
         "score": 43.79,
-        "rank": 3571,
-        "percentile": 38.56,
+        "rank": 3570,
+        "percentile": 38.58,
         "confidence": 0.25,
         "factors": {
           "recognition": null,
@@ -5643,8 +4920,8 @@
       "updated_at": "2026-11-23",
       "cp_index": {
         "score": 44.1,
-        "rank": 3393,
-        "percentile": 41.63,
+        "rank": 3392,
+        "percentile": 41.65,
         "confidence": 0.8,
         "factors": {
           "recognition": 54,
@@ -5875,8 +5152,8 @@
       "updated_at": "2026-10-21",
       "cp_index": {
         "score": 43.57,
-        "rank": 3670,
-        "percentile": 36.86,
+        "rank": 3669,
+        "percentile": 36.88,
         "confidence": 0.25,
         "factors": {
           "recognition": null,
@@ -5972,8 +5249,8 @@
       "updated_at": "2026-10-20",
       "cp_index": {
         "score": 43.57,
-        "rank": 3670,
-        "percentile": 36.86,
+        "rank": 3669,
+        "percentile": 36.88,
         "confidence": 0.25,
         "factors": {
           "recognition": null,
@@ -6136,8 +5413,8 @@
       "updated_at": "2026-08-10",
       "cp_index": {
         "score": 48.16,
-        "rank": 2263,
-        "percentile": 61.07,
+        "rank": 2262,
+        "percentile": 61.09,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -6168,15 +5445,15 @@
       "is_extended": false,
       "updated_at": "2026-10-06",
       "cp_index": {
-        "score": 84.23,
-        "rank": 153,
-        "percentile": 97.38,
+        "score": 84.27,
+        "rank": 152,
+        "percentile": 97.4,
         "confidence": 1,
         "factors": {
           "recognition": 92,
           "selectivity": 67.73,
           "longevity": 97.95,
-          "community": 61.48,
+          "community": 61.83,
           "openness": 85
         },
         "algorithm": "1.2",
@@ -6202,7 +5479,7 @@
       "is_extended": false,
       "updated_at": "2026-06-14",
       "cp_index": {
-        "score": 96.89,
+        "score": 96.91,
         "rank": 9,
         "percentile": 99.86,
         "confidence": 1,
@@ -6210,7 +5487,7 @@
           "recognition": 100,
           "selectivity": 94.9,
           "longevity": 100,
-          "community": 79.1,
+          "community": 79.25,
           "openness": 100
         },
         "algorithm": "1.2",
@@ -6302,15 +5579,15 @@
       "is_extended": false,
       "updated_at": "2026-09-02",
       "cp_index": {
-        "score": 49.08,
-        "rank": 2042,
-        "percentile": 64.88,
+        "score": 49.18,
+        "rank": 2020,
+        "percentile": 65.26,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
           "selectivity": null,
           "longevity": 56,
-          "community": 21.29,
+          "community": 22.29,
           "openness": 55
         },
         "algorithm": "1.2",
@@ -6797,8 +6074,8 @@
       "updated_at": "2026-10-17",
       "cp_index": {
         "score": 43.79,
-        "rank": 3571,
-        "percentile": 38.56,
+        "rank": 3570,
+        "percentile": 38.58,
         "confidence": 0.25,
         "factors": {
           "recognition": null,
@@ -7219,7 +6496,7 @@
       "is_extended": false,
       "updated_at": "2026-07-06",
       "cp_index": {
-        "score": 71.81,
+        "score": 71.83,
         "rank": 318,
         "percentile": 94.54,
         "confidence": 0.8,
@@ -7227,7 +6504,7 @@
           "recognition": 88,
           "selectivity": null,
           "longevity": 83.24,
-          "community": 61.18,
+          "community": 61.33,
           "openness": 55
         },
         "algorithm": "1.2",
@@ -7254,8 +6531,8 @@
       "updated_at": "2026-09-24",
       "cp_index": {
         "score": 43.96,
-        "rank": 3429,
-        "percentile": 41.01,
+        "rank": 3428,
+        "percentile": 41.03,
         "confidence": 0.25,
         "factors": {
           "recognition": null,
@@ -7352,8 +6629,8 @@
       "updated_at": "2026-11-23",
       "cp_index": {
         "score": 48.2,
-        "rank": 2260,
-        "percentile": 61.13,
+        "rank": 2259,
+        "percentile": 61.14,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -7613,8 +6890,8 @@
       "updated_at": "2026-10-21",
       "cp_index": {
         "score": 44.1,
-        "rank": 3393,
-        "percentile": 41.63,
+        "rank": 3392,
+        "percentile": 41.65,
         "confidence": 0.25,
         "factors": {
           "recognition": null,
@@ -7677,8 +6954,8 @@
       "updated_at": "2026-10-20",
       "cp_index": {
         "score": 49.14,
-        "rank": 2025,
-        "percentile": 65.17,
+        "rank": 2026,
+        "percentile": 65.15,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -7710,8 +6987,8 @@
       "updated_at": "2026-11-11",
       "cp_index": {
         "score": 47.26,
-        "rank": 2459,
-        "percentile": 57.7,
+        "rank": 2458,
+        "percentile": 57.72,
         "confidence": 0.6,
         "factors": {
           "recognition": 58,
@@ -7740,7 +7017,7 @@
       "is_extended": false,
       "updated_at": "2026-11-05",
       "cp_index": {
-        "score": 72.26,
+        "score": 72.29,
         "rank": 313,
         "percentile": 94.63,
         "confidence": 0.8,
@@ -7748,7 +7025,7 @@
           "recognition": 78,
           "selectivity": null,
           "longevity": 86.68,
-          "community": 71.2,
+          "community": 71.51,
           "openness": 70
         },
         "algorithm": "1.2",
@@ -7902,8 +7179,8 @@
       "updated_at": "2026-07-30",
       "cp_index": {
         "score": 47.72,
-        "rank": 2345,
-        "percentile": 59.66,
+        "rank": 2344,
+        "percentile": 59.68,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -8267,8 +7544,8 @@
       "updated_at": "2026-11-12",
       "cp_index": {
         "score": 43.23,
-        "rank": 3872,
-        "percentile": 33.38,
+        "rank": 3871,
+        "percentile": 33.4,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -8822,8 +8099,8 @@
       "updated_at": "2026-08-05",
       "cp_index": {
         "score": 47.53,
-        "rank": 2398,
-        "percentile": 58.75,
+        "rank": 2397,
+        "percentile": 58.77,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -8986,8 +8263,8 @@
       "updated_at": "2026-11-25",
       "cp_index": {
         "score": 43.27,
-        "rank": 3820,
-        "percentile": 34.28,
+        "rank": 3819,
+        "percentile": 34.3,
         "confidence": 0.25,
         "factors": {
           "recognition": null,
@@ -9149,8 +8426,8 @@
       "updated_at": "2026-11-30",
       "cp_index": {
         "score": 44.26,
-        "rank": 3316,
-        "percentile": 42.95,
+        "rank": 3315,
+        "percentile": 42.97,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -9444,15 +8721,15 @@
       "is_extended": false,
       "updated_at": "2026-12-07",
       "cp_index": {
-        "score": 87.89,
-        "rank": 111,
-        "percentile": 98.11,
+        "score": 87.91,
+        "rank": 110,
+        "percentile": 98.12,
         "confidence": 1,
         "factors": {
           "recognition": 92,
           "selectivity": 80.09,
           "longevity": 96.5,
-          "community": 76.17,
+          "community": 76.4,
           "openness": 85
         },
         "algorithm": "1.2",
@@ -9509,8 +8786,8 @@
       "updated_at": "2026-12-02",
       "cp_index": {
         "score": 43.27,
-        "rank": 3820,
-        "percentile": 34.28,
+        "rank": 3819,
+        "percentile": 34.3,
         "confidence": 0.25,
         "factors": {
           "recognition": null,
@@ -9641,8 +8918,8 @@
       "updated_at": "2026-07-11",
       "cp_index": {
         "score": 44.05,
-        "rank": 3415,
-        "percentile": 41.25,
+        "rank": 3414,
+        "percentile": 41.27,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -10102,8 +9379,8 @@
       "updated_at": "2026-09-10",
       "cp_index": {
         "score": 44.11,
-        "rank": 3389,
-        "percentile": 41.7,
+        "rank": 3388,
+        "percentile": 41.71,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -10430,15 +9707,15 @@
       "is_extended": false,
       "updated_at": "2026-09-29",
       "cp_index": {
-        "score": 59.2,
-        "rank": 660,
-        "percentile": 88.66,
+        "score": 59.21,
+        "rank": 657,
+        "percentile": 88.71,
         "confidence": 0.8,
         "factors": {
           "recognition": 66,
           "selectivity": null,
           "longevity": 62,
-          "community": 54.45,
+          "community": 54.56,
           "openness": 55
         },
         "algorithm": "1.2",
@@ -10465,8 +9742,8 @@
       "updated_at": "2026-12-07",
       "cp_index": {
         "score": 42.88,
-        "rank": 3983,
-        "percentile": 31.47,
+        "rank": 3982,
+        "percentile": 31.49,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -10578,39 +9855,6 @@
       "detail_page": "https://www.myhuiban.com/conference/865"
     },
     {
-      "id": 4394,
-      "short_name": "HORA",
-      "full_name": "International Congress on Human-Computer Interaction, Optimization and Robotic Applications",
-      "submission_date": "2027-01-31",
-      "notification_date": "2027-03-30",
-      "conference_date": "2027-05-20",
-      "location": "Ankara, Turkey",
-      "ccf_rank": "",
-      "core_rank": "",
-      "qualis_rank": "",
-      "fields": [
-        "hci"
-      ],
-      "is_extended": false,
-      "updated_at": "2026-10-12",
-      "cp_index": {
-        "score": 49.61,
-        "rank": 1908,
-        "percentile": 67.18,
-        "confidence": 0.45,
-        "factors": {
-          "recognition": null,
-          "selectivity": null,
-          "longevity": 62,
-          "community": 14.61,
-          "openness": 55
-        },
-        "algorithm": "1.2",
-        "method": "https://www.myhuiban.com/ranking"
-      },
-      "detail_page": "https://www.myhuiban.com/conference/4394"
-    },
-    {
       "id": 5670,
       "short_name": "I4CS",
       "full_name": "International Conference on Innovations for Community Services",
@@ -10693,8 +9937,8 @@
       "updated_at": "2026-07-15",
       "cp_index": {
         "score": 43.96,
-        "rank": 3429,
-        "percentile": 41.01,
+        "rank": 3428,
+        "percentile": 41.03,
         "confidence": 0.25,
         "factors": {
           "recognition": null,
@@ -10726,8 +9970,8 @@
       "updated_at": "2026-10-01",
       "cp_index": {
         "score": 43.79,
-        "rank": 3571,
-        "percentile": 38.56,
+        "rank": 3570,
+        "percentile": 38.58,
         "confidence": 0.25,
         "factors": {
           "recognition": null,
@@ -10792,8 +10036,8 @@
       "updated_at": "2026-10-27",
       "cp_index": {
         "score": 43.57,
-        "rank": 3670,
-        "percentile": 36.86,
+        "rank": 3669,
+        "percentile": 36.88,
         "confidence": 0.25,
         "factors": {
           "recognition": null,
@@ -10859,8 +10103,8 @@
       "updated_at": "2026-10-21",
       "cp_index": {
         "score": 43.79,
-        "rank": 3571,
-        "percentile": 38.56,
+        "rank": 3570,
+        "percentile": 38.58,
         "confidence": 0.25,
         "factors": {
           "recognition": null,
@@ -10926,8 +10170,8 @@
       "updated_at": "2026-10-19",
       "cp_index": {
         "score": 43.57,
-        "rank": 3670,
-        "percentile": 36.86,
+        "rank": 3669,
+        "percentile": 36.88,
         "confidence": 0.25,
         "factors": {
           "recognition": null,
@@ -11025,8 +10269,8 @@
       "updated_at": "2026-11-02",
       "cp_index": {
         "score": 47.92,
-        "rank": 2319,
-        "percentile": 60.11,
+        "rank": 2318,
+        "percentile": 60.13,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -11384,8 +10628,8 @@
       "updated_at": "2026-07-30",
       "cp_index": {
         "score": 47.88,
-        "rank": 2324,
-        "percentile": 60.02,
+        "rank": 2323,
+        "percentile": 60.04,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -12068,8 +11312,8 @@
       "updated_at": "2026-09-13",
       "cp_index": {
         "score": 47.44,
-        "rank": 2410,
-        "percentile": 58.54,
+        "rank": 2409,
+        "percentile": 58.56,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -12167,8 +11411,8 @@
       "updated_at": "2026-09-13",
       "cp_index": {
         "score": 44.26,
-        "rank": 3316,
-        "percentile": 42.95,
+        "rank": 3315,
+        "percentile": 42.97,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -12818,8 +12062,8 @@
       "updated_at": "2026-10-06",
       "cp_index": {
         "score": 44.26,
-        "rank": 3316,
-        "percentile": 42.95,
+        "rank": 3315,
+        "percentile": 42.97,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -13249,8 +12493,8 @@
       "updated_at": "2026-10-16",
       "cp_index": {
         "score": 43.96,
-        "rank": 3429,
-        "percentile": 41.01,
+        "rank": 3428,
+        "percentile": 41.03,
         "confidence": 0.25,
         "factors": {
           "recognition": null,
@@ -13283,8 +12527,8 @@
       "updated_at": "2026-11-25",
       "cp_index": {
         "score": 44.26,
-        "rank": 3316,
-        "percentile": 42.95,
+        "rank": 3315,
+        "percentile": 42.97,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -13517,8 +12761,8 @@
       "updated_at": "2026-10-20",
       "cp_index": {
         "score": 44.21,
-        "rank": 3349,
-        "percentile": 42.39,
+        "rank": 3348,
+        "percentile": 42.4,
         "confidence": 0.25,
         "factors": {
           "recognition": null,
@@ -13685,8 +12929,8 @@
       "updated_at": "2026-09-10",
       "cp_index": {
         "score": 43.01,
-        "rank": 3953,
-        "percentile": 31.99,
+        "rank": 3952,
+        "percentile": 32.01,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -13718,8 +12962,8 @@
       "updated_at": "2026-10-20",
       "cp_index": {
         "score": 48.16,
-        "rank": 2263,
-        "percentile": 61.07,
+        "rank": 2262,
+        "percentile": 61.09,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -13849,8 +13093,8 @@
       "updated_at": "2026-10-19",
       "cp_index": {
         "score": 43.96,
-        "rank": 3429,
-        "percentile": 41.01,
+        "rank": 3428,
+        "percentile": 41.03,
         "confidence": 0.25,
         "factors": {
           "recognition": null,
@@ -14008,8 +13252,8 @@
       "updated_at": "2026-10-16",
       "cp_index": {
         "score": 43.79,
-        "rank": 3571,
-        "percentile": 38.56,
+        "rank": 3570,
+        "percentile": 38.58,
         "confidence": 0.25,
         "factors": {
           "recognition": null,
@@ -14206,8 +13450,8 @@
       "updated_at": "2026-08-06",
       "cp_index": {
         "score": 44.26,
-        "rank": 3316,
-        "percentile": 42.95,
+        "rank": 3315,
+        "percentile": 42.97,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -14237,8 +13481,8 @@
       "updated_at": "2026-09-10",
       "cp_index": {
         "score": 47.36,
-        "rank": 2431,
-        "percentile": 58.18,
+        "rank": 2430,
+        "percentile": 58.2,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -14433,8 +13677,8 @@
       "updated_at": "2026-09-21",
       "cp_index": {
         "score": 44.26,
-        "rank": 3316,
-        "percentile": 42.95,
+        "rank": 3315,
+        "percentile": 42.97,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -14597,8 +13841,8 @@
       "updated_at": "2026-10-19",
       "cp_index": {
         "score": 44.1,
-        "rank": 3393,
-        "percentile": 41.63,
+        "rank": 3392,
+        "percentile": 41.65,
         "confidence": 0.25,
         "factors": {
           "recognition": null,
@@ -14863,8 +14107,8 @@
       "updated_at": "2026-10-21",
       "cp_index": {
         "score": 44.26,
-        "rank": 3316,
-        "percentile": 42.95,
+        "rank": 3315,
+        "percentile": 42.97,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -14896,8 +14140,8 @@
       "updated_at": "2026-09-10",
       "cp_index": {
         "score": 43.96,
-        "rank": 3429,
-        "percentile": 41.01,
+        "rank": 3428,
+        "percentile": 41.03,
         "confidence": 0.25,
         "factors": {
           "recognition": null,
@@ -15125,8 +14369,8 @@
       "updated_at": "2026-08-18",
       "cp_index": {
         "score": 44.26,
-        "rank": 3316,
-        "percentile": 42.95,
+        "rank": 3315,
+        "percentile": 42.97,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -15394,8 +14638,8 @@
       "updated_at": "2026-10-19",
       "cp_index": {
         "score": 43.96,
-        "rank": 3429,
-        "percentile": 41.01,
+        "rank": 3428,
+        "percentile": 41.03,
         "confidence": 0.25,
         "factors": {
           "recognition": null,
@@ -15521,8 +14765,8 @@
       "updated_at": "2026-11-23",
       "cp_index": {
         "score": 43.27,
-        "rank": 3820,
-        "percentile": 34.28,
+        "rank": 3819,
+        "percentile": 34.3,
         "confidence": 0.25,
         "factors": {
           "recognition": null,
@@ -15554,8 +14798,8 @@
       "updated_at": "2026-10-14",
       "cp_index": {
         "score": 43.13,
-        "rank": 3907,
-        "percentile": 32.78,
+        "rank": 3906,
+        "percentile": 32.8,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -15816,8 +15060,8 @@
       "updated_at": "2026-10-21",
       "cp_index": {
         "score": 47.44,
-        "rank": 2410,
-        "percentile": 58.54,
+        "rank": 2409,
+        "percentile": 58.56,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -15847,8 +15091,8 @@
       "updated_at": "2026-08-29",
       "cp_index": {
         "score": 84.26,
-        "rank": 152,
-        "percentile": 97.4,
+        "rank": 153,
+        "percentile": 97.38,
         "confidence": 1,
         "factors": {
           "recognition": 92,
@@ -15978,8 +15222,8 @@
       "updated_at": "2026-10-20",
       "cp_index": {
         "score": 43.79,
-        "rank": 3571,
-        "percentile": 38.56,
+        "rank": 3570,
+        "percentile": 38.58,
         "confidence": 0.25,
         "factors": {
           "recognition": null,
@@ -16338,8 +15582,8 @@
       "updated_at": "2026-11-05",
       "cp_index": {
         "score": 46.86,
-        "rank": 2557,
-        "percentile": 56.01,
+        "rank": 2556,
+        "percentile": 56.03,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -16437,8 +15681,8 @@
       "updated_at": "2026-07-29",
       "cp_index": {
         "score": 52.67,
-        "rank": 1247,
-        "percentile": 78.56,
+        "rank": 1248,
+        "percentile": 78.54,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -16872,8 +16116,8 @@
       "updated_at": "2026-11-09",
       "cp_index": {
         "score": 47.5,
-        "rank": 2403,
-        "percentile": 58.66,
+        "rank": 2402,
+        "percentile": 58.68,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -17135,8 +16379,8 @@
       "updated_at": "2026-10-15",
       "cp_index": {
         "score": 43.79,
-        "rank": 3571,
-        "percentile": 38.56,
+        "rank": 3570,
+        "percentile": 38.58,
         "confidence": 0.25,
         "factors": {
           "recognition": null,
@@ -17396,7 +16640,7 @@
       "is_extended": false,
       "updated_at": "2026-11-05",
       "cp_index": {
-        "score": 89.88,
+        "score": 89.9,
         "rank": 82,
         "percentile": 98.61,
         "confidence": 1,
@@ -17404,7 +16648,7 @@
           "recognition": 100,
           "selectivity": 78.32,
           "longevity": 91.59,
-          "community": 81.47,
+          "community": 81.69,
           "openness": 85
         },
         "algorithm": "1.2",
@@ -17818,8 +17062,8 @@
       "updated_at": "2026-08-10",
       "cp_index": {
         "score": 48.16,
-        "rank": 2263,
-        "percentile": 61.07,
+        "rank": 2262,
+        "percentile": 61.09,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -17946,8 +17190,8 @@
       "updated_at": "2026-11-03",
       "cp_index": {
         "score": 43.79,
-        "rank": 3571,
-        "percentile": 38.56,
+        "rank": 3570,
+        "percentile": 38.58,
         "confidence": 0.25,
         "factors": {
           "recognition": null,
@@ -17981,8 +17225,8 @@
       "updated_at": "2026-08-12",
       "cp_index": {
         "score": 43.75,
-        "rank": 3632,
-        "percentile": 37.52,
+        "rank": 3631,
+        "percentile": 37.53,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -18338,8 +17582,8 @@
       "updated_at": "2026-10-17",
       "cp_index": {
         "score": 43.57,
-        "rank": 3670,
-        "percentile": 36.86,
+        "rank": 3669,
+        "percentile": 36.88,
         "confidence": 0.25,
         "factors": {
           "recognition": null,
@@ -18405,8 +17649,8 @@
       "updated_at": "2026-08-07",
       "cp_index": {
         "score": 48.16,
-        "rank": 2263,
-        "percentile": 61.07,
+        "rank": 2262,
+        "percentile": 61.09,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -18605,8 +17849,8 @@
       "updated_at": "2026-10-17",
       "cp_index": {
         "score": 43.57,
-        "rank": 3670,
-        "percentile": 36.86,
+        "rank": 3669,
+        "percentile": 36.88,
         "confidence": 0.25,
         "factors": {
           "recognition": null,
@@ -19029,8 +18273,8 @@
       "updated_at": "2026-09-21",
       "cp_index": {
         "score": 43.8,
-        "rank": 3557,
-        "percentile": 38.81,
+        "rank": 3556,
+        "percentile": 38.82,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -19096,8 +18340,8 @@
       "updated_at": "2026-08-18",
       "cp_index": {
         "score": 46.74,
-        "rank": 2574,
-        "percentile": 55.72,
+        "rank": 2573,
+        "percentile": 55.74,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -19193,8 +18437,8 @@
       "updated_at": "2026-10-15",
       "cp_index": {
         "score": 46.74,
-        "rank": 2574,
-        "percentile": 55.72,
+        "rank": 2573,
+        "percentile": 55.74,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -19325,8 +18569,8 @@
       "updated_at": "2026-08-05",
       "cp_index": {
         "score": 43.4,
-        "rank": 3797,
-        "percentile": 34.68,
+        "rank": 3796,
+        "percentile": 34.69,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -19359,8 +18603,8 @@
       "updated_at": "2026-09-23",
       "cp_index": {
         "score": 47.64,
-        "rank": 2369,
-        "percentile": 59.25,
+        "rank": 2368,
+        "percentile": 59.27,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -19392,8 +18636,8 @@
       "updated_at": "2026-10-20",
       "cp_index": {
         "score": 43.57,
-        "rank": 3670,
-        "percentile": 36.86,
+        "rank": 3669,
+        "percentile": 36.88,
         "confidence": 0.25,
         "factors": {
           "recognition": null,
@@ -19521,8 +18765,8 @@
       "updated_at": "2026-09-07",
       "cp_index": {
         "score": 47.99,
-        "rank": 2307,
-        "percentile": 60.32,
+        "rank": 2306,
+        "percentile": 60.33,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -19587,8 +18831,8 @@
       "updated_at": "2026-11-25",
       "cp_index": {
         "score": 47.58,
-        "rank": 2389,
-        "percentile": 58.91,
+        "rank": 2388,
+        "percentile": 58.92,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -19686,8 +18930,8 @@
       "updated_at": "2026-10-19",
       "cp_index": {
         "score": 47.99,
-        "rank": 2307,
-        "percentile": 60.32,
+        "rank": 2306,
+        "percentile": 60.33,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -19752,8 +18996,8 @@
       "updated_at": "2026-11-20",
       "cp_index": {
         "score": 47.48,
-        "rank": 2405,
-        "percentile": 58.63,
+        "rank": 2404,
+        "percentile": 58.65,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -19819,8 +19063,8 @@
       "updated_at": "2026-12-02",
       "cp_index": {
         "score": 43.23,
-        "rank": 3872,
-        "percentile": 33.38,
+        "rank": 3871,
+        "percentile": 33.4,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -20311,8 +19555,8 @@
       "updated_at": "2026-10-20",
       "cp_index": {
         "score": 43.79,
-        "rank": 3571,
-        "percentile": 38.56,
+        "rank": 3570,
+        "percentile": 38.58,
         "confidence": 0.25,
         "factors": {
           "recognition": null,
@@ -20378,8 +19622,8 @@
       "updated_at": "2026-11-24",
       "cp_index": {
         "score": 47.68,
-        "rank": 2361,
-        "percentile": 59.39,
+        "rank": 2360,
+        "percentile": 59.4,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -20411,8 +19655,8 @@
       "updated_at": "2026-12-07",
       "cp_index": {
         "score": 47.41,
-        "rank": 2418,
-        "percentile": 58.41,
+        "rank": 2417,
+        "percentile": 58.42,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -20445,8 +19689,8 @@
       "updated_at": "2026-11-24",
       "cp_index": {
         "score": 46.82,
-        "rank": 2562,
-        "percentile": 55.93,
+        "rank": 2561,
+        "percentile": 55.95,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -21443,8 +20687,8 @@
       "updated_at": "2026-10-13",
       "cp_index": {
         "score": 48.03,
-        "rank": 2293,
-        "percentile": 60.56,
+        "rank": 2292,
+        "percentile": 60.57,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -21641,8 +20885,8 @@
       "updated_at": "2026-11-02",
       "cp_index": {
         "score": 47.05,
-        "rank": 2497,
-        "percentile": 57.05,
+        "rank": 2496,
+        "percentile": 57.06,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -21672,8 +20916,8 @@
       "updated_at": "2026-10-20",
       "cp_index": {
         "score": 47.39,
-        "rank": 2421,
-        "percentile": 58.35,
+        "rank": 2420,
+        "percentile": 58.37,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -21905,8 +21149,8 @@
       "updated_at": "2026-10-19",
       "cp_index": {
         "score": 43.79,
-        "rank": 3571,
-        "percentile": 38.56,
+        "rank": 3570,
+        "percentile": 38.58,
         "confidence": 0.25,
         "factors": {
           "recognition": null,
@@ -22131,8 +21375,8 @@
       "updated_at": "2026-10-16",
       "cp_index": {
         "score": 43.57,
-        "rank": 3670,
-        "percentile": 36.86,
+        "rank": 3669,
+        "percentile": 36.88,
         "confidence": 0.25,
         "factors": {
           "recognition": null,
@@ -22633,8 +21877,8 @@
       "updated_at": "2026-09-04",
       "cp_index": {
         "score": 44.21,
-        "rank": 3349,
-        "percentile": 42.39,
+        "rank": 3348,
+        "percentile": 42.4,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -23025,8 +22269,8 @@
       "updated_at": "2026-09-07",
       "cp_index": {
         "score": 52.66,
-        "rank": 1250,
-        "percentile": 78.51,
+        "rank": 1251,
+        "percentile": 78.49,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -23358,8 +22602,8 @@
       "updated_at": "2026-09-28",
       "cp_index": {
         "score": 52.65,
-        "rank": 1257,
-        "percentile": 78.39,
+        "rank": 1258,
+        "percentile": 78.37,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -23391,8 +22635,8 @@
       "updated_at": "2026-09-02",
       "cp_index": {
         "score": 43.79,
-        "rank": 3571,
-        "percentile": 38.56,
+        "rank": 3570,
+        "percentile": 38.58,
         "confidence": 0.25,
         "factors": {
           "recognition": null,
@@ -23554,8 +22798,8 @@
       "updated_at": "2026-12-08",
       "cp_index": {
         "score": 43.27,
-        "rank": 3820,
-        "percentile": 34.28,
+        "rank": 3819,
+        "percentile": 34.3,
         "confidence": 0.25,
         "factors": {
           "recognition": null,
@@ -23621,8 +22865,8 @@
       "updated_at": "2026-10-08",
       "cp_index": {
         "score": 47.07,
-        "rank": 2494,
-        "percentile": 57.1,
+        "rank": 2493,
+        "percentile": 57.12,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -23654,8 +22898,8 @@
       "updated_at": "2026-11-22",
       "cp_index": {
         "score": 46.86,
-        "rank": 2557,
-        "percentile": 56.01,
+        "rank": 2556,
+        "percentile": 56.03,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -23916,8 +23160,8 @@
       "updated_at": "2026-08-06",
       "cp_index": {
         "score": 43.01,
-        "rank": 3953,
-        "percentile": 31.99,
+        "rank": 3952,
+        "percentile": 32.01,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -23983,8 +23227,8 @@
       "updated_at": "2026-09-05",
       "cp_index": {
         "score": 47.99,
-        "rank": 2307,
-        "percentile": 60.32,
+        "rank": 2306,
+        "percentile": 60.33,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -24217,8 +23461,8 @@
       "updated_at": "2026-11-22",
       "cp_index": {
         "score": 48.03,
-        "rank": 2293,
-        "percentile": 60.56,
+        "rank": 2292,
+        "percentile": 60.57,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -24284,8 +23528,8 @@
       "updated_at": "2026-10-20",
       "cp_index": {
         "score": 44.05,
-        "rank": 3415,
-        "percentile": 41.25,
+        "rank": 3414,
+        "percentile": 41.27,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -24975,8 +24219,8 @@
       "updated_at": "2026-08-28",
       "cp_index": {
         "score": 43.79,
-        "rank": 3571,
-        "percentile": 38.56,
+        "rank": 3570,
+        "percentile": 38.58,
         "confidence": 0.25,
         "factors": {
           "recognition": null,
@@ -25006,8 +24250,8 @@
       "updated_at": "2026-10-17",
       "cp_index": {
         "score": 43.57,
-        "rank": 3670,
-        "percentile": 36.86,
+        "rank": 3669,
+        "percentile": 36.88,
         "confidence": 0.25,
         "factors": {
           "recognition": null,
@@ -25104,8 +24348,8 @@
       "updated_at": "2026-11-30",
       "cp_index": {
         "score": 44.24,
-        "rank": 3337,
-        "percentile": 42.59,
+        "rank": 3336,
+        "percentile": 42.61,
         "confidence": 0.25,
         "factors": {
           "recognition": null,
@@ -25135,8 +24379,8 @@
       "updated_at": "2026-10-17",
       "cp_index": {
         "score": 46.96,
-        "rank": 2531,
-        "percentile": 56.46,
+        "rank": 2530,
+        "percentile": 56.48,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -25271,8 +24515,8 @@
       "updated_at": "2026-11-14",
       "cp_index": {
         "score": 48.1,
-        "rank": 2282,
-        "percentile": 60.75,
+        "rank": 2281,
+        "percentile": 60.76,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -25335,8 +24579,8 @@
       "updated_at": "2026-09-28",
       "cp_index": {
         "score": 47.69,
-        "rank": 2353,
-        "percentile": 59.53,
+        "rank": 2352,
+        "percentile": 59.54,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -25432,8 +24676,8 @@
       "updated_at": "2026-09-07",
       "cp_index": {
         "score": 43.29,
-        "rank": 3811,
-        "percentile": 34.43,
+        "rank": 3810,
+        "percentile": 34.45,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -25498,8 +24742,8 @@
       "updated_at": "2026-09-10",
       "cp_index": {
         "score": 47.2,
-        "rank": 2470,
-        "percentile": 57.51,
+        "rank": 2469,
+        "percentile": 57.53,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -26458,8 +25702,8 @@
       "updated_at": "2026-10-20",
       "cp_index": {
         "score": 43.57,
-        "rank": 3670,
-        "percentile": 36.86,
+        "rank": 3669,
+        "percentile": 36.88,
         "confidence": 0.25,
         "factors": {
           "recognition": null,
@@ -26856,8 +26100,8 @@
       "updated_at": "2026-08-05",
       "cp_index": {
         "score": 43.79,
-        "rank": 3571,
-        "percentile": 38.56,
+        "rank": 3570,
+        "percentile": 38.58,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -27156,8 +26400,8 @@
       "updated_at": "2026-10-19",
       "cp_index": {
         "score": 44.26,
-        "rank": 3316,
-        "percentile": 42.95,
+        "rank": 3315,
+        "percentile": 42.97,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -27289,8 +26533,8 @@
       "updated_at": "2026-09-21",
       "cp_index": {
         "score": 47.41,
-        "rank": 2418,
-        "percentile": 58.41,
+        "rank": 2417,
+        "percentile": 58.42,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -27323,8 +26567,8 @@
       "updated_at": "2026-11-10",
       "cp_index": {
         "score": 46.8,
-        "rank": 2564,
-        "percentile": 55.89,
+        "rank": 2563,
+        "percentile": 55.91,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -27357,8 +26601,8 @@
       "updated_at": "2026-08-05",
       "cp_index": {
         "score": 43.13,
-        "rank": 3907,
-        "percentile": 32.78,
+        "rank": 3906,
+        "percentile": 32.8,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -27456,8 +26700,8 @@
       "updated_at": "2026-10-19",
       "cp_index": {
         "score": 43.57,
-        "rank": 3670,
-        "percentile": 36.86,
+        "rank": 3669,
+        "percentile": 36.88,
         "confidence": 0.25,
         "factors": {
           "recognition": null,
@@ -27557,8 +26801,8 @@
       "updated_at": "2026-09-05",
       "cp_index": {
         "score": 47.28,
-        "rank": 2449,
-        "percentile": 57.87,
+        "rank": 2448,
+        "percentile": 57.89,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -27624,8 +26868,8 @@
       "updated_at": "2026-10-17",
       "cp_index": {
         "score": 44.26,
-        "rank": 3316,
-        "percentile": 42.95,
+        "rank": 3315,
+        "percentile": 42.97,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -27819,8 +27063,8 @@
       "updated_at": "2026-10-06",
       "cp_index": {
         "score": 47.69,
-        "rank": 2353,
-        "percentile": 59.53,
+        "rank": 2352,
+        "percentile": 59.54,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -27885,8 +27129,8 @@
       "updated_at": "2026-09-07",
       "cp_index": {
         "score": 43.49,
-        "rank": 3759,
-        "percentile": 35.33,
+        "rank": 3758,
+        "percentile": 35.35,
         "confidence": 0.8,
         "factors": {
           "recognition": 58,
@@ -27918,8 +27162,8 @@
       "updated_at": "2026-11-12",
       "cp_index": {
         "score": 43.27,
-        "rank": 3820,
-        "percentile": 34.28,
+        "rank": 3819,
+        "percentile": 34.3,
         "confidence": 0.25,
         "factors": {
           "recognition": null,
@@ -28189,8 +27433,8 @@
       "updated_at": "2026-09-28",
       "cp_index": {
         "score": 47.05,
-        "rank": 2497,
-        "percentile": 57.05,
+        "rank": 2496,
+        "percentile": 57.06,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -28255,8 +27499,8 @@
       "updated_at": "2026-11-22",
       "cp_index": {
         "score": 44.26,
-        "rank": 3316,
-        "percentile": 42.95,
+        "rank": 3315,
+        "percentile": 42.97,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -28555,8 +27799,8 @@
       "updated_at": "2026-09-28",
       "cp_index": {
         "score": 43.88,
-        "rank": 3545,
-        "percentile": 39.01,
+        "rank": 3544,
+        "percentile": 39.03,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -29070,8 +28314,8 @@
       "updated_at": "2026-10-26",
       "cp_index": {
         "score": 43.84,
-        "rank": 3550,
-        "percentile": 38.93,
+        "rank": 3549,
+        "percentile": 38.94,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -29103,8 +28347,8 @@
       "updated_at": "2026-10-13",
       "cp_index": {
         "score": 43.53,
-        "rank": 3753,
-        "percentile": 35.43,
+        "rank": 3752,
+        "percentile": 35.45,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -29169,8 +28413,8 @@
       "updated_at": "2026-12-07",
       "cp_index": {
         "score": 43.23,
-        "rank": 3872,
-        "percentile": 33.38,
+        "rank": 3871,
+        "percentile": 33.4,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -29633,8 +28877,8 @@
       "updated_at": "2026-11-07",
       "cp_index": {
         "score": 43.88,
-        "rank": 3545,
-        "percentile": 39.01,
+        "rank": 3544,
+        "percentile": 39.03,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -29766,8 +29010,8 @@
       "updated_at": "2026-10-13",
       "cp_index": {
         "score": 43.59,
-        "rank": 3666,
-        "percentile": 36.93,
+        "rank": 3665,
+        "percentile": 36.95,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -29832,8 +29076,8 @@
       "updated_at": "2026-10-13",
       "cp_index": {
         "score": 47.27,
-        "rank": 2452,
-        "percentile": 57.82,
+        "rank": 2451,
+        "percentile": 57.84,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -29932,8 +29176,8 @@
       "updated_at": "2026-11-03",
       "cp_index": {
         "score": 44.26,
-        "rank": 3316,
-        "percentile": 42.95,
+        "rank": 3315,
+        "percentile": 42.97,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -30032,8 +29276,8 @@
       "updated_at": "2026-10-15",
       "cp_index": {
         "score": 43.4,
-        "rank": 3797,
-        "percentile": 34.68,
+        "rank": 3796,
+        "percentile": 34.69,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -30163,8 +29407,8 @@
       "updated_at": "2026-11-22",
       "cp_index": {
         "score": 44.26,
-        "rank": 3316,
-        "percentile": 42.95,
+        "rank": 3315,
+        "percentile": 42.97,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -30230,8 +29474,8 @@
       "updated_at": "2026-11-30",
       "cp_index": {
         "score": 48.03,
-        "rank": 2293,
-        "percentile": 60.56,
+        "rank": 2292,
+        "percentile": 60.57,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -30329,8 +29573,8 @@
       "updated_at": "2026-10-17",
       "cp_index": {
         "score": 43.79,
-        "rank": 3571,
-        "percentile": 38.56,
+        "rank": 3570,
+        "percentile": 38.58,
         "confidence": 0.25,
         "factors": {
           "recognition": null,
@@ -30393,8 +29637,8 @@
       "updated_at": "2026-10-26",
       "cp_index": {
         "score": 47.69,
-        "rank": 2353,
-        "percentile": 59.53,
+        "rank": 2352,
+        "percentile": 59.54,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -30426,8 +29670,8 @@
       "updated_at": "2026-11-20",
       "cp_index": {
         "score": 43.63,
-        "rank": 3647,
-        "percentile": 37.26,
+        "rank": 3646,
+        "percentile": 37.27,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -30524,8 +29768,8 @@
       "updated_at": "2026-10-16",
       "cp_index": {
         "score": 43.57,
-        "rank": 3670,
-        "percentile": 36.86,
+        "rank": 3669,
+        "percentile": 36.88,
         "confidence": 0.25,
         "factors": {
           "recognition": null,
@@ -30557,8 +29801,8 @@
       "updated_at": "2026-11-22",
       "cp_index": {
         "score": 44.26,
-        "rank": 3316,
-        "percentile": 42.95,
+        "rank": 3315,
+        "percentile": 42.97,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -31123,8 +30367,8 @@
       "updated_at": "2026-11-19",
       "cp_index": {
         "score": 47.11,
-        "rank": 2489,
-        "percentile": 57.18,
+        "rank": 2488,
+        "percentile": 57.2,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -31190,8 +30434,8 @@
       "updated_at": "2026-10-15",
       "cp_index": {
         "score": 47.79,
-        "rank": 2333,
-        "percentile": 59.87,
+        "rank": 2332,
+        "percentile": 59.89,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -31224,8 +30468,8 @@
       "updated_at": "2026-12-07",
       "cp_index": {
         "score": 43.5,
-        "rank": 3758,
-        "percentile": 35.35,
+        "rank": 3757,
+        "percentile": 35.36,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -31257,8 +30501,8 @@
       "updated_at": "2026-11-09",
       "cp_index": {
         "score": 44.26,
-        "rank": 3316,
-        "percentile": 42.95,
+        "rank": 3315,
+        "percentile": 42.97,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -31288,8 +30532,8 @@
       "updated_at": "2026-11-09",
       "cp_index": {
         "score": 44.26,
-        "rank": 3316,
-        "percentile": 42.95,
+        "rank": 3315,
+        "percentile": 42.97,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -31321,8 +30565,8 @@
       "updated_at": "2026-11-09",
       "cp_index": {
         "score": 44.26,
-        "rank": 3316,
-        "percentile": 42.95,
+        "rank": 3315,
+        "percentile": 42.97,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -31388,8 +30632,8 @@
       "updated_at": "2026-10-16",
       "cp_index": {
         "score": 43.57,
-        "rank": 3670,
-        "percentile": 36.86,
+        "rank": 3669,
+        "percentile": 36.88,
         "confidence": 0.25,
         "factors": {
           "recognition": null,
@@ -31453,8 +30697,8 @@
       "updated_at": "2026-11-09",
       "cp_index": {
         "score": 44.26,
-        "rank": 3316,
-        "percentile": 42.95,
+        "rank": 3315,
+        "percentile": 42.97,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -31758,8 +31002,8 @@
       "updated_at": "2026-10-27",
       "cp_index": {
         "score": 43.65,
-        "rank": 3641,
-        "percentile": 37.36,
+        "rank": 3640,
+        "percentile": 37.38,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -31823,7 +31067,7 @@
       "is_extended": false,
       "updated_at": "2026-12-07",
       "cp_index": {
-        "score": 84.09,
+        "score": 84.1,
         "rank": 155,
         "percentile": 97.35,
         "confidence": 1,
@@ -31831,7 +31075,7 @@
           "recognition": 82,
           "selectivity": 81.51,
           "longevity": 90.68,
-          "community": 82.06,
+          "community": 82.13,
           "openness": 85
         },
         "algorithm": "1.2",
@@ -32019,8 +31263,8 @@
       "updated_at": "2026-11-03",
       "cp_index": {
         "score": 48.11,
-        "rank": 2278,
-        "percentile": 60.82,
+        "rank": 2277,
+        "percentile": 60.83,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -32180,8 +31424,8 @@
       "updated_at": "2026-10-15",
       "cp_index": {
         "score": 49.14,
-        "rank": 2025,
-        "percentile": 65.17,
+        "rank": 2026,
+        "percentile": 65.15,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -32246,8 +31490,8 @@
       "updated_at": "2026-11-16",
       "cp_index": {
         "score": 43.23,
-        "rank": 3872,
-        "percentile": 33.38,
+        "rank": 3871,
+        "percentile": 33.4,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -32346,8 +31590,8 @@
       "updated_at": "2026-11-19",
       "cp_index": {
         "score": 43.79,
-        "rank": 3571,
-        "percentile": 38.56,
+        "rank": 3570,
+        "percentile": 38.58,
         "confidence": 0.25,
         "factors": {
           "recognition": null,
@@ -32379,8 +31623,8 @@
       "updated_at": "2026-11-25",
       "cp_index": {
         "score": 43.27,
-        "rank": 3820,
-        "percentile": 34.28,
+        "rank": 3819,
+        "percentile": 34.3,
         "confidence": 0.25,
         "factors": {
           "recognition": null,
@@ -32444,8 +31688,8 @@
       "updated_at": "2026-11-27",
       "cp_index": {
         "score": 43.57,
-        "rank": 3670,
-        "percentile": 36.86,
+        "rank": 3669,
+        "percentile": 36.88,
         "confidence": 0.25,
         "factors": {
           "recognition": null,
@@ -32477,8 +31721,8 @@
       "updated_at": "2026-11-03",
       "cp_index": {
         "score": 43.79,
-        "rank": 3571,
-        "percentile": 38.56,
+        "rank": 3570,
+        "percentile": 38.58,
         "confidence": 0.25,
         "factors": {
           "recognition": null,
@@ -32544,8 +31788,8 @@
       "updated_at": "2026-12-07",
       "cp_index": {
         "score": 43.27,
-        "rank": 3820,
-        "percentile": 34.28,
+        "rank": 3819,
+        "percentile": 34.3,
         "confidence": 0.25,
         "factors": {
           "recognition": null,
@@ -32578,8 +31822,8 @@
       "updated_at": "2026-11-21",
       "cp_index": {
         "score": 43.57,
-        "rank": 3670,
-        "percentile": 36.86,
+        "rank": 3669,
+        "percentile": 36.88,
         "confidence": 0.25,
         "factors": {
           "recognition": null,
@@ -32612,8 +31856,8 @@
       "updated_at": "2026-10-28",
       "cp_index": {
         "score": 43.57,
-        "rank": 3670,
-        "percentile": 36.86,
+        "rank": 3669,
+        "percentile": 36.88,
         "confidence": 0.25,
         "factors": {
           "recognition": null,
@@ -32680,8 +31924,8 @@
       "updated_at": "2026-11-30",
       "cp_index": {
         "score": 43.27,
-        "rank": 3820,
-        "percentile": 34.28,
+        "rank": 3819,
+        "percentile": 34.3,
         "confidence": 0.25,
         "factors": {
           "recognition": null,
@@ -32714,8 +31958,8 @@
       "updated_at": "2026-12-07",
       "cp_index": {
         "score": 47.72,
-        "rank": 2345,
-        "percentile": 59.66,
+        "rank": 2344,
+        "percentile": 59.68,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -32747,8 +31991,8 @@
       "updated_at": "2026-10-16",
       "cp_index": {
         "score": 43.96,
-        "rank": 3429,
-        "percentile": 41.01,
+        "rank": 3428,
+        "percentile": 41.03,
         "confidence": 0.25,
         "factors": {
           "recognition": null,
@@ -32794,6 +32038,103 @@
       "detail_page": "https://www.myhuiban.com/conference/4395"
     },
     {
+      "id": 5982,
+      "short_name": "ICAST'",
+      "full_name": "International Conference on Advanced Science and Technology",
+      "submission_date": "2027-09-04",
+      "notification_date": null,
+      "conference_date": "2027-09-17",
+      "location": "New York City, New York, USA",
+      "ccf_rank": "",
+      "core_rank": "",
+      "qualis_rank": "",
+      "fields": [],
+      "is_extended": false,
+      "updated_at": "2026-11-07",
+      "cp_index": {
+        "score": 45.29,
+        "rank": 2978,
+        "percentile": 48.77,
+        "confidence": 0.45,
+        "factors": {
+          "recognition": null,
+          "selectivity": null,
+          "longevity": 56,
+          "community": 13.45,
+          "openness": 35
+        },
+        "algorithm": "1.2",
+        "method": "https://www.myhuiban.com/ranking"
+      },
+      "detail_page": "https://www.myhuiban.com/conference/5982"
+    },
+    {
+      "id": 5992,
+      "short_name": "ICCGAG",
+      "full_name": "International Conference on Computer Graphics, Animation, and Games",
+      "submission_date": "2027-09-04",
+      "notification_date": null,
+      "conference_date": "2027-09-17",
+      "location": "New York City, New York, USA",
+      "ccf_rank": "",
+      "core_rank": "",
+      "qualis_rank": "",
+      "fields": [
+        "graphics"
+      ],
+      "is_extended": false,
+      "updated_at": "2026-11-19",
+      "cp_index": {
+        "score": 44.47,
+        "rank": 3249,
+        "percentile": 44.11,
+        "confidence": 0.45,
+        "factors": {
+          "recognition": null,
+          "selectivity": null,
+          "longevity": 56,
+          "community": 5.2,
+          "openness": 35
+        },
+        "algorithm": "1.2",
+        "method": "https://www.myhuiban.com/ranking"
+      },
+      "detail_page": "https://www.myhuiban.com/conference/5992"
+    },
+    {
+      "id": 5991,
+      "short_name": "ICCMA''",
+      "full_name": "International Conference on Computing and Multimedia Applications",
+      "submission_date": "2027-09-04",
+      "notification_date": null,
+      "conference_date": "2027-09-17",
+      "location": "New York City, New York, USA",
+      "ccf_rank": "",
+      "core_rank": "",
+      "qualis_rank": "",
+      "fields": [
+        "graphics"
+      ],
+      "is_extended": false,
+      "updated_at": "2026-11-19",
+      "cp_index": {
+        "score": 44.77,
+        "rank": 3124,
+        "percentile": 46.26,
+        "confidence": 0.45,
+        "factors": {
+          "recognition": null,
+          "selectivity": null,
+          "longevity": 56,
+          "community": 8.25,
+          "openness": 35
+        },
+        "algorithm": "1.2",
+        "method": "https://www.myhuiban.com/ranking"
+      },
+      "detail_page": "https://www.myhuiban.com/conference/5991"
+    },
+    {
       "id": 4164,
       "short_name": "ICCTSN",
       "full_name": "International Conference on Communication Technology for Social Networks",
@@ -32812,8 +32153,8 @@
       "updated_at": "2026-10-02",
       "cp_index": {
         "score": 47.99,
-        "rank": 2307,
-        "percentile": 60.32,
+        "rank": 2306,
+        "percentile": 60.33,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -32845,8 +32186,8 @@
       "updated_at": "2026-11-25",
       "cp_index": {
         "score": 47.99,
-        "rank": 2307,
-        "percentile": 60.32,
+        "rank": 2306,
+        "percentile": 60.33,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -32859,6 +32200,101 @@
         "method": "https://www.myhuiban.com/ranking"
       },
       "detail_page": "https://www.myhuiban.com/conference/4171"
+    },
+    {
+      "id": 4181,
+      "short_name": "ICIME'",
+      "full_name": "International Conference on IT-based Mathematical Education",
+      "submission_date": "2027-09-04",
+      "notification_date": null,
+      "conference_date": "2027-09-17",
+      "location": "New York City, New York, USA",
+      "ccf_rank": "",
+      "core_rank": "",
+      "qualis_rank": "",
+      "fields": [
+        "education"
+      ],
+      "is_extended": false,
+      "updated_at": "2026-10-07",
+      "cp_index": {
+        "score": 48.29,
+        "rank": 2222,
+        "percentile": 61.78,
+        "confidence": 0.45,
+        "factors": {
+          "recognition": null,
+          "selectivity": null,
+          "longevity": 56,
+          "community": 13.45,
+          "openness": 55
+        },
+        "algorithm": "1.2",
+        "method": "https://www.myhuiban.com/ranking"
+      },
+      "detail_page": "https://www.myhuiban.com/conference/4181"
+    },
+    {
+      "id": 4177,
+      "short_name": "ICIRTT",
+      "full_name": "International Conference on Interdisciplinary Research Theory and Technology",
+      "submission_date": "2027-09-04",
+      "notification_date": null,
+      "conference_date": "2027-09-17",
+      "location": "New York City, New York, USA",
+      "ccf_rank": "",
+      "core_rank": "",
+      "qualis_rank": "",
+      "fields": [],
+      "is_extended": false,
+      "updated_at": "2026-10-07",
+      "cp_index": {
+        "score": 45.91,
+        "rank": 2799,
+        "percentile": 51.85,
+        "confidence": 0.45,
+        "factors": {
+          "recognition": null,
+          "selectivity": null,
+          "longevity": 56,
+          "community": 12.08,
+          "openness": 40
+        },
+        "algorithm": "1.2",
+        "method": "https://www.myhuiban.com/ranking"
+      },
+      "detail_page": "https://www.myhuiban.com/conference/4177"
+    },
+    {
+      "id": 4186,
+      "short_name": "ICITCS'",
+      "full_name": "International Conference on Information Technology and Computer Science",
+      "submission_date": "2027-09-04",
+      "notification_date": null,
+      "conference_date": "2027-09-17",
+      "location": "New York City, New York, USA",
+      "ccf_rank": "",
+      "core_rank": "",
+      "qualis_rank": "",
+      "fields": [],
+      "is_extended": false,
+      "updated_at": "2026-10-07",
+      "cp_index": {
+        "score": 48.29,
+        "rank": 2222,
+        "percentile": 61.78,
+        "confidence": 0.45,
+        "factors": {
+          "recognition": null,
+          "selectivity": null,
+          "longevity": 56,
+          "community": 13.45,
+          "openness": 55
+        },
+        "algorithm": "1.2",
+        "method": "https://www.myhuiban.com/ranking"
+      },
+      "detail_page": "https://www.myhuiban.com/conference/4186"
     },
     {
       "id": 4175,
@@ -32878,8 +32314,8 @@
       "updated_at": "2026-10-02",
       "cp_index": {
         "score": 47.99,
-        "rank": 2307,
-        "percentile": 60.32,
+        "rank": 2306,
+        "percentile": 60.33,
         "confidence": 0.45,
         "factors": {
           "recognition": null,
@@ -32923,6 +32359,203 @@
         "method": "https://www.myhuiban.com/ranking"
       },
       "detail_page": "https://www.myhuiban.com/conference/1244"
+    },
+    {
+      "id": 689,
+      "short_name": "MEDES",
+      "full_name": "International Conference on Management of Digital EcoSystems",
+      "submission_date": "2027-09-04",
+      "notification_date": "2027-10-20",
+      "conference_date": "2027-11-23",
+      "location": "Gurugram, India",
+      "ccf_rank": "",
+      "core_rank": "C",
+      "qualis_rank": "",
+      "fields": [],
+      "is_extended": false,
+      "updated_at": "2026-12-07",
+      "cp_index": {
+        "score": 57.2,
+        "rank": 750,
+        "percentile": 87.11,
+        "confidence": 0.8,
+        "factors": {
+          "recognition": 58,
+          "selectivity": null,
+          "longevity": 80.67,
+          "community": 25.2,
+          "openness": 55
+        },
+        "algorithm": "1.2",
+        "method": "https://www.myhuiban.com/ranking"
+      },
+      "detail_page": "https://www.myhuiban.com/conference/689"
+    },
+    {
+      "id": 2620,
+      "short_name": "DSIT",
+      "full_name": "International Conference on Data Science and Information Technology",
+      "submission_date": "2027-09-10",
+      "notification_date": "2027-10-10",
+      "conference_date": "2027-12-10",
+      "location": "Shanghai, China",
+      "ccf_rank": "",
+      "core_rank": "",
+      "qualis_rank": "",
+      "fields": [
+        "data"
+      ],
+      "is_extended": false,
+      "updated_at": "2026-11-30",
+      "cp_index": {
+        "score": 53.61,
+        "rank": 1093,
+        "percentile": 81.21,
+        "confidence": 0.45,
+        "factors": {
+          "recognition": null,
+          "selectivity": null,
+          "longevity": 64.57,
+          "community": 49.47,
+          "openness": 55
+        },
+        "algorithm": "1.2",
+        "method": "https://www.myhuiban.com/ranking"
+      },
+      "detail_page": "https://www.myhuiban.com/conference/2620"
+    },
+    {
+      "id": 5506,
+      "short_name": "PEESE",
+      "full_name": "International Conference on Power, Electrical and Energy Systems Engineering",
+      "submission_date": "2027-09-10",
+      "notification_date": "2027-10-10",
+      "conference_date": "2027-12-17",
+      "location": "Chengdu, China",
+      "ccf_rank": "",
+      "core_rank": "",
+      "qualis_rank": "",
+      "fields": [
+        "energy"
+      ],
+      "is_extended": false,
+      "updated_at": "2026-11-16",
+      "cp_index": {
+        "score": 43.4,
+        "rank": 3796,
+        "percentile": 34.69,
+        "confidence": 0.45,
+        "factors": {
+          "recognition": null,
+          "selectivity": null,
+          "longevity": 29.58,
+          "community": 17.29,
+          "openness": 55
+        },
+        "algorithm": "1.2",
+        "method": "https://www.myhuiban.com/ranking"
+      },
+      "detail_page": "https://www.myhuiban.com/conference/5506"
+    },
+    {
+      "id": 6014,
+      "short_name": "PREI",
+      "full_name": "International Conference on Pattern Recognition and Embodied Intelligence",
+      "submission_date": "2027-09-15",
+      "notification_date": "2027-10-15",
+      "conference_date": "2027-12-10",
+      "location": "Haikou, China",
+      "ccf_rank": "",
+      "core_rank": "",
+      "qualis_rank": "",
+      "fields": [
+        "vision"
+      ],
+      "is_extended": false,
+      "updated_at": "2026-12-02",
+      "cp_index": {
+        "score": 37.31,
+        "rank": 5680,
+        "percentile": 2.27,
+        "confidence": 0.45,
+        "factors": {
+          "recognition": null,
+          "selectivity": null,
+          "longevity": 18.67,
+          "community": 8.25,
+          "openness": 35
+        },
+        "algorithm": "1.2",
+        "method": "https://www.myhuiban.com/ranking"
+      },
+      "detail_page": "https://www.myhuiban.com/conference/6014"
+    },
+    {
+      "id": 4752,
+      "short_name": "ARAEML",
+      "full_name": "International Conference on Advanced Robotics, Automation Engineering and Machine Learning",
+      "submission_date": "2027-09-30",
+      "notification_date": "2027-10-30",
+      "conference_date": "2027-11-26",
+      "location": "Tokyo, Japan",
+      "ccf_rank": "",
+      "core_rank": "",
+      "qualis_rank": "",
+      "fields": [
+        "ai",
+        "robotics"
+      ],
+      "is_extended": false,
+      "updated_at": "2026-11-22",
+      "cp_index": {
+        "score": 48,
+        "rank": 2299,
+        "percentile": 60.45,
+        "confidence": 0.45,
+        "factors": {
+          "recognition": null,
+          "selectivity": null,
+          "longevity": 43.34,
+          "community": 35.84,
+          "openness": 55
+        },
+        "algorithm": "1.2",
+        "method": "https://www.myhuiban.com/ranking"
+      },
+      "detail_page": "https://www.myhuiban.com/conference/4752"
+    },
+    {
+      "id": 3540,
+      "short_name": "PMSN",
+      "full_name": "Material Science and Nanotechnology Conference",
+      "submission_date": "2028-07-09",
+      "notification_date": null,
+      "conference_date": "2028-09-18",
+      "location": "Istanbul, Turkey",
+      "ccf_rank": "",
+      "core_rank": "",
+      "qualis_rank": "",
+      "fields": [
+        "materials"
+      ],
+      "is_extended": false,
+      "updated_at": "2026-09-05",
+      "cp_index": {
+        "score": 44.26,
+        "rank": 3315,
+        "percentile": 42.97,
+        "confidence": 0.45,
+        "factors": {
+          "recognition": null,
+          "selectivity": null,
+          "longevity": 37.33,
+          "community": 10.41,
+          "openness": 55
+        },
+        "algorithm": "1.2",
+        "method": "https://www.myhuiban.com/ranking"
+      },
+      "detail_page": "https://www.myhuiban.com/conference/3540"
     }
   ]
 }
