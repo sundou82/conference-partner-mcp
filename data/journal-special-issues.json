@@ -2,10 +2,27 @@
   "title": "Journals with an open special-issue call",
   "note": "Journals currently carrying a special-issue call for papers.",
   "source": "https://www.myhuiban.com/api/journals/rankings/cfp",
-  "generated_at": "2026-12-20T11:05:16+00:00",
+  "generated_at": "2026-12-23T12:38:03+00:00",
   "count": 63,
   "attribution": "Conference Partner (myhuiban.com). CCF / CORE / QUALIS values are reproduced as published; cite those bodies for them. cp_index is computed by Conference Partner - cite https://www.myhuiban.com/ranking and the algorithm version on the row, and keep the score with its rank or confidence.",
   "journals": [
+    {
+      "id": 666,
+      "short_name": "",
+      "full_name": "Journal of Logical and Algebraic Methods in Programming",
+      "impact_factor": "1.0",
+      "publisher": "Elsevier",
+      "issn": "2352-2208",
+      "ccf_rank": "C",
+      "fields": [],
+      "detail_page": "https://www.myhuiban.com/journal/666",
+      "special_issue": {
+        "title": "Components Operationally: Reversibility and System Engineering",
+        "submission_date": "2027-01-31",
+        "id": 6411,
+        "detail_page": "https://www.myhuiban.com/journal/666#issue-6411"
+      }
+    },
     {
       "id": 1247,
       "short_name": "",
@@ -23,23 +40,6 @@
         "submission_date": "2027-08-13",
         "id": 6524,
         "detail_page": "https://www.myhuiban.com/journal/1247#issue-6524"
-      }
-    },
-    {
-      "id": 666,
-      "short_name": "",
-      "full_name": "Journal of Logical and Algebraic Methods in Programming",
-      "impact_factor": "1.0",
-      "publisher": "Elsevier",
-      "issn": "2352-2208",
-      "ccf_rank": "C",
-      "fields": [],
-      "detail_page": "https://www.myhuiban.com/journal/666",
-      "special_issue": {
-        "title": "Components Operationally: Reversibility and System Engineering",
-        "submission_date": "2027-01-31",
-        "id": 6411,
-        "detail_page": "https://www.myhuiban.com/journal/666#issue-6411"
       }
     },
     {

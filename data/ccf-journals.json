@@ -2,7 +2,7 @@
   "title": "CCF-ranked journals",
   "note": "Journals in the CCF catalogue, with impact factor, publisher and ISSN.",
   "source": "https://www.myhuiban.com/api/journals",
-  "generated_at": "2026-12-07T17:28:53+00:00",
+  "generated_at": "2026-12-23T12:38:03+00:00",
   "count": 291,
   "attribution": "Conference Partner (myhuiban.com). CCF / CORE / QUALIS values are reproduced as published; cite those bodies for them. cp_index is computed by Conference Partner - cite https://www.myhuiban.com/ranking and the algorithm version on the row, and keep the score with its rank or confidence.",
   "journals": [
@@ -578,20 +578,6 @@
       ],
       "updated_at": "2013-10-05",
       "detail_page": "https://www.myhuiban.com/journal/241"
-    },
-    {
-      "id": 215,
-      "short_name": "",
-      "full_name": "IEEE Transactions on Cybernetics",
-      "impact_factor": "10.5",
-      "publisher": "IEEE",
-      "issn": "2168-2267",
-      "ccf_rank": "B",
-      "fields": [
-        "robotics"
-      ],
-      "updated_at": "2025-08-02",
-      "detail_page": "https://www.myhuiban.com/journal/215"
     },
     {
       "id": 197,
@@ -1717,6 +1703,20 @@
       ],
       "updated_at": "2025-08-03",
       "detail_page": "https://www.myhuiban.com/journal/149"
+    },
+    {
+      "id": 215,
+      "short_name": "TCYB",
+      "full_name": "IEEE Transactions on Cybernetics",
+      "impact_factor": "10.5",
+      "publisher": "IEEE",
+      "issn": "2168-2267",
+      "ccf_rank": "B",
+      "fields": [
+        "robotics"
+      ],
+      "updated_at": "2026-12-23",
+      "detail_page": "https://www.myhuiban.com/journal/215"
     },
     {
       "id": 13,
