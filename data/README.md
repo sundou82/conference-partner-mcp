@@ -1,6 +1,6 @@
 # Data snapshot
 
-Generated **2026-12-24T12:45:10+00:00** from the [Conference Partner API](https://www.myhuiban.com/developers). Refreshed daily by [CI](../.github/workflows/snapshot.yml).
+Generated **2026-12-25T12:33:27+00:00** from the [Conference Partner API](https://www.myhuiban.com/developers). Refreshed daily by [CI](../.github/workflows/snapshot.yml).
 
 Every file here comes from the API's **anonymous tier** — the same rows anyone can fetch without credentials. Per-venue detail (CFP full text, acceptance-rate history, edition history, ratings, the organiser's own website URL) is not included; it needs a free credential and lives behind the API. See [../docs/data.md](../docs/data.md).
 
@@ -29,11 +29,10 @@ curl "https://www.myhuiban.com/api/conferences?field=ai&submission_date_start=$(
 
 Or mirror it incrementally with `updated_since` — see [../docs/rest-api.md](../docs/rest-api.md#incremental-sync).
 
-## Deadlines in the next 90 days (659)
+## Deadlines in the next 90 days (676)
 
 | Deadline | Conference | CCF | CORE | QUALIS | Held | Location |
 |---|---|---|---|---|---|---|
-| 2026-12-24 | [ICGEE](https://www.myhuiban.com/conference/4453) | - | - | - | 2027-03-25 | Jeju Island, South Korea |
 | 2026-12-25 *(extended)* | [AIACT](https://www.myhuiban.com/conference/2601) | - | - | - | 2027-02-26 | Nanjing, China |
 | 2026-12-25 *(extended)* | [AICI](https://www.myhuiban.com/conference/6004) | - | - | - | 2027-01-08 | Haikou, China |
 | 2026-12-25 | [ICAIE'](https://www.myhuiban.com/conference/4180) | - | - | - | 2027-05-28 | Bangkok, Thailand |
@@ -65,6 +64,7 @@ Or mirror it incrementally with `updated_since` — see [../docs/rest-api.md](..
 | 2026-12-26 *(extended)* | [MLIOB](https://www.myhuiban.com/conference/3887) | - | - | - | 2027-01-23 | Zurich, Switzerland |
 | 2026-12-26 | [MoWiN](https://www.myhuiban.com/conference/3207) | - | - | - | 2027-03-27 | Sydney, Australia |
 | 2026-12-26 | [NIAI](https://www.myhuiban.com/conference/3913) | - | - | - | 2027-03-27 | Sydney, Australia |
+| 2026-12-26 *(extended)* | [NLDML](https://www.myhuiban.com/conference/4255) | - | - | - | 2027-03-30 | Online |
 | 2026-12-26 | [NLPI](https://www.myhuiban.com/conference/3812) | - | - | - | 2027-03-20 | Vienna, Austria |
 | 2026-12-26 | [NeCoM](https://www.myhuiban.com/conference/2806) | - | - | - | 2027-03-20 | Vienna, Austria |
 | 2026-12-26 *(extended)* | [SAIM](https://www.myhuiban.com/conference/3985) | - | - | - | 2027-02-27 | Vancouver, British Columbia, Canada |
@@ -135,6 +135,7 @@ Or mirror it incrementally with `updated_since` — see [../docs/rest-api.md](..
 | 2027-01-09 | [ICISS'''](https://www.myhuiban.com/conference/5830) | - | - | - | 2027-04-01 | Tirunelveli, India |
 | 2027-01-09 | [IPDL](https://www.myhuiban.com/conference/4995) | - | - | - | 2027-04-23 | Xi an, China |
 | 2027-01-09 | [SIP''](https://www.myhuiban.com/conference/3827) | - | - | - | 2027-04-24 | Copenhagen, Denmark |
+| 2027-01-09 | [SOFTFM](https://www.myhuiban.com/conference/4435) | - | - | - | 2027-04-24 | Copenhagen, Denmark |
 | 2027-01-09 | [WiMNET](https://www.myhuiban.com/conference/2450) | - | - | - | 2027-04-24 | Copenhagen, Denmark |
 | 2027-01-10 *(extended)* | [AAME](https://www.myhuiban.com/conference/2483) | - | - | - | 2027-03-26 | Ningbo, China |
 | 2027-01-10 | [APDSP](https://www.myhuiban.com/conference/5161) | - | - | - | 2027-05-28 | Xining, China |
@@ -546,6 +547,7 @@ Or mirror it incrementally with `updated_since` — see [../docs/rest-api.md](..
 | 2027-02-28 | [SCECS](https://www.myhuiban.com/conference/5006) | - | - | - | 2027-05-14 | Nanjing, China |
 | 2027-03-01 | [ACII](https://www.myhuiban.com/conference/769) | - | B | B1 | 2027-09-01 | Dublin, Ireland |
 | 2027-03-01 | [ACISP](https://www.myhuiban.com/conference/366) | C | B | - | 2027-07-07 | Melbourne, Australia |
+| 2027-03-01 *(extended)* | [BDEE](https://www.myhuiban.com/conference/3983) | - | - | - | 2027-04-16 | Zhengzhou, China |
 | 2027-03-01 | [CASE](https://www.myhuiban.com/conference/3072) | - | - | - | 2027-08-23 | Linz, Austria |
 | 2027-03-01 | [CNSSE](https://www.myhuiban.com/conference/4006) | - | - | - | 2027-05-14 | Zhengzhou, China |
 | 2027-03-01 | [CoG](https://www.myhuiban.com/conference/5310) | - | C | - | 2027-08-02 | Fukushima, Japan |
@@ -692,6 +694,21 @@ Or mirror it incrementally with `updated_since` — see [../docs/rest-api.md](..
 | 2027-03-23 | [HOT CHIPS](https://www.myhuiban.com/conference/331) | B | C | - | 2027-08-22 | Stanford, California, USA |
 | 2027-03-23 | [ICCSA](https://www.myhuiban.com/conference/1179) | - | C | B1 | 2027-06-22 | Bali, Indonesia |
 | 2027-03-23 | [SECRYPT](https://www.myhuiban.com/conference/1861) | - | C | - | 2027-07-20 | Rome, Italy |
+| 2027-03-25 | [ABH](https://www.myhuiban.com/conference/5631) | - | - | - | 2027-07-22 | Rome, Italy |
+| 2027-03-25 | [CACML](https://www.myhuiban.com/conference/4272) | - | - | - | 2027-05-28 | Shanghai, China |
+| 2027-03-25 | [CCET](https://www.myhuiban.com/conference/3164) | - | - | - | 2027-08-13 | Beijing, China |
+| 2027-03-25 | [DATA](https://www.myhuiban.com/conference/1624) | - | C | - | 2027-07-19 | Rome, Italy |
+| 2027-03-25 | [DeLTA](https://www.myhuiban.com/conference/3713) | - | - | - | 2027-07-19 | Rome, Italy |
+| 2027-03-25 | [ICCIR](https://www.myhuiban.com/conference/4134) | - | - | - | 2027-06-25 | Harbin, China |
+| 2027-03-25 *(extended)* | [ICMERR](https://www.myhuiban.com/conference/4945) | - | - | - | 2027-05-10 | Paris, France |
+| 2027-03-25 | [ICSBT](https://www.myhuiban.com/conference/5879) | - | - | - | 2027-07-22 | Rome, Italy |
+| 2027-03-25 | [ICSOFT](https://www.myhuiban.com/conference/1626) | - | C | B4 | 2027-07-19 | Rome, Italy |
+| 2027-03-25 | [ICoMS](https://www.myhuiban.com/conference/5519) | - | - | - | 2027-09-15 | Istanbul, Turkiye |
+| 2027-03-25 | [IEEE ICCS](https://www.myhuiban.com/conference/4076) | - | - | - | 2027-07-30 | Qingdao, China |
+| 2027-03-25 | [MMIE](https://www.myhuiban.com/conference/5487) | - | - | - | 2027-08-12 | Kyoto, Japan |
+| 2027-03-25 | [QUANTICS](https://www.myhuiban.com/conference/5877) | - | - | - | 2027-07-21 | Rome, Italy |
+| 2027-03-25 | [SC](https://www.myhuiban.com/conference/354) | A | A | A1 | 2027-11-14 | Denver, Colorado, USA |
+| 2027-03-25 | [SIMULTECH](https://www.myhuiban.com/conference/1625) | - | C | - | 2027-07-21 | Rome, Italy |
 
 ---
 
