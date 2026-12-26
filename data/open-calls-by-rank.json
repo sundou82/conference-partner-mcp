@@ -2,8 +2,8 @@
   "title": "Ranked conferences with a call open now",
   "note": "The subset of the catalogues you can still submit to today — CCF, CORE and QUALIS lists merged.",
   "source": "https://www.myhuiban.com/api/conferences/rankings/ccf",
-  "generated_at": "2026-12-25T12:33:27+00:00",
-  "count": 228,
+  "generated_at": "2026-12-26T11:54:01+00:00",
+  "count": 225,
   "attribution": "Conference Partner (myhuiban.com). CCF / CORE / QUALIS values are reproduced as published; cite those bodies for them. cp_index is computed by Conference Partner - cite https://www.myhuiban.com/ranking and the algorithm version on the row, and keep the score with its rank or confidence.",
   "conferences": [
     {
@@ -24,8 +24,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 57.74,
-        "rank": 727,
-        "percentile": 87.56,
+        "rank": 730,
+        "percentile": 87.51,
         "confidence": 0.8,
         "factors": {
           "recognition": 58,
@@ -55,8 +55,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 56.66,
-        "rank": 803,
-        "percentile": 86.25,
+        "rank": 806,
+        "percentile": 86.21,
         "confidence": 0.8,
         "factors": {
           "recognition": 58,
@@ -69,39 +69,6 @@
         "method": "https://www.myhuiban.com/ranking"
       },
       "detail_page": "https://www.myhuiban.com/conference/4058"
-    },
-    {
-      "id": 707,
-      "short_name": "MMEDIA",
-      "full_name": "International Conferences on Advances in Multimedia",
-      "submission_date": "2026-12-28",
-      "notification_date": "2027-02-24",
-      "conference_date": "2027-04-18",
-      "location": "Lisbon, Portugal",
-      "years": 19,
-      "ccf_rank": "",
-      "core_rank": "",
-      "qualis_rank": "B4",
-      "fields": [
-        "graphics"
-      ],
-      "is_extended": false,
-      "cp_index": {
-        "score": 55.16,
-        "rank": 927,
-        "percentile": 84.13,
-        "confidence": 0.8,
-        "factors": {
-          "recognition": 54,
-          "selectivity": null,
-          "longevity": 80.67,
-          "community": 18.76,
-          "openness": 55
-        },
-        "algorithm": "1.2",
-        "method": "https://www.myhuiban.com/ranking"
-      },
-      "detail_page": "https://www.myhuiban.com/conference/707"
     },
     {
       "id": 278,
@@ -120,7 +87,7 @@
       ],
       "is_extended": false,
       "cp_index": {
-        "score": 80.62,
+        "score": 80.63,
         "rank": 204,
         "percentile": 96.52,
         "confidence": 0.8,
@@ -128,7 +95,7 @@
           "recognition": 100,
           "selectivity": null,
           "longevity": 90.68,
-          "community": 92.36,
+          "community": 92.41,
           "openness": 55
         },
         "algorithm": "1.2",
@@ -170,6 +137,140 @@
       "detail_page": "https://www.myhuiban.com/conference/411"
     },
     {
+      "id": 2911,
+      "short_name": "CLOSER",
+      "full_name": "International Conference on Cloud Computing and Services Science",
+      "submission_date": "2027-01-04",
+      "notification_date": "2027-02-15",
+      "conference_date": "2027-04-17",
+      "location": "Rome, Italy",
+      "years": 17,
+      "ccf_rank": "",
+      "core_rank": "C",
+      "qualis_rank": "",
+      "fields": [
+        "systems"
+      ],
+      "is_extended": false,
+      "cp_index": {
+        "score": 58.76,
+        "rank": 682,
+        "percentile": 88.33,
+        "confidence": 0.8,
+        "factors": {
+          "recognition": 58,
+          "selectivity": null,
+          "longevity": 77.83,
+          "community": 23.97,
+          "openness": 70
+        },
+        "algorithm": "1.2",
+        "method": "https://www.myhuiban.com/ranking"
+      },
+      "detail_page": "https://www.myhuiban.com/conference/2911"
+    },
+    {
+      "id": 5600,
+      "short_name": "CSEDU",
+      "full_name": "International Conference on Computer Supported Education",
+      "submission_date": "2027-01-04",
+      "notification_date": "2027-02-15",
+      "conference_date": "2027-04-16",
+      "location": "Rome, Italy",
+      "years": 19,
+      "ccf_rank": "",
+      "core_rank": "B",
+      "qualis_rank": "",
+      "fields": [
+        "hci",
+        "education"
+      ],
+      "is_extended": true,
+      "cp_index": {
+        "score": 61.76,
+        "rank": 573,
+        "percentile": 90.2,
+        "confidence": 0.8,
+        "factors": {
+          "recognition": 72,
+          "selectivity": null,
+          "longevity": 80.67,
+          "community": 29.24,
+          "openness": 50
+        },
+        "algorithm": "1.2",
+        "method": "https://www.myhuiban.com/ranking"
+      },
+      "detail_page": "https://www.myhuiban.com/conference/5600"
+    },
+    {
+      "id": 254,
+      "short_name": "ENASE",
+      "full_name": "International Conference on Evaluation of Novel Approaches to Software Engineering",
+      "submission_date": "2027-01-04",
+      "notification_date": "2027-02-15",
+      "conference_date": "2027-04-20",
+      "location": "Rome, Italy",
+      "years": 22,
+      "ccf_rank": "",
+      "core_rank": "B",
+      "qualis_rank": "B4",
+      "fields": [
+        "se"
+      ],
+      "is_extended": true,
+      "cp_index": {
+        "score": 66.39,
+        "rank": 427,
+        "percentile": 92.7,
+        "confidence": 0.8,
+        "factors": {
+          "recognition": 72,
+          "selectivity": null,
+          "longevity": 84.43,
+          "community": 38.04,
+          "openness": 70
+        },
+        "algorithm": "1.2",
+        "method": "https://www.myhuiban.com/ranking"
+      },
+      "detail_page": "https://www.myhuiban.com/conference/254"
+    },
+    {
+      "id": 1796,
+      "short_name": "ICT4AWE",
+      "full_name": "International Conference on Information and Communication Technologies for Ageing Well and e-Health",
+      "submission_date": "2027-01-04",
+      "notification_date": "2027-02-15",
+      "conference_date": "2027-04-19",
+      "location": "Rome, Italy",
+      "years": 13,
+      "ccf_rank": "",
+      "core_rank": "C",
+      "qualis_rank": "",
+      "fields": [
+        "network",
+        "bio"
+      ],
+      "is_extended": true,
+      "cp_index": {
+        "score": 58.1,
+        "rank": 717,
+        "percentile": 87.73,
+        "confidence": 0.8,
+        "factors": {
+          "recognition": 58,
+          "selectivity": null,
+          "longevity": 71.07,
+          "community": 30.92,
+          "openness": 70
+        },
+        "algorithm": "1.2",
+        "method": "https://www.myhuiban.com/ranking"
+      },
+      "detail_page": "https://www.myhuiban.com/conference/1796"
+    },
+    {
       "id": 405,
       "short_name": "IJCAI",
       "full_name": "International Joint Conference on Artificial Intelligence",
@@ -201,6 +302,105 @@
         "method": "https://www.myhuiban.com/ranking"
       },
       "detail_page": "https://www.myhuiban.com/conference/405"
+    },
+    {
+      "id": 5612,
+      "short_name": "IoTBDS",
+      "full_name": "International Conference on Internet of Things, Big Data and Security",
+      "submission_date": "2027-01-04",
+      "notification_date": "2027-02-15",
+      "conference_date": "2027-04-18",
+      "location": "Rome, Italy",
+      "years": 12,
+      "ccf_rank": "",
+      "core_rank": "C",
+      "qualis_rank": "",
+      "fields": [
+        "data",
+        "network",
+        "security"
+      ],
+      "is_extended": false,
+      "cp_index": {
+        "score": 54.57,
+        "rank": 979,
+        "percentile": 83.24,
+        "confidence": 0.8,
+        "factors": {
+          "recognition": 58,
+          "selectivity": null,
+          "longevity": 69.07,
+          "community": 29.54,
+          "openness": 50
+        },
+        "algorithm": "1.2",
+        "method": "https://www.myhuiban.com/ranking"
+      },
+      "detail_page": "https://www.myhuiban.com/conference/5612"
+    },
+    {
+      "id": 5601,
+      "short_name": "VEHITS",
+      "full_name": "International Conference on Vehicle Technology and Intelligent Transport Systems",
+      "submission_date": "2027-01-04",
+      "notification_date": "2027-02-15",
+      "conference_date": "2027-04-16",
+      "location": "Rome, Italy",
+      "years": 13,
+      "ccf_rank": "",
+      "core_rank": "C",
+      "qualis_rank": "",
+      "fields": [],
+      "is_extended": true,
+      "cp_index": {
+        "score": 53.47,
+        "rank": 1141,
+        "percentile": 80.47,
+        "confidence": 0.8,
+        "factors": {
+          "recognition": 58,
+          "selectivity": null,
+          "longevity": 71.07,
+          "community": 14.61,
+          "openness": 50
+        },
+        "algorithm": "1.2",
+        "method": "https://www.myhuiban.com/ranking"
+      },
+      "detail_page": "https://www.myhuiban.com/conference/5601"
+    },
+    {
+      "id": 785,
+      "short_name": "WISTP",
+      "full_name": "International Conference on Information Security Theory and Practice",
+      "submission_date": "2027-01-04",
+      "notification_date": "2027-02-09",
+      "conference_date": "2027-03-19",
+      "location": "Djerba, Tunisia",
+      "years": 15,
+      "ccf_rank": "",
+      "core_rank": "C",
+      "qualis_rank": "",
+      "fields": [
+        "security"
+      ],
+      "is_extended": true,
+      "cp_index": {
+        "score": 56.68,
+        "rank": 804,
+        "percentile": 86.24,
+        "confidence": 0.8,
+        "factors": {
+          "recognition": 58,
+          "selectivity": null,
+          "longevity": 74.66,
+          "community": 32.02,
+          "openness": 55
+        },
+        "algorithm": "1.2",
+        "method": "https://www.myhuiban.com/ranking"
+      },
+      "detail_page": "https://www.myhuiban.com/conference/785"
     },
     {
       "id": 918,
@@ -336,39 +536,6 @@
       "detail_page": "https://www.myhuiban.com/conference/177"
     },
     {
-      "id": 237,
-      "short_name": "BIS",
-      "full_name": "International Conference on Business Information Systems",
-      "submission_date": "2027-01-10",
-      "notification_date": "2027-03-05",
-      "conference_date": "2027-06-23",
-      "location": "Poznan, Poland",
-      "years": 27,
-      "ccf_rank": "",
-      "core_rank": "",
-      "qualis_rank": "B2",
-      "fields": [
-        "web"
-      ],
-      "is_extended": false,
-      "cp_index": {
-        "score": 61.2,
-        "rank": 597,
-        "percentile": 89.78,
-        "confidence": 0.8,
-        "factors": {
-          "recognition": 68,
-          "selectivity": null,
-          "longevity": 89.73,
-          "community": 12.08,
-          "openness": 55
-        },
-        "algorithm": "1.2",
-        "method": "https://www.myhuiban.com/ranking"
-      },
-      "detail_page": "https://www.myhuiban.com/conference/237"
-    },
-    {
       "id": 351,
       "short_name": "FCCM",
       "full_name": "International Symposium on Field-Programmable Custom Computing Machines",
@@ -402,39 +569,6 @@
       "detail_page": "https://www.myhuiban.com/conference/351"
     },
     {
-      "id": 1096,
-      "short_name": "IEEE VNC",
-      "full_name": "IEEE Vehicular Networking Conference",
-      "submission_date": "2027-01-10",
-      "notification_date": "2027-03-10",
-      "conference_date": "2027-05-12",
-      "location": "Fukuoka, Japan",
-      "years": 0,
-      "ccf_rank": "",
-      "core_rank": "",
-      "qualis_rank": "B4",
-      "fields": [
-        "network"
-      ],
-      "is_extended": false,
-      "cp_index": {
-        "score": 44.1,
-        "rank": 3423,
-        "percentile": 41.34,
-        "confidence": 0.8,
-        "factors": {
-          "recognition": 54,
-          "selectivity": null,
-          "longevity": 18.67,
-          "community": 32.2,
-          "openness": 55
-        },
-        "algorithm": "1.2",
-        "method": "https://www.myhuiban.com/ranking"
-      },
-      "detail_page": "https://www.myhuiban.com/conference/1096"
-    },
-    {
       "id": 513,
       "short_name": "ITS",
       "full_name": "International Conference on Intelligent Tutoring Systems",
@@ -451,7 +585,7 @@
       "cp_index": {
         "score": 63.46,
         "rank": 516,
-        "percentile": 91.17,
+        "percentile": 91.18,
         "confidence": 0.8,
         "factors": {
           "recognition": 72,
@@ -549,8 +683,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 50.67,
-        "rank": 1701,
-        "percentile": 70.86,
+        "rank": 1705,
+        "percentile": 70.8,
         "confidence": 0.8,
         "factors": {
           "recognition": 58,
@@ -749,7 +883,7 @@
       "cp_index": {
         "score": 89.36,
         "rank": 97,
-        "percentile": 98.35,
+        "percentile": 98.36,
         "confidence": 1,
         "factors": {
           "recognition": 100,
@@ -795,40 +929,6 @@
         "method": "https://www.myhuiban.com/ranking"
       },
       "detail_page": "https://www.myhuiban.com/conference/141"
-    },
-    {
-      "id": 79,
-      "short_name": "DSDE",
-      "full_name": "International Conference on Data Storage and Data Engineering",
-      "submission_date": "2027-01-15",
-      "notification_date": "2027-02-15",
-      "conference_date": "2027-07-09",
-      "location": "Tokyo, Japan",
-      "years": 10,
-      "ccf_rank": "",
-      "core_rank": "",
-      "qualis_rank": "B4",
-      "fields": [
-        "data",
-        "systems"
-      ],
-      "is_extended": false,
-      "cp_index": {
-        "score": 54.18,
-        "rank": 1028,
-        "percentile": 82.4,
-        "confidence": 0.8,
-        "factors": {
-          "recognition": 54,
-          "selectivity": null,
-          "longevity": 64.57,
-          "community": 41.11,
-          "openness": 55
-        },
-        "algorithm": "1.2",
-        "method": "https://www.myhuiban.com/ranking"
-      },
-      "detail_page": "https://www.myhuiban.com/conference/79"
     },
     {
       "id": 1151,
@@ -944,15 +1044,15 @@
       ],
       "is_extended": false,
       "cp_index": {
-        "score": 71.92,
+        "score": 71.93,
         "rank": 321,
-        "percentile": 94.51,
+        "percentile": 94.52,
         "confidence": 0.8,
         "factors": {
           "recognition": 88,
           "selectivity": null,
           "longevity": 83.24,
-          "community": 62.2,
+          "community": 62.33,
           "openness": 55
         },
         "algorithm": "1.2",
@@ -1043,7 +1143,7 @@
       "cp_index": {
         "score": 81.53,
         "rank": 188,
-        "percentile": 96.79,
+        "percentile": 96.8,
         "confidence": 1,
         "factors": {
           "recognition": 78,
@@ -1108,8 +1208,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 47.26,
-        "rank": 2509,
-        "percentile": 57.01,
+        "rank": 2515,
+        "percentile": 56.92,
         "confidence": 0.6,
         "factors": {
           "recognition": 58,
@@ -1173,7 +1273,7 @@
       "cp_index": {
         "score": 88.46,
         "rank": 104,
-        "percentile": 98.23,
+        "percentile": 98.24,
         "confidence": 1,
         "factors": {
           "recognition": 100,
@@ -1202,7 +1302,7 @@
       "fields": [],
       "is_extended": false,
       "cp_index": {
-        "score": 59.65,
+        "score": 59.67,
         "rank": 644,
         "percentile": 88.98,
         "confidence": 0.8,
@@ -1210,7 +1310,7 @@
           "recognition": 100,
           "selectivity": null,
           "longevity": 18.67,
-          "community": 26.69,
+          "community": 26.9,
           "openness": 55
         },
         "algorithm": "1.2",
@@ -1369,7 +1469,7 @@
       "cp_index": {
         "score": 62.09,
         "rank": 565,
-        "percentile": 90.33,
+        "percentile": 90.34,
         "confidence": 0.8,
         "factors": {
           "recognition": 72,
@@ -1399,8 +1499,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 53.04,
-        "rank": 1204,
-        "percentile": 79.38,
+        "rank": 1207,
+        "percentile": 79.34,
         "confidence": 0.8,
         "factors": {
           "recognition": 58,
@@ -1467,7 +1567,7 @@
       "cp_index": {
         "score": 71.62,
         "rank": 328,
-        "percentile": 94.39,
+        "percentile": 94.4,
         "confidence": 0.8,
         "factors": {
           "recognition": 88,
@@ -1528,8 +1628,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 56.49,
-        "rank": 814,
-        "percentile": 86.06,
+        "rank": 817,
+        "percentile": 86.02,
         "confidence": 0.8,
         "factors": {
           "recognition": 58,
@@ -1562,7 +1662,7 @@
       "cp_index": {
         "score": 79.71,
         "rank": 216,
-        "percentile": 96.31,
+        "percentile": 96.32,
         "confidence": 0.8,
         "factors": {
           "recognition": 92,
@@ -1656,8 +1756,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 58.59,
-        "rank": 688,
-        "percentile": 88.22,
+        "rank": 691,
+        "percentile": 88.18,
         "confidence": 0.8,
         "factors": {
           "recognition": 60,
@@ -1721,7 +1821,7 @@
       "cp_index": {
         "score": 59.49,
         "rank": 649,
-        "percentile": 88.89,
+        "percentile": 88.9,
         "confidence": 0.8,
         "factors": {
           "recognition": 66,
@@ -1818,7 +1918,7 @@
       "cp_index": {
         "score": 59.63,
         "rank": 646,
-        "percentile": 88.94,
+        "percentile": 88.95,
         "confidence": 0.8,
         "factors": {
           "recognition": 58,
@@ -1849,7 +1949,7 @@
       "cp_index": {
         "score": 70.33,
         "rank": 345,
-        "percentile": 94.1,
+        "percentile": 94.11,
         "confidence": 1,
         "factors": {
           "recognition": 58,
@@ -1976,8 +2076,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 58.82,
-        "rank": 677,
-        "percentile": 88.41,
+        "rank": 679,
+        "percentile": 88.38,
         "confidence": 0.8,
         "factors": {
           "recognition": 58,
@@ -2009,8 +2109,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 58.03,
-        "rank": 717,
-        "percentile": 87.73,
+        "rank": 720,
+        "percentile": 87.68,
         "confidence": 0.8,
         "factors": {
           "recognition": 58,
@@ -2108,8 +2208,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 53.62,
-        "rank": 1102,
-        "percentile": 81.13,
+        "rank": 1104,
+        "percentile": 81.1,
         "confidence": 0.8,
         "factors": {
           "recognition": 66,
@@ -2122,37 +2222,6 @@
         "method": "https://www.myhuiban.com/ranking"
       },
       "detail_page": "https://www.myhuiban.com/conference/4051"
-    },
-    {
-      "id": 1391,
-      "short_name": "ICEIT",
-      "full_name": "International Conference on Educational and Information Technology",
-      "submission_date": "2027-01-30",
-      "notification_date": "2027-02-20",
-      "conference_date": "2027-03-26",
-      "location": "Chongqing, China",
-      "years": 16,
-      "ccf_rank": "",
-      "core_rank": "",
-      "qualis_rank": "B5",
-      "fields": [],
-      "is_extended": true,
-      "cp_index": {
-        "score": 51.69,
-        "rank": 1459,
-        "percentile": 75.01,
-        "confidence": 0.8,
-        "factors": {
-          "recognition": 48,
-          "selectivity": null,
-          "longevity": 76.29,
-          "community": 43.8,
-          "openness": 35
-        },
-        "algorithm": "1.2",
-        "method": "https://www.myhuiban.com/ranking"
-      },
-      "detail_page": "https://www.myhuiban.com/conference/1391"
     },
     {
       "id": 1695,
@@ -2305,8 +2374,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 57.32,
-        "rank": 747,
-        "percentile": 87.21,
+        "rank": 750,
+        "percentile": 87.17,
         "confidence": 0.8,
         "factors": {
           "recognition": 58,
@@ -2372,7 +2441,7 @@
       "cp_index": {
         "score": 63.29,
         "rank": 520,
-        "percentile": 91.1,
+        "percentile": 91.11,
         "confidence": 0.8,
         "factors": {
           "recognition": 92,
@@ -2515,39 +2584,6 @@
       "detail_page": "https://www.myhuiban.com/conference/346"
     },
     {
-      "id": 1174,
-      "short_name": "ICAS",
-      "full_name": "International Conference on Autonomic and Autonomous Systems",
-      "submission_date": "2027-02-01",
-      "notification_date": "2027-03-28",
-      "conference_date": "2027-05-23",
-      "location": "Venice, Italy",
-      "years": 23,
-      "ccf_rank": "",
-      "core_rank": "",
-      "qualis_rank": "B2",
-      "fields": [
-        "robotics"
-      ],
-      "is_extended": false,
-      "cp_index": {
-        "score": 60.87,
-        "rank": 611,
-        "percentile": 89.54,
-        "confidence": 0.8,
-        "factors": {
-          "recognition": 68,
-          "selectivity": null,
-          "longevity": 85.58,
-          "community": 17.09,
-          "openness": 55
-        },
-        "algorithm": "1.2",
-        "method": "https://www.myhuiban.com/ranking"
-      },
-      "detail_page": "https://www.myhuiban.com/conference/1174"
-    },
-    {
       "id": 1520,
       "short_name": "ICCCI'",
       "full_name": "International Conference on Computational Collective Intelligence",
@@ -2577,105 +2613,6 @@
         "method": "https://www.myhuiban.com/ranking"
       },
       "detail_page": "https://www.myhuiban.com/conference/1520"
-    },
-    {
-      "id": 709,
-      "short_name": "ICNS",
-      "full_name": "International Conference on Networking and Services",
-      "submission_date": "2027-02-01",
-      "notification_date": "2027-03-28",
-      "conference_date": "2027-05-23",
-      "location": "Venice, Italy",
-      "years": 23,
-      "ccf_rank": "",
-      "core_rank": "",
-      "qualis_rank": "B3",
-      "fields": [
-        "network"
-      ],
-      "is_extended": false,
-      "cp_index": {
-        "score": 58.91,
-        "rank": 673,
-        "percentile": 88.48,
-        "confidence": 0.8,
-        "factors": {
-          "recognition": 60,
-          "selectivity": null,
-          "longevity": 85.58,
-          "community": 25.44,
-          "openness": 55
-        },
-        "algorithm": "1.2",
-        "method": "https://www.myhuiban.com/ranking"
-      },
-      "detail_page": "https://www.myhuiban.com/conference/709"
-    },
-    {
-      "id": 451,
-      "short_name": "ICWMC",
-      "full_name": "International Conference on Wireless and Mobile Communications",
-      "submission_date": "2027-02-01",
-      "notification_date": "2027-03-28",
-      "conference_date": "2027-05-23",
-      "location": "Venice, Italy",
-      "years": 23,
-      "ccf_rank": "",
-      "core_rank": "",
-      "qualis_rank": "B3",
-      "fields": [
-        "network"
-      ],
-      "is_extended": false,
-      "cp_index": {
-        "score": 58.63,
-        "rank": 684,
-        "percentile": 88.29,
-        "confidence": 0.8,
-        "factors": {
-          "recognition": 60,
-          "selectivity": null,
-          "longevity": 85.58,
-          "community": 22.67,
-          "openness": 55
-        },
-        "algorithm": "1.2",
-        "method": "https://www.myhuiban.com/ranking"
-      },
-      "detail_page": "https://www.myhuiban.com/conference/451"
-    },
-    {
-      "id": 377,
-      "short_name": "IEEE SOSE",
-      "full_name": "IEEE Service-Oriented System Engineering",
-      "submission_date": "2027-02-01",
-      "notification_date": "2027-04-15",
-      "conference_date": "2027-06-08",
-      "location": "Oxford, UK",
-      "years": 21,
-      "ccf_rank": "",
-      "core_rank": "",
-      "qualis_rank": "B2",
-      "fields": [
-        "web"
-      ],
-      "is_extended": false,
-      "cp_index": {
-        "score": 61.74,
-        "rank": 575,
-        "percentile": 90.16,
-        "confidence": 0.8,
-        "factors": {
-          "recognition": 68,
-          "selectivity": null,
-          "longevity": 83.24,
-          "community": 30.45,
-          "openness": 55
-        },
-        "algorithm": "1.2",
-        "method": "https://www.myhuiban.com/ranking"
-      },
-      "detail_page": "https://www.myhuiban.com/conference/377"
     },
     {
       "id": 1491,
@@ -2761,8 +2698,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 87.21,
-        "rank": 121,
-        "percentile": 97.94,
+        "rank": 122,
+        "percentile": 97.93,
         "confidence": 1,
         "factors": {
           "recognition": 100,
@@ -2792,8 +2729,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 56.26,
-        "rank": 823,
-        "percentile": 85.91,
+        "rank": 826,
+        "percentile": 85.86,
         "confidence": 0.8,
         "factors": {
           "recognition": 58,
@@ -2857,7 +2794,7 @@
       ],
       "is_extended": false,
       "cp_index": {
-        "score": 97.27,
+        "score": 97.28,
         "rank": 7,
         "percentile": 99.9,
         "confidence": 1,
@@ -2865,13 +2802,46 @@
           "recognition": 100,
           "selectivity": 94.92,
           "longevity": 100,
-          "community": 82.84,
+          "community": 83,
           "openness": 100
         },
         "algorithm": "1.2",
         "method": "https://www.myhuiban.com/ranking"
       },
       "detail_page": "https://www.myhuiban.com/conference/301"
+    },
+    {
+      "id": 288,
+      "short_name": "CASAXR",
+      "full_name": "International Conference on Computer Animation, Social Agents, and Extended Reality",
+      "submission_date": "2027-02-04",
+      "notification_date": "2027-05-06",
+      "conference_date": "2027-06-04",
+      "location": "Xi an, China",
+      "years": 40,
+      "ccf_rank": "C",
+      "core_rank": "",
+      "qualis_rank": "B3",
+      "fields": [
+        "graphics"
+      ],
+      "is_extended": false,
+      "cp_index": {
+        "score": 77.63,
+        "rank": 238,
+        "percentile": 95.94,
+        "confidence": 1,
+        "factors": {
+          "recognition": 66,
+          "selectivity": 72.2,
+          "longevity": 100,
+          "community": 50.92,
+          "openness": 100
+        },
+        "algorithm": "1.2",
+        "method": "https://www.myhuiban.com/ranking"
+      },
+      "detail_page": "https://www.myhuiban.com/conference/288"
     },
     {
       "id": 470,
@@ -3006,39 +2976,6 @@
       "detail_page": "https://www.myhuiban.com/conference/284"
     },
     {
-      "id": 185,
-      "short_name": "ICCS",
-      "full_name": "International Conference on Computational Science",
-      "submission_date": "2027-02-05",
-      "notification_date": "2027-04-05",
-      "conference_date": "2027-07-12",
-      "location": "Krakow, Poland",
-      "years": 27,
-      "ccf_rank": "",
-      "core_rank": "",
-      "qualis_rank": "A2",
-      "fields": [
-        "systems"
-      ],
-      "is_extended": false,
-      "cp_index": {
-        "score": 74.34,
-        "rank": 286,
-        "percentile": 95.11,
-        "confidence": 0.8,
-        "factors": {
-          "recognition": 92,
-          "selectivity": null,
-          "longevity": 89.73,
-          "community": 59.46,
-          "openness": 55
-        },
-        "algorithm": "1.2",
-        "method": "https://www.myhuiban.com/ranking"
-      },
-      "detail_page": "https://www.myhuiban.com/conference/185"
-    },
-    {
       "id": 5626,
       "short_name": "RC",
       "full_name": "International Conference on Reversible Computation",
@@ -3054,8 +2991,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 55.72,
-        "rank": 877,
-        "percentile": 84.98,
+        "rank": 879,
+        "percentile": 84.96,
         "confidence": 0.8,
         "factors": {
           "recognition": 58,
@@ -3068,39 +3005,6 @@
         "method": "https://www.myhuiban.com/ranking"
       },
       "detail_page": "https://www.myhuiban.com/conference/5626"
-    },
-    {
-      "id": 841,
-      "short_name": "EUSIPCO",
-      "full_name": "European Signal Processing Conference",
-      "submission_date": "2027-02-06",
-      "notification_date": null,
-      "conference_date": "2027-08-30",
-      "location": "Darmstadt, Germany",
-      "years": 35,
-      "ccf_rank": "",
-      "core_rank": "",
-      "qualis_rank": "B1",
-      "fields": [
-        "ee"
-      ],
-      "is_extended": false,
-      "cp_index": {
-        "score": 68.72,
-        "rank": 372,
-        "percentile": 93.64,
-        "confidence": 0.8,
-        "factors": {
-          "recognition": 78,
-          "selectivity": null,
-          "longevity": 96.5,
-          "community": 38.72,
-          "openness": 55
-        },
-        "algorithm": "1.2",
-        "method": "https://www.myhuiban.com/ranking"
-      },
-      "detail_page": "https://www.myhuiban.com/conference/841"
     },
     {
       "id": 124,
@@ -3152,7 +3056,7 @@
       "cp_index": {
         "score": 61.41,
         "rank": 590,
-        "percentile": 89.9,
+        "percentile": 89.91,
         "confidence": 0.8,
         "factors": {
           "recognition": 72,
@@ -3252,7 +3156,7 @@
       "cp_index": {
         "score": 76.21,
         "rank": 258,
-        "percentile": 95.59,
+        "percentile": 95.6,
         "confidence": 0.8,
         "factors": {
           "recognition": 92,
@@ -3449,8 +3353,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 51.52,
-        "rank": 1499,
-        "percentile": 74.32,
+        "rank": 1504,
+        "percentile": 74.25,
         "confidence": 0.8,
         "factors": {
           "recognition": 58,
@@ -3482,8 +3386,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 53.26,
-        "rank": 1172,
-        "percentile": 79.93,
+        "rank": 1174,
+        "percentile": 79.9,
         "confidence": 0.8,
         "factors": {
           "recognition": 58,
@@ -3513,8 +3417,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 58.36,
-        "rank": 702,
-        "percentile": 87.98,
+        "rank": 705,
+        "percentile": 87.94,
         "confidence": 0.8,
         "factors": {
           "recognition": 68,
@@ -3545,7 +3449,7 @@
       "cp_index": {
         "score": 73.25,
         "rank": 300,
-        "percentile": 94.87,
+        "percentile": 94.88,
         "confidence": 0.8,
         "factors": {
           "recognition": 92,
@@ -3558,37 +3462,6 @@
         "method": "https://www.myhuiban.com/ranking"
       },
       "detail_page": "https://www.myhuiban.com/conference/458"
-    },
-    {
-      "id": 1367,
-      "short_name": "EIT",
-      "full_name": "International Conference on Electro/Information Technology",
-      "submission_date": "2027-02-15",
-      "notification_date": "2027-03-29",
-      "conference_date": "2027-05-20",
-      "location": "Edwardsville, Illinois, USA",
-      "years": 0,
-      "ccf_rank": "",
-      "core_rank": "",
-      "qualis_rank": "B4",
-      "fields": [],
-      "is_extended": false,
-      "cp_index": {
-        "score": 41.92,
-        "rank": 4788,
-        "percentile": 17.95,
-        "confidence": 0.8,
-        "factors": {
-          "recognition": 54,
-          "selectivity": null,
-          "longevity": 18.67,
-          "community": 10.41,
-          "openness": 55
-        },
-        "algorithm": "1.2",
-        "method": "https://www.myhuiban.com/ranking"
-      },
-      "detail_page": "https://www.myhuiban.com/conference/1367"
     },
     {
       "id": 1171,
@@ -3656,40 +3529,6 @@
       "detail_page": "https://www.myhuiban.com/conference/1495"
     },
     {
-      "id": 1186,
-      "short_name": "WSCG",
-      "full_name": "International Conferences in Central Europe on Computer Graphics, Visualization and Computer Vision",
-      "submission_date": "2027-02-15",
-      "notification_date": null,
-      "conference_date": "2027-05-24",
-      "location": "Plzen, Czech Republic",
-      "years": 35,
-      "ccf_rank": "",
-      "core_rank": "",
-      "qualis_rank": "B1",
-      "fields": [
-        "vision",
-        "graphics"
-      ],
-      "is_extended": false,
-      "cp_index": {
-        "score": 67.96,
-        "rank": 386,
-        "percentile": 93.4,
-        "confidence": 0.8,
-        "factors": {
-          "recognition": 78,
-          "selectivity": null,
-          "longevity": 96.5,
-          "community": 31.12,
-          "openness": 55
-        },
-        "algorithm": "1.2",
-        "method": "https://www.myhuiban.com/ranking"
-      },
-      "detail_page": "https://www.myhuiban.com/conference/1186"
-    },
-    {
       "id": 586,
       "short_name": "WiSec",
       "full_name": "ACM Conference on Security and Privacy in Wireless and Mobile Networks",
@@ -3724,37 +3563,6 @@
       "detail_page": "https://www.myhuiban.com/conference/586"
     },
     {
-      "id": 97,
-      "short_name": "DEBS",
-      "full_name": "ACM International Conference on Distributed and Event‐Based Systems",
-      "submission_date": "2027-02-16",
-      "notification_date": "2027-04-27",
-      "conference_date": "2027-06-29",
-      "location": "Galway, Ireland",
-      "years": 21,
-      "ccf_rank": "",
-      "core_rank": "",
-      "qualis_rank": "B2",
-      "fields": [],
-      "is_extended": false,
-      "cp_index": {
-        "score": 75.63,
-        "rank": 267,
-        "percentile": 95.44,
-        "confidence": 1,
-        "factors": {
-          "recognition": 68,
-          "selectivity": 84.98,
-          "longevity": 83.24,
-          "community": 31.88,
-          "openness": 100
-        },
-        "algorithm": "1.2",
-        "method": "https://www.myhuiban.com/ranking"
-      },
-      "detail_page": "https://www.myhuiban.com/conference/97"
-    },
-    {
       "id": 5695,
       "short_name": "KES AMSTA",
       "full_name": "Agent & Multi-Agent Systems: Technologies & Applications",
@@ -3772,8 +3580,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 56.66,
-        "rank": 803,
-        "percentile": 86.25,
+        "rank": 806,
+        "percentile": 86.21,
         "confidence": 0.8,
         "factors": {
           "recognition": 58,
@@ -3803,8 +3611,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 55.72,
-        "rank": 877,
-        "percentile": 84.98,
+        "rank": 879,
+        "percentile": 84.96,
         "confidence": 0.8,
         "factors": {
           "recognition": 58,
@@ -3834,8 +3642,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 56.21,
-        "rank": 831,
-        "percentile": 85.77,
+        "rank": 834,
+        "percentile": 85.73,
         "confidence": 0.8,
         "factors": {
           "recognition": 58,
@@ -3866,7 +3674,7 @@
       "cp_index": {
         "score": 66.3,
         "rank": 429,
-        "percentile": 92.66,
+        "percentile": 92.67,
         "confidence": 1,
         "factors": {
           "recognition": 72,
@@ -3912,37 +3720,6 @@
         "method": "https://www.myhuiban.com/ranking"
       },
       "detail_page": "https://www.myhuiban.com/conference/257"
-    },
-    {
-      "id": 238,
-      "short_name": "BPMDS",
-      "full_name": "Business Process Modeling, Development, and Support Working Conference",
-      "submission_date": "2027-02-23",
-      "notification_date": "2027-04-09",
-      "conference_date": "2027-06-07",
-      "location": "Sevilla, Spain",
-      "years": 28,
-      "ccf_rank": "",
-      "core_rank": "",
-      "qualis_rank": "B3",
-      "fields": [],
-      "is_extended": false,
-      "cp_index": {
-        "score": 59.09,
-        "rank": 668,
-        "percentile": 88.57,
-        "confidence": 0.8,
-        "factors": {
-          "recognition": 60,
-          "selectivity": null,
-          "longevity": 90.68,
-          "community": 17.09,
-          "openness": 55
-        },
-        "algorithm": "1.2",
-        "method": "https://www.myhuiban.com/ranking"
-      },
-      "detail_page": "https://www.myhuiban.com/conference/238"
     },
     {
       "id": 1178,
@@ -3994,7 +3771,7 @@
       "cp_index": {
         "score": 84.34,
         "rank": 153,
-        "percentile": 97.39,
+        "percentile": 97.4,
         "confidence": 1,
         "factors": {
           "recognition": 92,
@@ -4122,8 +3899,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 58.21,
-        "rank": 710,
-        "percentile": 87.85,
+        "rank": 713,
+        "percentile": 87.8,
         "confidence": 0.8,
         "factors": {
           "recognition": 58,
@@ -4287,8 +4064,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 53.81,
-        "rank": 1075,
-        "percentile": 81.59,
+        "rank": 1077,
+        "percentile": 81.56,
         "confidence": 0.8,
         "factors": {
           "recognition": 58,
@@ -4353,8 +4130,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 52.93,
-        "rank": 1217,
-        "percentile": 79.16,
+        "rank": 1220,
+        "percentile": 79.11,
         "confidence": 0.8,
         "factors": {
           "recognition": 72,
@@ -4453,7 +4230,7 @@
       "cp_index": {
         "score": 78.72,
         "rank": 230,
-        "percentile": 96.07,
+        "percentile": 96.08,
         "confidence": 1,
         "factors": {
           "recognition": 72,
@@ -4483,8 +4260,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 51.99,
-        "rank": 1405,
-        "percentile": 75.93,
+        "rank": 1409,
+        "percentile": 75.87,
         "confidence": 0.8,
         "factors": {
           "recognition": 58,
@@ -4530,39 +4307,6 @@
         "method": "https://www.myhuiban.com/ranking"
       },
       "detail_page": "https://www.myhuiban.com/conference/441"
-    },
-    {
-      "id": 853,
-      "short_name": "ITSC",
-      "full_name": "International Conference on Intelligent Transportation Systems",
-      "submission_date": "2027-03-01",
-      "notification_date": "2027-05-01",
-      "conference_date": "2027-09-21",
-      "location": "Boston, Massachusetts, USA",
-      "years": 30,
-      "ccf_rank": "",
-      "core_rank": "",
-      "qualis_rank": "B1",
-      "fields": [
-        "civil"
-      ],
-      "is_extended": false,
-      "cp_index": {
-        "score": 69.34,
-        "rank": 366,
-        "percentile": 93.74,
-        "confidence": 0.8,
-        "factors": {
-          "recognition": 78,
-          "selectivity": null,
-          "longevity": 92.47,
-          "community": 52.95,
-          "openness": 55
-        },
-        "algorithm": "1.2",
-        "method": "https://www.myhuiban.com/ranking"
-      },
-      "detail_page": "https://www.myhuiban.com/conference/853"
     },
     {
       "id": 283,
@@ -4679,8 +4423,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 48.83,
-        "rank": 2157,
-        "percentile": 63.04,
+        "rank": 2160,
+        "percentile": 63.01,
         "confidence": 0.8,
         "factors": {
           "recognition": 72,
@@ -4711,7 +4455,7 @@
       "cp_index": {
         "score": 62.83,
         "rank": 537,
-        "percentile": 90.81,
+        "percentile": 90.82,
         "confidence": 0.8,
         "factors": {
           "recognition": 72,
@@ -4842,7 +4586,7 @@
       "cp_index": {
         "score": 65.61,
         "rank": 443,
-        "percentile": 92.42,
+        "percentile": 92.43,
         "confidence": 0.8,
         "factors": {
           "recognition": 72,
@@ -4855,39 +4599,6 @@
         "method": "https://www.myhuiban.com/ranking"
       },
       "detail_page": "https://www.myhuiban.com/conference/2640"
-    },
-    {
-      "id": 1521,
-      "short_name": "CompSysTech",
-      "full_name": "International Conference on Computer Systems and Technologies",
-      "submission_date": "2027-03-08",
-      "notification_date": "2027-05-20",
-      "conference_date": "2027-06-25",
-      "location": "Ruse, Bulgaria",
-      "years": 28,
-      "ccf_rank": "",
-      "core_rank": "",
-      "qualis_rank": "B3",
-      "fields": [
-        "systems"
-      ],
-      "is_extended": false,
-      "cp_index": {
-        "score": 56.18,
-        "rank": 832,
-        "percentile": 85.76,
-        "confidence": 0.8,
-        "factors": {
-          "recognition": 60,
-          "selectivity": null,
-          "longevity": 90.68,
-          "community": 10.41,
-          "openness": 40
-        },
-        "algorithm": "1.2",
-        "method": "https://www.myhuiban.com/ranking"
-      },
-      "detail_page": "https://www.myhuiban.com/conference/1521"
     },
     {
       "id": 559,
@@ -4921,6 +4632,39 @@
         "method": "https://www.myhuiban.com/ranking"
       },
       "detail_page": "https://www.myhuiban.com/conference/559"
+    },
+    {
+      "id": 285,
+      "short_name": "ISMAR",
+      "full_name": "IEEE International Symposium on Mixed and Augmented Reality",
+      "submission_date": "2027-03-08",
+      "notification_date": null,
+      "conference_date": "2027-10-11",
+      "location": "Kobe, Japan",
+      "years": 26,
+      "ccf_rank": "B",
+      "core_rank": "A*",
+      "qualis_rank": "A2",
+      "fields": [
+        "hci"
+      ],
+      "is_extended": false,
+      "cp_index": {
+        "score": 87.24,
+        "rank": 121,
+        "percentile": 97.94,
+        "confidence": 1,
+        "factors": {
+          "recognition": 100,
+          "selectivity": 82.93,
+          "longevity": 88.75,
+          "community": 51.55,
+          "openness": 85
+        },
+        "algorithm": "1.2",
+        "method": "https://www.myhuiban.com/ranking"
+      },
+      "detail_page": "https://www.myhuiban.com/conference/285"
     },
     {
       "id": 168,
@@ -4971,8 +4715,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 50.24,
-        "rank": 1804,
-        "percentile": 69.09,
+        "rank": 1808,
+        "percentile": 69.04,
         "confidence": 0.8,
         "factors": {
           "recognition": 58,
@@ -5066,8 +4810,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 52.32,
-        "rank": 1342,
-        "percentile": 77.01,
+        "rank": 1346,
+        "percentile": 76.95,
         "confidence": 0.8,
         "factors": {
           "recognition": 58,
@@ -5132,8 +4876,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 57.13,
-        "rank": 762,
-        "percentile": 86.96,
+        "rank": 765,
+        "percentile": 86.91,
         "confidence": 0.8,
         "factors": {
           "recognition": 58,
@@ -5432,7 +5176,7 @@
       "cp_index": {
         "score": 67.52,
         "rank": 401,
-        "percentile": 93.14,
+        "percentile": 93.15,
         "confidence": 0.8,
         "factors": {
           "recognition": 78,
@@ -5497,8 +5241,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 56.74,
-        "rank": 798,
-        "percentile": 86.34,
+        "rank": 801,
+        "percentile": 86.29,
         "confidence": 0.8,
         "factors": {
           "recognition": 58,
@@ -5530,8 +5274,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 58.48,
-        "rank": 694,
-        "percentile": 88.12,
+        "rank": 697,
+        "percentile": 88.07,
         "confidence": 0.8,
         "factors": {
           "recognition": 58,
@@ -5595,8 +5339,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 56.22,
-        "rank": 830,
-        "percentile": 85.79,
+        "rank": 833,
+        "percentile": 85.74,
         "confidence": 0.8,
         "factors": {
           "recognition": 58,
@@ -5798,8 +5542,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 58.15,
-        "rank": 712,
-        "percentile": 87.81,
+        "rank": 715,
+        "percentile": 87.77,
         "confidence": 0.8,
         "factors": {
           "recognition": 60,
@@ -5879,6 +5623,37 @@
         "method": "https://www.myhuiban.com/ranking"
       },
       "detail_page": "https://www.myhuiban.com/conference/264"
+    },
+    {
+      "id": 274,
+      "short_name": "SGP",
+      "full_name": "Symposium on Geometry Processing",
+      "submission_date": "2027-04-06",
+      "notification_date": "2027-05-18",
+      "conference_date": "2027-06-21",
+      "location": "Singapore",
+      "years": 25,
+      "ccf_rank": "B",
+      "core_rank": "B",
+      "qualis_rank": "B4",
+      "fields": [],
+      "is_extended": false,
+      "cp_index": {
+        "score": 65.69,
+        "rank": 441,
+        "percentile": 92.46,
+        "confidence": 0.8,
+        "factors": {
+          "recognition": 82,
+          "selectivity": null,
+          "longevity": 86.68,
+          "community": 44.09,
+          "openness": 35
+        },
+        "algorithm": "1.2",
+        "method": "https://www.myhuiban.com/ranking"
+      },
+      "detail_page": "https://www.myhuiban.com/conference/274"
     },
     {
       "id": 162,
@@ -6195,8 +5970,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 58.25,
-        "rank": 707,
-        "percentile": 87.9,
+        "rank": 710,
+        "percentile": 87.85,
         "confidence": 0.8,
         "factors": {
           "recognition": 58,
@@ -6228,15 +6003,15 @@
       ],
       "is_extended": false,
       "cp_index": {
-        "score": 80.86,
+        "score": 80.88,
         "rank": 202,
-        "percentile": 96.55,
+        "percentile": 96.56,
         "confidence": 1,
         "factors": {
           "recognition": 78,
           "selectivity": 79.06,
           "longevity": 85.58,
-          "community": 78.83,
+          "community": 79,
           "openness": 85
         },
         "algorithm": "1.2",
@@ -6261,7 +6036,7 @@
       "cp_index": {
         "score": 71.76,
         "rank": 324,
-        "percentile": 94.46,
+        "percentile": 94.47,
         "confidence": 0.8,
         "factors": {
           "recognition": 82,
@@ -6325,7 +6100,7 @@
       "cp_index": {
         "score": 59.39,
         "rank": 653,
-        "percentile": 88.82,
+        "percentile": 88.83,
         "confidence": 0.8,
         "factors": {
           "recognition": 58,
@@ -6369,6 +6144,39 @@
         "method": "https://www.myhuiban.com/ranking"
       },
       "detail_page": "https://www.myhuiban.com/conference/1835"
+    },
+    {
+      "id": 72,
+      "short_name": "ESORICS",
+      "full_name": "European Symposium on Research in Computer Security",
+      "submission_date": "2027-04-20",
+      "notification_date": "2027-06-12",
+      "conference_date": "2027-09-13",
+      "location": "Vienna, Austria",
+      "years": 32,
+      "ccf_rank": "B",
+      "core_rank": "A",
+      "qualis_rank": "A2",
+      "fields": [
+        "security"
+      ],
+      "is_extended": false,
+      "cp_index": {
+        "score": 88.28,
+        "rank": 107,
+        "percentile": 98.18,
+        "confidence": 1,
+        "factors": {
+          "recognition": 92,
+          "selectivity": 87.61,
+          "longevity": 93.33,
+          "community": 78.93,
+          "openness": 80
+        },
+        "algorithm": "1.2",
+        "method": "https://www.myhuiban.com/ranking"
+      },
+      "detail_page": "https://www.myhuiban.com/conference/72"
     },
     {
       "id": 390,
@@ -6420,7 +6228,7 @@
       "cp_index": {
         "score": 88.2,
         "rank": 111,
-        "percentile": 98.11,
+        "percentile": 98.12,
         "confidence": 1,
         "factors": {
           "recognition": 100,
@@ -6452,8 +6260,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 88.27,
-        "rank": 107,
-        "percentile": 98.18,
+        "rank": 108,
+        "percentile": 98.17,
         "confidence": 1,
         "factors": {
           "recognition": 92,
@@ -6485,8 +6293,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 53.58,
-        "rank": 1115,
-        "percentile": 80.91,
+        "rank": 1117,
+        "percentile": 80.88,
         "confidence": 0.8,
         "factors": {
           "recognition": 58,
@@ -6520,8 +6328,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 56.81,
-        "rank": 792,
-        "percentile": 86.44,
+        "rank": 795,
+        "percentile": 86.39,
         "confidence": 0.8,
         "factors": {
           "recognition": 58,
@@ -6553,8 +6361,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 58.01,
-        "rank": 720,
-        "percentile": 87.68,
+        "rank": 723,
+        "percentile": 87.63,
         "confidence": 0.8,
         "factors": {
           "recognition": 58,
@@ -6586,8 +6394,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 56.67,
-        "rank": 802,
-        "percentile": 86.27,
+        "rank": 805,
+        "percentile": 86.22,
         "confidence": 0.8,
         "factors": {
           "recognition": 58,
@@ -6620,8 +6428,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 56.14,
-        "rank": 834,
-        "percentile": 85.72,
+        "rank": 837,
+        "percentile": 85.68,
         "confidence": 0.8,
         "factors": {
           "recognition": 58,
@@ -6719,8 +6527,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 55.72,
-        "rank": 877,
-        "percentile": 84.98,
+        "rank": 879,
+        "percentile": 84.96,
         "confidence": 0.8,
         "factors": {
           "recognition": 58,
@@ -6751,7 +6559,7 @@
       "cp_index": {
         "score": 61.77,
         "rank": 572,
-        "percentile": 90.21,
+        "percentile": 90.22,
         "confidence": 0.8,
         "factors": {
           "recognition": 60,
@@ -6846,7 +6654,7 @@
       "cp_index": {
         "score": 59.22,
         "rank": 660,
-        "percentile": 88.7,
+        "percentile": 88.71,
         "confidence": 0.8,
         "factors": {
           "recognition": 58,
@@ -6911,8 +6719,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 43.49,
-        "rank": 3779,
-        "percentile": 35.24,
+        "rank": 3783,
+        "percentile": 35.2,
         "confidence": 0.8,
         "factors": {
           "recognition": 58,
@@ -6960,6 +6768,39 @@
       "detail_page": "https://www.myhuiban.com/conference/645"
     },
     {
+      "id": 3391,
+      "short_name": "ICMV",
+      "full_name": "International Conference on Machine Vision",
+      "submission_date": "2027-05-20",
+      "notification_date": "2027-06-20",
+      "conference_date": "2027-10-13",
+      "location": "Bari, Italy",
+      "years": 20,
+      "ccf_rank": "",
+      "core_rank": "C",
+      "qualis_rank": "",
+      "fields": [
+        "vision"
+      ],
+      "is_extended": false,
+      "cp_index": {
+        "score": 59.07,
+        "rank": 669,
+        "percentile": 88.55,
+        "confidence": 0.8,
+        "factors": {
+          "recognition": 58,
+          "selectivity": null,
+          "longevity": 81.98,
+          "community": 41.23,
+          "openness": 55
+        },
+        "algorithm": "1.2",
+        "method": "https://www.myhuiban.com/ranking"
+      },
+      "detail_page": "https://www.myhuiban.com/conference/3391"
+    },
+    {
       "id": 1612,
       "short_name": "ISNCC",
       "full_name": "International Symposium on Networks, Computers and Communications",
@@ -6977,8 +6818,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 57.02,
-        "rank": 770,
-        "percentile": 86.82,
+        "rank": 773,
+        "percentile": 86.77,
         "confidence": 0.8,
         "factors": {
           "recognition": 58,
@@ -7191,6 +7032,58 @@
       "detail_page": "https://www.myhuiban.com/conference/142"
     },
     {
+      "id": 1047,
+      "short_name": "ICSEA",
+      "full_name": "International Conference on Software Engineering Advances",
+      "submission_date": "2027-06-07",
+      "notification_date": "2027-07-25",
+      "conference_date": "2027-09-26",
+      "location": "Porto, Portugal",
+      "years": 22,
+      "ccf_rank": "",
+      "core_rank": "C",
+      "qualis_rank": "B3",
+      "fields": [
+        "se"
+      ],
+      "is_extended": false,
+      "cp_index": {
+        "score": 59.07,
+        "rank": 669,
+        "percentile": 88.55,
+        "confidence": 0.8,
+        "factors": {
+          "recognition": 60,
+          "selectivity": null,
+          "longevity": 84.43,
+          "community": 29.35,
+          "openness": 55
+        },
+        "algorithm": "1.2",
+        "method": "https://www.myhuiban.com/ranking"
+      },
+      "detail_page": "https://www.myhuiban.com/conference/1047"
+    },
+    {
+      "id": 674,
+      "short_name": "UBICOMM",
+      "full_name": "International Conference on Mobile Ubiquitous Computing, Systems, Services and Technologies",
+      "submission_date": "2027-06-07",
+      "notification_date": "2027-07-25",
+      "conference_date": "2027-09-26",
+      "location": "Porto, Portugal",
+      "years": 21,
+      "ccf_rank": "",
+      "core_rank": "C",
+      "qualis_rank": "B3",
+      "fields": [
+        "hci"
+      ],
+      "is_extended": false,
+      "cp_index": null,
+      "detail_page": "https://www.myhuiban.com/conference/674"
+    },
+    {
       "id": 864,
       "short_name": "Healthcom",
       "full_name": "International Conference on e-Health Networking, Applications and Services",
@@ -7209,8 +7102,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 45.66,
-        "rank": 2914,
-        "percentile": 50.07,
+        "rank": 2920,
+        "percentile": 49.98,
         "confidence": 0.8,
         "factors": {
           "recognition": 58,
@@ -7306,8 +7199,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 57.07,
-        "rank": 767,
-        "percentile": 86.87,
+        "rank": 770,
+        "percentile": 86.82,
         "confidence": 0.8,
         "factors": {
           "recognition": 58,
@@ -7339,8 +7232,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 57.89,
-        "rank": 725,
-        "percentile": 87.59,
+        "rank": 728,
+        "percentile": 87.54,
         "confidence": 0.8,
         "factors": {
           "recognition": 58,
@@ -7437,8 +7330,8 @@
       "is_extended": false,
       "cp_index": {
         "score": 57.2,
-        "rank": 757,
-        "percentile": 87.04,
+        "rank": 760,
+        "percentile": 86.99,
         "confidence": 0.8,
         "factors": {
           "recognition": 58,
