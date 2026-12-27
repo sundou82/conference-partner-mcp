@@ -1,6 +1,6 @@
 # Data snapshot
 
-Generated **2026-12-26T11:54:01+00:00** from the [Conference Partner API](https://www.myhuiban.com/developers). Refreshed daily by [CI](../.github/workflows/snapshot.yml).
+Generated **2026-12-27T12:01:12+00:00** from the [Conference Partner API](https://www.myhuiban.com/developers). Refreshed daily by [CI](../.github/workflows/snapshot.yml).
 
 Every file here comes from the API's **anonymous tier** — the same rows anyone can fetch without credentials. Per-venue detail (CFP full text, acceptance-rate history, edition history, ratings, the organiser's own website URL) is not included; it needs a free credential and lives behind the API. See [../docs/data.md](../docs/data.md).
 
@@ -29,38 +29,10 @@ curl "https://www.myhuiban.com/api/conferences?field=ai&submission_date_start=$(
 
 Or mirror it incrementally with `updated_since` — see [../docs/rest-api.md](../docs/rest-api.md#incremental-sync).
 
-## Deadlines in the next 90 days (684)
+## Deadlines in the next 90 days (657)
 
 | Deadline | Conference | CCF | CORE | QUALIS | Held | Location |
 |---|---|---|---|---|---|---|
-| 2026-12-26 *(extended)* | [ACSIT](https://www.myhuiban.com/conference/3007) | - | - | - | 2027-02-27 | Vancouver, British Columbia, Canada |
-| 2026-12-26 | [ADCO](https://www.myhuiban.com/conference/3702) | - | - | - | 2027-03-20 | Vienna, Austria |
-| 2026-12-26 | [AIAP](https://www.myhuiban.com/conference/3208) | - | - | - | 2027-03-27 | Sydney, Australia |
-| 2026-12-26 | [CCNET](https://www.myhuiban.com/conference/3885) | - | - | - | 2027-04-17 | Melbourne, Australia |
-| 2026-12-26 | [CCSEIT](https://www.myhuiban.com/conference/3205) | - | - | - | 2027-03-27 | Sydney, Australia |
-| 2026-12-26 | [CICS](https://www.myhuiban.com/conference/3795) | - | - | - | 2027-04-17 | Melbourne, Australia |
-| 2026-12-26 | [CMCA](https://www.myhuiban.com/conference/3703) | - | - | - | 2027-03-20 | Vienna, Austria |
-| 2026-12-26 | [CNSA](https://www.myhuiban.com/conference/3204) | - | - | - | 2027-03-27 | Sydney, Australia |
-| 2026-12-26 | [COIT](https://www.myhuiban.com/conference/4140) | - | - | - | 2027-04-17 | Melbourne, Australia |
-| 2026-12-26 *(extended)* | [CSML](https://www.myhuiban.com/conference/4486) | - | - | - | 2027-01-23 | Zurich, Switzerland |
-| 2026-12-26 | [CTADS](https://www.myhuiban.com/conference/5408) | - | - | - | 2027-03-12 | Nanjing, China |
-| 2026-12-26 | [DMDB](https://www.myhuiban.com/conference/3209) | - | - | - | 2027-03-27 | Sydney, Australia |
-| 2026-12-26 | [DMML](https://www.myhuiban.com/conference/3811) | - | - | - | 2027-03-20 | Vienna, Austria |
-| 2026-12-26 *(extended)* | [DNLP](https://www.myhuiban.com/conference/3879) | - | - | - | 2027-01-23 | Zurich, Switzerland |
-| 2026-12-26 *(extended)* | [FCST](https://www.myhuiban.com/conference/3006) | - | - | - | 2027-02-27 | Vancouver, British Columbia, Canada |
-| 2026-12-26 | [ICBB](https://www.myhuiban.com/conference/3210) | - | - | - | 2027-03-27 | Sydney, Australia |
-| 2026-12-26 | [ICCIoT](https://www.myhuiban.com/conference/3942) | - | - | - | 2027-03-27 | Sydney, Australia |
-| 2026-12-26 | [ICICCS](https://www.myhuiban.com/conference/3405) | - | - | - | 2027-03-22 | Machangolhi, Maldives |
-| 2026-12-26 | [IT](https://www.myhuiban.com/conference/3206) | - | - | - | 2027-03-27 | Sydney, Australia |
-| 2026-12-26 *(extended)* | [MLIOB](https://www.myhuiban.com/conference/3887) | - | - | - | 2027-01-23 | Zurich, Switzerland |
-| 2026-12-26 | [MoWiN](https://www.myhuiban.com/conference/3207) | - | - | - | 2027-03-27 | Sydney, Australia |
-| 2026-12-26 | [NIAI](https://www.myhuiban.com/conference/3913) | - | - | - | 2027-03-27 | Sydney, Australia |
-| 2026-12-26 *(extended)* | [NLDML](https://www.myhuiban.com/conference/4255) | - | - | - | 2027-03-30 | Online |
-| 2026-12-26 | [NLPI](https://www.myhuiban.com/conference/3812) | - | - | - | 2027-03-20 | Vienna, Austria |
-| 2026-12-26 | [NeCoM](https://www.myhuiban.com/conference/2806) | - | - | - | 2027-03-20 | Vienna, Austria |
-| 2026-12-26 *(extended)* | [SAIM](https://www.myhuiban.com/conference/3985) | - | - | - | 2027-02-27 | Vancouver, British Columbia, Canada |
-| 2026-12-26 | [SEAS](https://www.myhuiban.com/conference/3571) | - | - | - | 2027-03-20 | Vienna, Austria |
-| 2026-12-26 | [SIGML](https://www.myhuiban.com/conference/3912) | - | - | - | 2027-03-27 | Sydney, Australia |
 | 2026-12-28 | [ACHI](https://www.myhuiban.com/conference/2362) | - | C | - | 2027-04-18 | Lisbon, Portugal |
 | 2026-12-28 | [ICDS](https://www.myhuiban.com/conference/4058) | - | C | - | 2027-04-18 | Lisbon, Portugal |
 | 2026-12-28 | [ICONS'](https://www.myhuiban.com/conference/5984) | - | - | - | 2027-04-18 | Lisbon, Portugal |
@@ -717,6 +689,7 @@ Or mirror it incrementally with `updated_since` — see [../docs/rest-api.md](..
 | 2027-03-26 | [ICMTIM](https://www.myhuiban.com/conference/4352) | - | - | - | 2027-04-16 | Shenzhen, China |
 | 2027-03-26 | [ICSPCS'](https://www.myhuiban.com/conference/4829) | - | - | - | 2027-06-04 | Guiyang, China |
 | 2027-03-26 | [IbPRIA](https://www.myhuiban.com/conference/2982) | - | - | - | 2027-07-06 | Barcelona, Spain |
+| 2027-03-27 | [ICETAC](https://www.myhuiban.com/conference/4243) | - | - | - | 2027-06-11 | Nanjing, China |
 
 ---
 
