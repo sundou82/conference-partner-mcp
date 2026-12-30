@@ -1,6 +1,6 @@
 # Data snapshot
 
-Generated **2026-12-29T13:54:39+00:00** from the [Conference Partner API](https://www.myhuiban.com/developers). Refreshed daily by [CI](../.github/workflows/snapshot.yml).
+Generated **2026-12-30T13:06:09+00:00** from the [Conference Partner API](https://www.myhuiban.com/developers). Refreshed daily by [CI](../.github/workflows/snapshot.yml).
 
 Every file here comes from the API's **anonymous tier** — the same rows anyone can fetch without credentials. Per-venue detail (CFP full text, acceptance-rate history, edition history, ratings, the organiser's own website URL) is not included; it needs a free credential and lives behind the API. See [../docs/data.md](../docs/data.md).
 
@@ -12,12 +12,12 @@ Every file here comes from the API's **anonymous tier** — the same rows anyone
 | **CCF-ranked conferences**<br><sub>Every conference carrying a CCF rank, whether or not a call is open. CORE and QUALIS ranks are on the same row where the venue has them.</sub> | 392 | [ccf-conferences.json](ccf-conferences.json) | [ccf-conferences.csv](ccf-conferences.csv) |
 | **CORE-ranked conferences**<br><sub>Every conference carrying a CORE rank, whether or not a call is open.</sub> | 796 | [core-conferences.json](core-conferences.json) | [core-conferences.csv](core-conferences.csv) |
 | **QUALIS-ranked conferences**<br><sub>Every conference carrying a QUALIS rank (A1 through B5), whether or not a call is open.</sub> | 705 | [qualis-conferences.json](qualis-conferences.json) | [qualis-conferences.csv](qualis-conferences.csv) |
-| **Ranked conferences with a call open now**<br><sub>The subset of the catalogues you can still submit to today — CCF, CORE and QUALIS lists merged.</sub> | 226 ⚠️ partial | [open-calls-by-rank.json](open-calls-by-rank.json) | [open-calls-by-rank.csv](open-calls-by-rank.csv) |
+| **Ranked conferences with a call open now**<br><sub>The subset of the catalogues you can still submit to today — CCF, CORE and QUALIS lists merged.</sub> | 227 ⚠️ partial | [open-calls-by-rank.json](open-calls-by-rank.json) | [open-calls-by-rank.csv](open-calls-by-rank.csv) |
 | **CCF-ranked journals**<br><sub>Journals in the CCF catalogue, with impact factor, publisher and ISSN.</sub> | 291 | [ccf-journals.json](ccf-journals.json) | [ccf-journals.csv](ccf-journals.csv) |
 | **Journals with an open special-issue call**<br><sub>Journals currently carrying a special-issue call for papers.</sub> | 67 | [journal-special-issues.json](journal-special-issues.json) | [journal-special-issues.csv](journal-special-issues.csv) |
 | **Top journals by impact factor**<br><sub>The 300 highest reported impact factors. Figures are as published by the journal and may lag the latest JCR.</sub> | 296 | [top-impact-factor-journals.json](top-impact-factor-journals.json) | [top-impact-factor-journals.csv](top-impact-factor-journals.csv) |
 
-Site totals on the day of generation: **5976** conferences, **1248** journals.
+Site totals on the day of generation: **5983** conferences, **1248** journals.
 
 ## Prefer live data
 
@@ -29,11 +29,10 @@ curl "https://www.myhuiban.com/api/conferences?field=ai&submission_date_start=$(
 
 Or mirror it incrementally with `updated_since` — see [../docs/rest-api.md](../docs/rest-api.md#incremental-sync).
 
-## Deadlines in the next 90 days (693)
+## Deadlines in the next 90 days (703)
 
 | Deadline | Conference | CCF | CORE | QUALIS | Held | Location |
 |---|---|---|---|---|---|---|
-| 2026-12-29 | [CSAIDE](https://www.myhuiban.com/conference/4339) | - | - | - | 2027-03-19 | Hangzhou, China |
 | 2026-12-30 *(extended)* | [AAIEE](https://www.myhuiban.com/conference/4936) | - | - | - | 2027-04-23 | Guangzhou, China |
 | 2026-12-30 | [ICAIC](https://www.myhuiban.com/conference/5818) | - | - | - | 2027-03-03 | Houston, Texas, USA |
 | 2026-12-30 *(extended)* | [ICICT''](https://www.myhuiban.com/conference/2785) | - | - | - | 2027-03-10 | Honolulu, Hawaii, USA |
@@ -54,6 +53,7 @@ Or mirror it incrementally with `updated_since` — see [../docs/rest-api.md](..
 | 2026-12-31 | [REPSA](https://www.myhuiban.com/conference/6017) | - | - | - | 2027-03-12 | Chongqing, China |
 | 2026-12-31 | [WAMS](https://www.myhuiban.com/conference/5954) | - | - | - | 2027-07-01 | Tadepalligudem, India |
 | 2027-01-01 *(extended)* | [CEAC](https://www.myhuiban.com/conference/4485) | - | - | - | 2027-03-10 | Hanoi, Vietnam |
+| 2027-01-01 *(extended)* | [CSPA](https://www.myhuiban.com/conference/2070) | - | - | - | 2027-04-16 | Kuala Lumpur, Malaysia |
 | 2027-01-01 | [EIEDP](https://www.myhuiban.com/conference/4322) | - | - | - | 2027-01-15 | Quanzhou, China |
 | 2027-01-01 *(extended)* | [ICCAE](https://www.myhuiban.com/conference/1127) | - | - | - | 2027-03-12 | Melbourne, Australia |
 | 2027-01-01 | [ICCCAS](https://www.myhuiban.com/conference/4242) | - | - | - | 2027-05-21 | Chengdu, China |
@@ -61,6 +61,7 @@ Or mirror it incrementally with `updated_since` — see [../docs/rest-api.md](..
 | 2027-01-01 | [IMNM](https://www.myhuiban.com/conference/5388) | - | - | - | 2027-03-19 | Wuhan, China |
 | 2027-01-02 *(extended)* | [ACSIT](https://www.myhuiban.com/conference/3007) | - | - | - | 2027-02-27 | Vancouver, British Columbia, Canada |
 | 2027-01-02 *(extended)* | [BDHI](https://www.myhuiban.com/conference/3884) | - | - | - | 2027-01-23 | Zurich, Switzerland |
+| 2027-01-02 *(extended)* | [CSML](https://www.myhuiban.com/conference/4486) | - | - | - | 2027-01-23 | Zurich, Switzerland |
 | 2027-01-02 *(extended)* | [CoNeCo](https://www.myhuiban.com/conference/3012) | - | - | - | 2027-02-27 | Vancouver, British Columbia, Canada |
 | 2027-01-02 *(extended)* | [DNLP](https://www.myhuiban.com/conference/3879) | - | - | - | 2027-01-23 | Zurich, Switzerland |
 | 2027-01-02 *(extended)* | [FCST](https://www.myhuiban.com/conference/3006) | - | - | - | 2027-02-27 | Vancouver, British Columbia, Canada |
@@ -72,6 +73,7 @@ Or mirror it incrementally with `updated_since` — see [../docs/rest-api.md](..
 | 2027-01-03 *(extended)* | [DMML](https://www.myhuiban.com/conference/3811) | - | - | - | 2027-03-20 | Vienna, Austria |
 | 2027-01-03 *(extended)* | [NIAI](https://www.myhuiban.com/conference/3913) | - | - | - | 2027-03-27 | Sydney, Australia |
 | 2027-01-03 | [PETGS](https://www.myhuiban.com/conference/5226) | - | - | - | 2027-01-15 | Quanzhou, China |
+| 2027-01-03 *(extended)* | [SEAS](https://www.myhuiban.com/conference/3571) | - | - | - | 2027-03-20 | Vienna, Austria |
 | 2027-01-04 | [ACL](https://www.myhuiban.com/conference/411) | A | A* | A1 | 2027-08-17 | Japan |
 | 2027-01-04 | [CIISC](https://www.myhuiban.com/conference/5955) | - | - | - | 2027-06-21 | Hefei, China |
 | 2027-01-04 | [CLOSER](https://www.myhuiban.com/conference/2911) | - | C | - | 2027-04-17 | Rome, Italy |
@@ -91,6 +93,7 @@ Or mirror it incrementally with `updated_since` — see [../docs/rest-api.md](..
 | 2027-01-05 | [EAI Mobiquitous](https://www.myhuiban.com/conference/918) | C | C | B1 | 2027-06-25 | New York City, New York, USA |
 | 2027-01-05 | [ECCS](https://www.myhuiban.com/conference/4926) | - | - | - | 2027-06-02 | Vienna, Austria |
 | 2027-01-05 | [ICCTA''](https://www.myhuiban.com/conference/4108) | - | - | - | 2027-06-02 | Vienna, Austria |
+| 2027-01-05 *(extended)* | [ICECRF](https://www.myhuiban.com/conference/6054) | - | - | - | 2027-01-29 | Gwalior, India |
 | 2027-01-05 *(extended)* | [ICMIP](https://www.myhuiban.com/conference/3335) | - | - | - | 2027-03-27 | Nagoya, Japan |
 | 2027-01-05 *(extended)* | [ICMSS](https://www.myhuiban.com/conference/3394) | - | - | - | 2027-03-19 | Hong Kong, China |
 | 2027-01-05 *(extended)* | [ICNLP](https://www.myhuiban.com/conference/3366) | - | - | - | 2027-04-16 | Zhenjiang, China |
@@ -390,9 +393,12 @@ Or mirror it incrementally with `updated_since` — see [../docs/rest-api.md](..
 | 2027-02-04 | [CFEEE](https://www.myhuiban.com/conference/3424) | - | - | - | 2027-08-13 | to be updated |
 | 2027-02-04 | [EC](https://www.myhuiban.com/conference/470) | - | A* | A1 | 2027-07-12 | Chicago, Illinois, USA |
 | 2027-02-04 | [i3D](https://www.myhuiban.com/conference/280) | B | B | A2 | 2027-05-15 | to be updated |
+| 2027-02-05 | [AIS''](https://www.myhuiban.com/conference/5412) | - | - | - | 2027-07-17 | Funchal, Madeira |
 | 2027-02-05 | [CCC](https://www.myhuiban.com/conference/384) | B | A | B1 | 2027-07-19 | Seattle, Washington, USA |
 | 2027-02-05 | [COOL Chips](https://www.myhuiban.com/conference/3130) | - | - | - | 2027-04-14 | Tokyo, Japan |
 | 2027-02-05 *(extended)* | [CSTE](https://www.myhuiban.com/conference/4933) | - | - | - | 2027-04-09 | Wuhan, China |
+| 2027-02-05 | [ELDL](https://www.myhuiban.com/conference/3116) | - | - | - | 2027-07-17 | Funchal, Madeira |
+| 2027-02-05 | [GET](https://www.myhuiban.com/conference/3102) | - | - | - | 2027-07-17 | Funchal, Madeira |
 | 2027-02-05 | [GI](https://www.myhuiban.com/conference/284) | C | B | A2 | 2027-06-15 | Winnipeg, Manitoba, Canada |
 | 2027-02-05 *(extended)* | [ICAIE'](https://www.myhuiban.com/conference/4180) | - | - | - | 2027-05-28 | Bangkok, Thailand |
 | 2027-02-05 | [ICCS](https://www.myhuiban.com/conference/185) | - | - | A2 | 2027-07-12 | Krakow, Poland |
@@ -670,6 +676,7 @@ Or mirror it incrementally with `updated_since` — see [../docs/rest-api.md](..
 | 2027-03-17 | [CDC](https://www.myhuiban.com/conference/875) | - | - | B1 | 2027-12-14 | Lisbon, Portugal |
 | 2027-03-17 | [ECGBL](https://www.myhuiban.com/conference/3040) | - | - | - | 2027-10-06 | Tallinn, Estonia |
 | 2027-03-18 | [CoNLL](https://www.myhuiban.com/conference/440) | C | B | B1 | 2027-08-18 | Kyoto, Japan |
+| 2027-03-18 | [FTTE](https://www.myhuiban.com/conference/5157) | - | - | - | 2027-10-29 | Yangzhou, China |
 | 2027-03-18 | [IC-AIDA](https://www.myhuiban.com/conference/5936) | - | - | - | 2027-07-29 | Bangalore, India |
 | 2027-03-18 | [ICFMCE](https://www.myhuiban.com/conference/2116) | - | - | - | 2027-09-24 | Xining, China |
 | 2027-03-18 | [ICVES](https://www.myhuiban.com/conference/5261) | - | - | - | 2027-09-08 | Istanbul, Turkiye |
@@ -726,6 +733,9 @@ Or mirror it incrementally with `updated_since` — see [../docs/rest-api.md](..
 | 2027-03-29 | [ICCMC](https://www.myhuiban.com/conference/2561) | - | - | - | 2027-06-21 | Tamil Nadu, India |
 | 2027-03-29 | [ISPCS](https://www.myhuiban.com/conference/858) | - | - | - | 2027-10-04 | Granada, Spain |
 | 2027-03-29 | [KES](https://www.myhuiban.com/conference/255) | - | B | B1 | 2027-09-06 | Stockholm, Sweden |
+| 2027-03-30 | [AAAC'](https://www.myhuiban.com/conference/5488) | - | - | - | 2027-08-20 | Seoul, South Korea |
+| 2027-03-30 | [ATiGB](https://www.myhuiban.com/conference/5944) | - | - | - | 2027-07-09 | Danang, Vietnam |
+| 2027-03-30 | [IWANN](https://www.myhuiban.com/conference/1271) | - | - | B2 | 2027-06-14 | Puerto de la Cruz, Tenerife, Spain |
 
 ---
 
