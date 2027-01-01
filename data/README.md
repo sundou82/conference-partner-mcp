@@ -1,6 +1,6 @@
 # Data snapshot
 
-Generated **2026-12-31T13:26:20+00:00** from the [Conference Partner API](https://www.myhuiban.com/developers). Refreshed daily by [CI](../.github/workflows/snapshot.yml).
+Generated **2027-01-01T13:54:56+00:00** from the [Conference Partner API](https://www.myhuiban.com/developers). Refreshed daily by [CI](../.github/workflows/snapshot.yml).
 
 Every file here comes from the API's **anonymous tier** — the same rows anyone can fetch without credentials. Per-venue detail (CFP full text, acceptance-rate history, edition history, ratings, the organiser's own website URL) is not included; it needs a free credential and lives behind the API. See [../docs/data.md](../docs/data.md).
 
@@ -29,19 +29,10 @@ curl "https://www.myhuiban.com/api/conferences?field=ai&submission_date_start=$(
 
 Or mirror it incrementally with `updated_since` — see [../docs/rest-api.md](../docs/rest-api.md#incremental-sync).
 
-## Deadlines in the next 90 days (716)
+## Deadlines in the next 90 days (720)
 
 | Deadline | Conference | CCF | CORE | QUALIS | Held | Location |
 |---|---|---|---|---|---|---|
-| 2026-12-31 | [DEIS](https://www.myhuiban.com/conference/6019) | - | - | - | 2027-04-09 | Hangzhou, China |
-| 2026-12-31 | [DMII](https://www.myhuiban.com/conference/6016) | - | - | - | 2027-04-16 | Shanghai, China |
-| 2026-12-31 | [ICISCN](https://www.myhuiban.com/conference/4971) | - | - | - | 2027-04-24 | Gornalli, India |
-| 2026-12-31 *(extended)* | [ICITSC](https://www.myhuiban.com/conference/5848) | - | - | - | 2027-03-05 | Chengdu, China |
-| 2026-12-31 | [IDAA](https://www.myhuiban.com/conference/5884) | - | - | - | 2027-06-11 | Dhaka, Bangladesh |
-| 2026-12-31 | [LMGI](https://www.myhuiban.com/conference/6018) | - | - | - | 2027-04-09 | Hangzhou, China |
-| 2026-12-31 *(extended)* | [PEED](https://www.myhuiban.com/conference/5576) | - | - | - | 2027-02-27 | Nanjing, China |
-| 2026-12-31 | [REPSA](https://www.myhuiban.com/conference/6017) | - | - | - | 2027-03-12 | Chongqing, China |
-| 2026-12-31 | [WAMS](https://www.myhuiban.com/conference/5954) | - | - | - | 2027-07-01 | Tadepalligudem, India |
 | 2027-01-01 *(extended)* | [CEAC](https://www.myhuiban.com/conference/4485) | - | - | - | 2027-03-10 | Hanoi, Vietnam |
 | 2027-01-01 *(extended)* | [CSPA](https://www.myhuiban.com/conference/2070) | - | - | - | 2027-04-16 | Kuala Lumpur, Malaysia |
 | 2027-01-01 | [EIEDP](https://www.myhuiban.com/conference/4322) | - | - | - | 2027-01-15 | Quanzhou, China |
@@ -749,6 +740,19 @@ Or mirror it incrementally with `updated_since` — see [../docs/rest-api.md](..
 | 2027-03-31 | [MIDA](https://www.myhuiban.com/conference/6020) | - | - | - | 2027-05-14 | Xi an, China |
 | 2027-03-31 | [NanoCom](https://www.myhuiban.com/conference/2207) | - | - | - | 2027-09-28 | Erlangen, Germany |
 | 2027-03-31 | [UIST](https://www.myhuiban.com/conference/276) | A | A* | A1 | 2027-10-26 | Vienna, Austria |
+| 2027-04-01 | [AutoUI](https://www.myhuiban.com/conference/3677) | - | B | - | 2027-09-20 | Gothenburg, Sweden |
+| 2027-04-01 | [ECAI'](https://www.myhuiban.com/conference/1185) | - | - | - | 2027-07-08 | Ploiesti, Romania |
+| 2027-04-01 | [ICMLC'](https://www.myhuiban.com/conference/5060) | - | - | - | 2027-07-03 | Osaka, Japan |
+| 2027-04-01 | [ICONS](https://www.myhuiban.com/conference/5479) | - | - | - | 2027-07-26 | Knoxville, Tennessee, USA |
+| 2027-04-01 | [ICWAPR](https://www.myhuiban.com/conference/5061) | - | - | - | 2027-07-03 | Osaka, Japan |
+| 2027-04-01 | [IEEE ISSE](https://www.myhuiban.com/conference/2544) | - | - | - | 2027-09-15 | Warsaw, Poland |
+| 2027-04-01 | [IPIC](https://www.myhuiban.com/conference/4094) | - | - | - | 2027-05-14 | Nanning, China |
+| 2027-04-01 | [IRI](https://www.myhuiban.com/conference/835) | - | - | B2 | 2027-07-31 | San Jose, California, USA |
+| 2027-04-01 | [ISCTT](https://www.myhuiban.com/conference/2314) | - | - | - | 2027-06-11 | Tianjin, China |
+| 2027-04-01 | [NNNLP](https://www.myhuiban.com/conference/5034) | - | - | - | 2027-06-18 | Hohhot City, China |
+| 2027-04-01 | [RecSys](https://www.myhuiban.com/conference/890) | B | A | B1 | 2027-08-23 | Honolulu, Hawaii, USA |
+| 2027-04-01 | [SPSympo](https://www.myhuiban.com/conference/2140) | - | - | - | 2027-09-28 | Warsaw, Poland |
+| 2027-04-01 | [TIMES-iCON](https://www.myhuiban.com/conference/5958) | - | - | - | 2027-06-23 | Bangkok, Thailand |
 
 ---
 
