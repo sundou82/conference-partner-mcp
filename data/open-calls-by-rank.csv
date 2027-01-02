@@ -1,7 +1,7 @@
 id,short_name,full_name,submission_date,notification_date,conference_date,location,ccf_rank,core_rank,qualis_rank,fields,cp_index,cp_index_rank,cp_index_confidence,is_extended,years,detail_page
 411,ACL,Annual Meeting of the Association for Computational Linguistics,2027-01-04,,2027-08-17,Japan,A,A*,A1,nlp,96.98,9,1,False,65,https://www.myhuiban.com/conference/411
 2911,CLOSER,International Conference on Cloud Computing and Services Science,2027-01-04,2027-02-15,2027-04-17,"Rome, Italy",,C,,systems,58.83,681,0.8,False,17,https://www.myhuiban.com/conference/2911
-5600,CSEDU,International Conference on Computer Supported Education,2027-01-04,2027-02-15,2027-04-16,"Rome, Italy",,B,,hci;education,61.76,575,0.8,True,19,https://www.myhuiban.com/conference/5600
+5600,CSEDU,International Conference on Computer Supported Education,2027-01-04,2027-02-15,2027-04-16,"Rome, Italy",,B,,hci;education,61.82,573,0.8,True,19,https://www.myhuiban.com/conference/5600
 254,ENASE,International Conference on Evaluation of Novel Approaches to Software Engineering,2027-01-04,2027-02-15,2027-04-20,"Rome, Italy",,B,B4,se,66.39,429,0.8,True,22,https://www.myhuiban.com/conference/254
 1796,ICT4AWE,International Conference on Information and Communication Technologies for Ageing Well and e-Health,2027-01-04,2027-02-15,2027-04-19,"Rome, Italy",,C,,network;bio,58.1,719,0.8,True,13,https://www.myhuiban.com/conference/1796
 405,IJCAI,International Joint Conference on Artificial Intelligence,2027-01-04,2027-04-21,2027-08-07,"Kyoto, Japan",B,A*,A1,ai,98.16,2,1,False,36,https://www.myhuiban.com/conference/405
@@ -41,7 +41,7 @@ id,short_name,full_name,submission_date,notification_date,conference_date,locati
 243,CAV,"International Conference on
 Computer-Aided Verification",2027-01-20,2027-04-23,2027-07-19,"Amsterdam, the Netherlands",A,A*,A1,se,90.37,82,1,False,39,https://www.myhuiban.com/conference/243
 483,CBMS,IEEE International Symposium on Computer-Based Medical Systems,2027-01-20,2027-03-05,2027-06-23,"Rome, Italy",,B,B1,bio,67.11,417,0.8,False,40,https://www.myhuiban.com/conference/483
-360,ACNS,International Conference on Applied Cryptography and Network Security,2027-01-21,2027-03-25,2027-06-28,"Egham, UK",C,B,B1,security,82.82,169,1,False,25,https://www.myhuiban.com/conference/360
+360,ACNS,International Conference on Applied Cryptography and Network Security,2027-01-21,2027-03-25,2027-06-28,"Egham, UK",C,B,B1,security,82.84,169,1,False,25,https://www.myhuiban.com/conference/360
 5606,EMAS,International Workshop on Engineering Multi-Agent Systems,2027-01-21,2027-03-05,2027-05-03,"Hanoi, Vietnam",,B,,ai,62.28,562,0.8,False,15,https://www.myhuiban.com/conference/5606
 4321,IMX,ACM International Conference on Interactive Media Experiences,2027-01-21,2027-03-23,2027-06-15,"Madrid, Spain",,C,,,53.04,1216,0.8,False,0,https://www.myhuiban.com/conference/4321
 267,SPIN,International SPIN Symposium on Model Checking of Software,2027-01-21,,2027-04-14,"Copenhagen, Denmark",C,,,se,72.32,316,1,False,33,https://www.myhuiban.com/conference/267
@@ -56,7 +56,7 @@ Computer-Aided Verification",2027-01-20,2027-04-23,2027-07-19,"Amsterdam, the Ne
 5213,XP,International Conference on Agile Software Development,2027-01-24,2027-02-26,2027-05-31,"Tampere, Finland",,B,,se,62.79,542,0.8,False,28,https://www.myhuiban.com/conference/5213
 3496,IEEE JCC,IEEE International Conference on JointCloud Computing,2027-01-25,2027-04-15,2027-06-08,"Oxford, UK",C,,,,59.49,651,0.8,False,18,https://www.myhuiban.com/conference/3496
 302,IWQoS,IEEE/ACM International Symposium on Quality of Service,2027-01-25,2027-04-01,2027-06-07,"Atlanta, Georgia, USA",B,B,A2,network,88.13,113,1,False,35,https://www.myhuiban.com/conference/302
-152,MDM,IEEE International Conference on Mobile Data Management,2027-01-25,2027-03-25,2027-06-28,"Hamilton, New Zealand",C,B,A2,data,77.3,244,0.8,False,28,https://www.myhuiban.com/conference/152
+152,MDM,IEEE International Conference on Mobile Data Management,2027-01-25,2027-03-25,2027-06-28,"Hamilton, New Zealand",C,B,A2,data,77.32,243,0.8,False,28,https://www.myhuiban.com/conference/152
 4666,PCS,Picture Coding Symposium,2027-01-26,2027-03-09,2027-06-07,"Mexico City, Mexico",,C,,,59.63,648,0.8,False,39,https://www.myhuiban.com/conference/4666
 252,COORDINATION,International Conference on Coordination Models and Languages,2027-01-28,2027-03-22,2027-06-14,"Augsburg, Germany",,C,,,70.33,345,1,False,29,https://www.myhuiban.com/conference/252
 297,CSF,IEEE Computer Security Foundations Symposium,2027-01-28,2027-04-05,2027-07-26,"Tokyo, Japan",B,A,,security,85.6,137,1,False,40,https://www.myhuiban.com/conference/297
@@ -69,12 +69,12 @@ Computer-Aided Verification",2027-01-20,2027-04-23,2027-07-19,"Amsterdam, the Ne
 4051,WHC,IEEE World Haptics Conference,2027-01-29,2027-04-16,2027-07-12,"Boston, Massachusetts, USA",C,,,hci,53.71,1100,0.8,False,5,https://www.myhuiban.com/conference/4051
 1695,WASA,International Conference on Wireless Artificial Intelligent Computing Systems and Applications,2027-01-30,2027-03-31,2027-06-05,"Shenyang, China",C,,,ai;network,66.03,434,0.8,False,21,https://www.myhuiban.com/conference/1695
 2395,AIME,International Conference on Artificial Intelligence in Medicine,2027-01-31,2027-04-19,2027-07-05,"Amsterdam, the Netherlands",,B,,ai;bio,63.01,534,0.8,False,25,https://www.myhuiban.com/conference/2395
-3337,BlockSys,"International Conference on Blockchain, Artificial Intelligence, and Trustworthy Systems",2027-01-31,2027-03-15,2027-04-16,"Guangzhou, China",C,,,ai;security,59.36,658,0.8,False,9,https://www.myhuiban.com/conference/3337
+3337,BlockSys,"International Conference on Blockchain, Artificial Intelligence, and Trustworthy Systems",2027-01-31,2027-03-15,2027-04-16,"Guangzhou, China",C,,,ai;security,59.37,658,0.8,False,9,https://www.myhuiban.com/conference/3337
 179,COMPSAC,International Computer Software and Applications Conference,2027-01-31,2027-04-07,2027-07-13,"Tokyo, Japan",C,B,A2,se,88.53,103,1,False,51,https://www.myhuiban.com/conference/179
 5670,I4CS,International Conference on Innovations for Community Services,2027-01-31,2027-03-16,2027-06-14,"Ingolstadt, Germany",,C,,,57.32,752,0.8,False,27,https://www.myhuiban.com/conference/5670
 616,ICMR,International Conference on Multimedia Retrieval,2027-01-31,2027-04-01,2027-06-07,Singapore,B,B,A2,graphics,76.06,261,0.8,False,17,https://www.myhuiban.com/conference/616
 428,IJCNN,International Joint Conference on Neural Networks,2027-01-31,2027-03-15,2027-06-14,"Cape Town, South Africa",C,B,A2,ai,63.3,522,0.8,False,0,https://www.myhuiban.com/conference/428
-273,SPM,Symposium on Solid and Physical Modeling,2027-01-31,2027-05-10,2027-06-21,Singapore,B,C,,,70.88,337,0.8,False,37,https://www.myhuiban.com/conference/273
+273,SPM,Symposium on Solid and Physical Modeling,2027-01-31,2027-05-10,2027-06-21,Singapore,B,C,,,70.93,336,0.8,False,37,https://www.myhuiban.com/conference/273
 1002,WG,International Workshop on Graph-Theoretic Concepts in Computer Science,2027-01-31,2027-04-09,2027-06-15,"Schloss Schney, Germany",,B,B1,,75.64,267,1,False,53,https://www.myhuiban.com/conference/1002
 422,CogSci,Annual Meeting of the Cognitive Science Society,2027-02-01,,2027-07-28,"Bilbao, Spain",B,B,B2,ai,80.95,199,1,False,48,https://www.myhuiban.com/conference/422
 346,HotOS,USENIX Workshop on Hot Topics in Operating Systems,2027-02-01,2027-04-09,2027-05-24,"Burghausen, Bavaria, Germany",B,A,A2,systems,71.94,320,0.8,False,21,https://www.myhuiban.com/conference/346
@@ -88,7 +88,7 @@ Computer-Aided Verification",2027-01-20,2027-04-23,2027-07-19,"Amsterdam, the Ne
 288,CASAXR,"International Conference on Computer Animation, Social Agents, and Extended Reality",2027-02-04,2027-05-06,2027-06-04,"Xi an, China",C,,B3,graphics,77.72,238,1,False,40,https://www.myhuiban.com/conference/288
 470,EC,ACM Conference on Economics and Computation,2027-02-04,2027-05-03,2027-07-12,"Chicago, Illinois, USA",,A*,A1,management,88.92,100,1,False,28,https://www.myhuiban.com/conference/470
 280,i3D,ACM SIGGRAPH Symposium on Interactive 3D Graphics and Games,2027-02-04,2027-03-17,2027-05-15,to be updated,B,B,A2,graphics,86.53,128,1,False,31,https://www.myhuiban.com/conference/280
-384,CCC,IEEE Conference on Computational Complexity,2027-02-05,2027-04-30,2027-07-19,"Seattle, Washington, USA",B,A,B1,theory,82.53,174,1,False,42,https://www.myhuiban.com/conference/384
+384,CCC,IEEE Conference on Computational Complexity,2027-02-05,2027-04-30,2027-07-19,"Seattle, Washington, USA",B,A,B1,theory,82.56,174,1,False,42,https://www.myhuiban.com/conference/384
 284,GI,Graphics Interface Conference,2027-02-05,2027-04-30,2027-06-15,"Winnipeg, Manitoba, Canada",C,B,A2,graphics,83.97,158,1,False,53,https://www.myhuiban.com/conference/284
 5626,RC,International Conference on Reversible Computation,2027-02-05,2027-04-23,2027-07-08,"Nancy, France",,C,,,55.72,880,0.8,False,19,https://www.myhuiban.com/conference/5626
 124,ICWE,International Conference on Web Engineering,2027-02-08,2027-04-05,2027-06-15,"Izola, Slovenia",C,B,B1,web,76.66,250,1,False,27,https://www.myhuiban.com/conference/124
@@ -128,7 +128,7 @@ Computer-Aided Verification",2027-01-20,2027-04-23,2027-07-19,"Amsterdam, the Ne
 434,IEEE CEC,IEEE Congress on Evolutionary Computation,2027-02-28,2027-04-07,2027-07-25,"Edinburgh, UK",C,B,,ai,52.97,1224,0.8,False,0,https://www.myhuiban.com/conference/434
 589,PETS,Privacy Enhancing Technologies Symposium,2027-02-28,2027-05-01,2027-07-19,"Delft, The Netherlands",C,A,,security,85.92,136,1,False,27,https://www.myhuiban.com/conference/589
 769,ACII,International Conference on Affective Computing and Intelligent Interaction,2027-03-01,2027-06-15,2027-09-01,"Dublin, Ireland",,B,B1,hci,62.75,544,0.8,False,15,https://www.myhuiban.com/conference/769
-366,ACISP,Australasian Conference on Information Security and Privacy,2027-03-01,2027-04-16,2027-07-07,"Melbourne, Australia",C,B,,security,78.72,230,1,False,32,https://www.myhuiban.com/conference/366
+366,ACISP,Australasian Conference on Information Security and Privacy,2027-03-01,2027-04-16,2027-07-07,"Melbourne, Australia",C,B,,security,78.74,230,1,False,32,https://www.myhuiban.com/conference/366
 5310,CoG,IEEE Conference on Games,2027-03-01,2027-05-03,2027-08-02,"Fukushima, Japan",,C,,,51.99,1428,0.8,False,9,https://www.myhuiban.com/conference/5310
 441,ICPR,International Conference on Pattern Recognition,2027-03-01,2027-05-31,2027-10-04,Online,C,B,A1,vision,89.9,89,1,False,29,https://www.myhuiban.com/conference/441
 283,SMI,Shape Modeling International,2027-03-01,2027-05-03,2027-06-21,Singapore,C,,A2,,71.68,328,0.8,False,22,https://www.myhuiban.com/conference/283
@@ -142,7 +142,7 @@ Computer-Aided Verification",2027-01-20,2027-04-23,2027-07-19,"Amsterdam, the Ne
 1488,ITC,International Test Conference,2027-03-05,2027-06-01,2027-10-10,"San Antonio, Texas, USA",B,A,A1,,92.45,55,1,False,0,https://www.myhuiban.com/conference/1488
 2640,RO-MAN,IEEE International Conference on Robot and Human Interactive Communication,2027-03-07,2027-05-07,2027-08-23,"Waterloo, Ontario, Canada",,B,,network;robotics,65.61,445,0.8,False,36,https://www.myhuiban.com/conference/2640
 559,ISLPED,International Symposium on Low Power Electronics and Design,2027-03-08,2027-05-17,2027-07-26,"Seoul, South Korea",C,A,A1,ee,79.57,218,0.8,False,32,https://www.myhuiban.com/conference/559
-285,ISMAR,IEEE International Symposium on Mixed and Augmented Reality,2027-03-08,,2027-10-11,"Kobe, Japan",B,A*,A2,hci,87.24,123,1,False,26,https://www.myhuiban.com/conference/285
+285,ISMAR,IEEE International Symposium on Mixed and Augmented Reality,2027-03-08,,2027-10-11,"Kobe, Japan",B,A*,A2,hci,87.32,122,1,False,26,https://www.myhuiban.com/conference/285
 168,ASE,IEEE/ACM International Conference on Automated Software Engineering,2027-03-10,2027-07-27,2027-10-24,"El Paso, Texas, USA",A,A*,A1,se,95.75,20,1,False,42,https://www.myhuiban.com/conference/168
 5701,LDK,"Conference on Language, Data and Knowledge",2027-03-11,2027-05-13,2027-09-14,"Bielefeld, Germany",,C,,,50.24,1832,0.8,False,6,https://www.myhuiban.com/conference/5701
 806,ECSA,European Conference on Software Architecture,2027-03-12,2027-04-28,2027-09-27,"Porto, Portugal",,B,B3,se,62.64,547,0.8,False,21,https://www.myhuiban.com/conference/806
@@ -152,7 +152,7 @@ Computer-Aided Verification",2027-01-20,2027-04-23,2027-07-19,"Amsterdam, the Ne
 5632,SOMET,"International Conference on Intelligent Software Methodologies, Tools, and Techniques",2027-03-15,2027-05-08,2027-09-08,"Riviera dei Fiori, Italy",,C,,se,57.13,766,0.8,False,26,https://www.myhuiban.com/conference/5632
 154,SSDBM,International Conference on Scalable Scientific Data Management,2027-03-15,2027-04-19,2027-07-19,Singapore,C,B,A2,data,76.34,255,0.8,False,39,https://www.myhuiban.com/conference/154
 431,ICANN,International Conference on Artificial Neural Networks,2027-03-16,2027-06-02,2027-08-24,"Linkoping, Sweden",C,C,B1,ai,79.39,221,1,False,36,https://www.myhuiban.com/conference/431
-440,CoNLL,The SIGNLL Conference on Computational Natural Language Learning,2027-03-18,2027-05-20,2027-08-18,"Kyoto, Japan",C,B,B1,nlp,82.53,174,1,False,31,https://www.myhuiban.com/conference/440
+440,CoNLL,The SIGNLL Conference on Computational Natural Language Learning,2027-03-18,2027-05-20,2027-08-18,"Kyoto, Japan",C,B,B1,nlp,82.53,175,1,False,31,https://www.myhuiban.com/conference/440
 70,VIS,IEEE Visualization Conference,2027-03-21,2027-07-15,2027-11-07,"Chicago, Illinois, USA",A,A,B4,graphics,90.88,73,1,False,29,https://www.myhuiban.com/conference/70
 347,CASES,"International Conference on Compilers, Architectures, and Synthesis for Embedded Systems",2027-03-22,2027-07-16,2027-10-10,"Long Beach, California, USA",C,,A2,se;systems,74.82,279,0.8,False,22,https://www.myhuiban.com/conference/347
 356,CODES,IEEE/ACM International Conference on Codesign of Embedded Systems,2027-03-22,2027-07-16,2027-10-10,"Long Beach, California, USA",B,,A2,systems,75.79,265,0.8,False,25,https://www.myhuiban.com/conference/356
@@ -167,7 +167,7 @@ Computer-Aided Verification",2027-01-20,2027-04-23,2027-07-19,"Amsterdam, the Ne
 255,KES,International Conference on Knowledge-Based and Intelligent Information & Engineering Systems,2027-03-29,2027-05-10,2027-09-06,"Stockholm, Sweden",,B,B1,ai,68.46,377,0.8,False,31,https://www.myhuiban.com/conference/255
 614,ICIP,IEEE International Conference on Image Processing,2027-03-31,2027-08-06,2027-11-29,Singapore,C,B,A1,vision,86.36,130,1,False,34,https://www.myhuiban.com/conference/614
 28,IMC,Internet Measurement Conference,2027-03-31,2027-07-22,2027-10-25,"Atlanta, Georgia, USA",B,A,A1,network;ee,92.58,52,1,False,28,https://www.myhuiban.com/conference/28
-276,UIST,ACM Symposium on User Interface Software and Technology,2027-03-31,,2027-10-26,"Vienna, Austria",A,A*,A1,se;hci,93.43,37,1,False,40,https://www.myhuiban.com/conference/276
+276,UIST,ACM Symposium on User Interface Software and Technology,2027-03-31,,2027-10-26,"Vienna, Austria",A,A*,A1,se;hci,93.47,37,1,False,40,https://www.myhuiban.com/conference/276
 3677,AutoUI,International ACM Conference on Automotive User Interfaces and Interactive Vehicular Applications,2027-04-01,2027-06-10,2027-09-20,"Gothenburg, Sweden",,B,,network;hci;materials,63.85,500,0.8,False,19,https://www.myhuiban.com/conference/3677
 890,RecSys,ACM Conference on Recommender Systems,2027-04-01,2027-06-24,2027-08-23,"Honolulu, Hawaii, USA",B,A,B1,web,87.45,121,1,False,21,https://www.myhuiban.com/conference/890
 489,CIBCB,IEEE Conference on Computational Intelligence in Bioinformatics and Computational Biology,2027-04-02,2027-05-21,2027-09-01,"Milan, Italy",,C,B3,ai;bio,58.15,717,0.8,False,24,https://www.myhuiban.com/conference/489
@@ -202,12 +202,12 @@ Computer-Aided Verification",2027-01-20,2027-04-23,2027-07-19,"Amsterdam, the Ne
 564,WEBIST,International Conference on Web Information Systems and Technologies,2027-04-27,2027-06-18,2027-10-27,"Porto, Portugal",,C,B3,web,59.48,652,0.8,False,23,https://www.myhuiban.com/conference/564
 1476,IECON,Annual Conference of the IEEE Industrial Electronics Society,2027-04-30,2027-06-15,2027-10-14,"Shanghai, China",,C,B1,ee,70.05,355,0.8,False,53,https://www.myhuiban.com/conference/1476
 5669,HSI,International Conference on Human System Interaction,2027-05-03,2027-05-31,2027-07-05,"Tokyo, Japan",,C,,hci,55.72,880,0.8,False,19,https://www.myhuiban.com/conference/5669
-863,VLSI-SoC,IFIP/IEEE International Conference on Very Large Scale Integration SoC,2027-05-04,2027-06-29,2027-09-26,"Beijing, China",,C,B3,,61.77,574,0.8,False,35,https://www.myhuiban.com/conference/863
+863,VLSI-SoC,IFIP/IEEE International Conference on Very Large Scale Integration SoC,2027-05-04,2027-06-29,2027-09-26,"Beijing, China",,C,B3,,61.77,575,0.8,False,35,https://www.myhuiban.com/conference/863
 3572,APWeb-WAIM,International Joint Conference on Web and Big Data,2027-05-14,2027-06-22,2027-08-29,"Guiyang, China",C,C,B2,data,61.3,594,0.8,False,11,https://www.myhuiban.com/conference/3572
 5645,DX,International Conference on Principles of Diagnosis and Resilient Systems,2027-05-14,2027-06-16,2027-08-24,"Linkoping, Sweden",,C,,,59.11,667,0.8,False,38,https://www.myhuiban.com/conference/5645
 724,FedCSIS,Conference on Computer Science and Intelligence Systems,2027-05-14,2027-06-28,2027-09-12,"Gdynia, Poland",,C,B5,,59.22,663,0.8,False,22,https://www.myhuiban.com/conference/724
 1081,ICMLA,International Conference on Machine Learning and Applications,2027-05-15,2027-06-15,2027-12-14,"Miami, Florida, USA",,C,B2,ai,65.81,440,0.8,False,26,https://www.myhuiban.com/conference/1081
-5684,InSITE,Informing Science and Information Technology Education,2027-05-15,,2027-07-01,"Harare, Zimbabwe",,C,,education,43.49,3791,0.8,False,0,https://www.myhuiban.com/conference/5684
+5684,InSITE,Informing Science and Information Technology Education,2027-05-15,,2027-07-01,"Harare, Zimbabwe",,C,,education,43.49,3793,0.8,False,0,https://www.myhuiban.com/conference/5684
 645,SAC,Selected Areas in Cryptography Workshop,2027-05-17,2027-06-30,2027-08-23,"Victoria, British Columbia, Canada",C,B,,security,79.26,225,1,False,34,https://www.myhuiban.com/conference/645
 3391,ICMV,International Conference on Machine Vision,2027-05-20,2027-06-20,2027-10-13,"Bari, Italy",,C,,vision,59.07,671,0.8,False,20,https://www.myhuiban.com/conference/3391
 1612,ISNCC,"International Symposium on Networks, Computers and Communications",2027-05-23,2027-08-15,2027-10-12,"Arlington, Virginia, USA",,C,,network,57.02,774,0.8,False,14,https://www.myhuiban.com/conference/1612
